@@ -1,0 +1,109 @@
+{
+  "method": "Fresh browser and actual game controls, controlled animation clock, read-only IndexedDB comparison and ball position observed at the mini-map Canvas drawing call. No game-state snapshots injected.",
+  "browser": "138.0.7204.0",
+  "viewport": [
+    800,
+    480
+  ],
+  "charging": {
+    "phase": "Set power",
+    "power": "40%",
+    "club": "0",
+    "aimDegrees": 0.4,
+    "stroke": "Stroke 1",
+    "actor": "Boofio",
+    "lie": "TEE",
+    "distance": "361 m",
+    "ballRadarPx": [
+      75,
+      139.50186250000002
+    ],
+    "card": ""
+  },
+  "afterMidShotReplayAndResume": {
+    "phase": "Set power",
+    "power": "40%",
+    "club": "0",
+    "aimDegrees": 0.4,
+    "stroke": "Stroke 1",
+    "actor": "Boofio",
+    "lie": "TEE",
+    "distance": "361 m",
+    "ballRadarPx": [
+      75,
+      139.50186250000002
+    ],
+    "card": ""
+  },
+  "midShotReplay": {
+    "phases": [
+      "address",
+      "swing",
+      "flight",
+      "settle",
+      "done"
+    ],
+    "actors": [
+      "Clementine"
+    ]
+  },
+  "preHoleCareer": {
+    "bp": 0,
+    "seedMoney": 0,
+    "holes": 0,
+    "rounds": 2,
+    "receipts": 0,
+    "recordedStrokes": 0
+  },
+  "playerRoute": [
+    {
+      "stroke": "Stroke 2",
+      "lie": "FAIRWAY",
+      "remaining": "143 m"
+    },
+    {
+      "stroke": "Stroke 3",
+      "lie": "GREEN",
+      "remaining": "3.8 m"
+    },
+    {
+      "stroke": "Stroke 3",
+      "lie": "GREEN",
+      "remaining": "0.0 m"
+    }
+  ],
+  "score": {
+    "card": "Prince’s 8th · 3 strokes · Par 4",
+    "score": "Birdie",
+    "payout": "+85 BP  ·  +47 Seed Money",
+    "standings": [
+      "1 Boofio 3",
+      "1 Haze 3",
+      "3 Clementine 4",
+      "3 Kush 4"
+    ]
+  },
+  "careerAfterRealHole": {
+    "bp": 85,
+    "seedMoney": 47,
+    "holes": 1,
+    "rounds": 2,
+    "receipts": 1,
+    "recordedStrokes": 3
+  },
+  "postHoleReplay": {
+    "phases": [
+      "address",
+      "swing",
+      "flight",
+      "settle",
+      "done"
+    ],
+    "actors": [
+      "Haze"
+    ]
+  },
+  "postHoleScoreAndEntireCareerDatabaseMatched": true,
+  "focusReturnedToResultWatch": true,
+  "pageErrors": []
+}

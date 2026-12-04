@@ -1,0 +1,15 @@
+{
+  "entry_file": "Putt_Putt_Give_Quickplay.html",
+  "bytes": 16834590,
+  "sha256": "8965bfae0d079a7e9b4640854fbeb81b5e8b951177b1042bcfe1bdbdea16d1fb",
+  "checked_in": "Chromium 138 via file URL with internet requests disabled",
+  "actor": "Boofio",
+  "scorecards": 3,
+  "cup_worker": "classic Blob worker on file origin",
+  "decoded_rival_portraits": 3,
+  "decoded_wardrobe_product_images": 3,
+  "wordmark": "decoded",
+  "shot_flight_seen_m": 94,
+  "normal_landing": "Stroke 2",
+  "page_exceptions": []
+}

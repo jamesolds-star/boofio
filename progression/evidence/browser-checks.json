@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checks": [
+    "Two IDB connections settle one racing cup entry once.",
+    "Concurrent upgrade spends once.",
+    "Two daily rounds update the same leaderboard and bonus atomically.",
+    "A conflicting stroke aborts the entire transaction.",
+    "Profile, receipt and upgraded club survive closing and reopening IndexedDB.",
+    "Virtual Powerwave buttons navigate the menu. Actual buy, equip and return-focus paths pass.",
+    "Reopened menu clears stale purchase controls before presenting the fresh balance.",
+    "Clubhouse fits the browser viewport.",
+    "Separate same-origin Chromium tabs race on one real IndexedDB receipt; exactly one payment commits."
+  ],
+  "viewports": [
+    "900 \u00d7 670",
+    "390 \u00d7 650"
+  ],
+  "browser": "138.0.7204.0"
+}

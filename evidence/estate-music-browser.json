@@ -1,0 +1,177 @@
+{
+  "browser": "138.0.7204.0",
+  "method": "Decoded all three shipped MP3s in real browser audio contexts and rendered each across its wrap in OfflineAudioContext. Analyser taps compared the course bed before and after voice gain. A two-second local WAV fixture drove the actual HTMLMediaElement Ash adapter. The fixture is not distributed with the game.",
+  "measurements": {
+    "fairway": {
+      "rms": 0.010240110062243669,
+      "ratio": 1,
+      "ctx": "running",
+      "trackEnd": 88,
+      "bed": 0.010240110062243669
+    },
+    "menu": {
+      "rms": 0.031969414928149024,
+      "ratio": 1,
+      "ctx": "running",
+      "trackEnd": 60,
+      "bed": 0.031969414928149024
+    },
+    "whileVoicePlays": {
+      "rms": 0.008035394949664503,
+      "ratio": 0.276556788770843,
+      "ctx": "running",
+      "trackEnd": 60,
+      "bed": 0.02905513542219602
+    },
+    "afterNaturalEnd": {
+      "rms": 0.008444049168281597,
+      "ratio": 0.9607109276976951,
+      "ctx": "running",
+      "trackEnd": 60,
+      "bed": 0.008789375580974623
+    },
+    "afterAbortedVoice": {
+      "rms": 0.00926531458607258,
+      "ratio": 0.9610989447949815,
+      "ctx": "running",
+      "trackEnd": 60,
+      "bed": 0.009640333741131124
+    },
+    "green": {
+      "rms": 0.01601554626487852,
+      "ratio": 0.9999332479692465,
+      "ctx": "running",
+      "trackEnd": 44.11990625,
+      "bed": 0.0160166154064827
+    },
+    "replay": {
+      "rms": 0.017475214208234495,
+      "ratio": 0.9999451630928635,
+      "ctx": "running",
+      "trackEnd": 44.11990625,
+      "bed": 0.017476172547485583
+    },
+    "muted": {
+      "rms": 6.951191170776014e-06,
+      "ratio": 0.9999451626522003,
+      "ctx": "running",
+      "trackEnd": 44.11990625,
+      "bed": 0.013462740489110793
+    },
+    "unmuted": {
+      "rms": 0.0032818946453291127,
+      "ratio": 0.9999451613347581,
+      "ctx": "running",
+      "trackEnd": 44.11990625,
+      "bed": 0.007984286797961896
+    }
+  },
+  "loops": {
+    "menu": {
+      "decodedSeconds": 60,
+      "loopEnd": 60,
+      "joinDelta": 0.0021105448249727488,
+      "localMaxStep": 0.022743165493011475,
+      "beforeRms": 0.021741300730923726,
+      "afterRms": 0.30973212786650933
+    },
+    "fairway": {
+      "decodedSeconds": 88,
+      "loopEnd": 88,
+      "joinDelta": 0.00031343426962848753,
+      "localMaxStep": 0.0007022288627922535,
+      "beforeRms": 0.0065916473741630495,
+      "afterRms": 0.006381865306952154
+    },
+    "green": {
+      "decodedSeconds": 44.11990625,
+      "loopEnd": 44.11990625,
+      "joinDelta": 0.0006164584774523973,
+      "localMaxStep": 0.002319532912224531,
+      "beforeRms": 0.01651017169898349,
+      "afterRms": 0.050897970969203954
+    }
+  },
+  "pageErrors": [],
+  "standalone": {
+    "file": "Estate_QA.html",
+    "sha256": "b28ebaa9bc756c23251dc647dc5a49bf887d9cc902adad89d05db7a67ba95777",
+    "tee": {
+      "rms": 0.02016105560046939,
+      "ratio": 1,
+      "ctx": "running",
+      "trackEnd": 88,
+      "bed": 0.02016105560046939
+    },
+    "clubhouse": {
+      "rms": 0.01076558157263985,
+      "ratio": 1,
+      "ctx": "running",
+      "trackEnd": 60,
+      "bed": 0.01076558157263985
+    },
+    "resumed": {
+      "rms": 0.03419166448246622,
+      "ratio": 1,
+      "ctx": "running",
+      "trackEnd": 88,
+      "bed": 0.025643747515779965
+    },
+    "settingsVolumeAndMasterMuteVerified": true,
+    "creditLinks": [
+      "https://opengameart.org/content/catchy-swing",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://opengameart.org/content/shop-theme",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100772",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "externalHttpRequestsBlocked": true,
+    "pageErrors": []
+  },
+  "nativeWebKit": {
+    "engine": "WebKitGTK",
+    "test": "Trusted OS keyboard gesture; observed PCM taps before and after the voice gain. The installed system synthesizer spoke a short validation sentence through the Ash voice adapter. All three shipped music loops decoded and produced stereo Web Audio.",
+    "stages": [
+      {
+        "stage": "ready"
+      },
+      {
+        "stage": "tee",
+        "rms": 0.018360170983029774,
+        "ratio": 1,
+        "ctx": "running",
+        "trackEnd": 88,
+        "bed": 0.018360170983029774
+      },
+      {
+        "stage": "menu",
+        "rms": 0.025312424474744723,
+        "ratio": 1,
+        "ctx": "running",
+        "trackEnd": 60,
+        "bed": 0.025312424474744723
+      },
+      {
+        "stage": "green",
+        "rms": 0.00907615857436335,
+        "ratio": 1,
+        "ctx": "running",
+        "trackEnd": 44.1199093,
+        "bed": 0.00907615857436335
+      },
+      {
+        "stage": "nativeSpeech",
+        "heard": true,
+        "started": true,
+        "sysVoices": 4,
+        "min": 0.25,
+        "after": 0.9913293509212997
+      },
+      {
+        "stage": "done"
+      }
+    ],
+    "version": "2.54.3"
+  }
+}

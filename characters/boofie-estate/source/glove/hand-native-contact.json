@@ -1,0 +1,240 @@
+{
+  "nativeImport": "4.3.2",
+  "master": "Boofie_Estate_Golfer.glb",
+  "bones": 115,
+  "metric": "Nearest evaluated glove vertex to an actual rendered rubber-grip triangle, in millimetres. The rubber material outside the hand-grip area is excluded.",
+  "clips": {
+    "driver": [
+      {
+        "phase": 0,
+        "nearestGripSurface_mm": {
+          "L": 0.039,
+          "R": 2.085
+        }
+      },
+      {
+        "phase": 0.28,
+        "nearestGripSurface_mm": {
+          "L": 0.005,
+          "R": 0.019
+        }
+      },
+      {
+        "phase": 0.52,
+        "nearestGripSurface_mm": {
+          "L": 0.013,
+          "R": 0.038
+        }
+      },
+      {
+        "phase": 0.63,
+        "nearestGripSurface_mm": {
+          "L": 0.041,
+          "R": 0.005
+        }
+      },
+      {
+        "phase": 0.68,
+        "nearestGripSurface_mm": {
+          "L": 0.041,
+          "R": 0.01
+        }
+      },
+      {
+        "phase": 0.76,
+        "nearestGripSurface_mm": {
+          "L": 0.008,
+          "R": 0.013
+        }
+      },
+      {
+        "phase": 0.95,
+        "nearestGripSurface_mm": {
+          "L": 0.001,
+          "R": 0.005
+        }
+      },
+      {
+        "phase": 1,
+        "nearestGripSurface_mm": {
+          "L": 0.012,
+          "R": 0.012
+        }
+      }
+    ],
+    "iron": [
+      {
+        "phase": 0,
+        "nearestGripSurface_mm": {
+          "L": 0.023,
+          "R": 0.067
+        }
+      },
+      {
+        "phase": 0.28,
+        "nearestGripSurface_mm": {
+          "L": 0.008,
+          "R": 0.008
+        }
+      },
+      {
+        "phase": 0.52,
+        "nearestGripSurface_mm": {
+          "L": 0.02,
+          "R": 0.013
+        }
+      },
+      {
+        "phase": 0.63,
+        "nearestGripSurface_mm": {
+          "L": 0.016,
+          "R": 0.005
+        }
+      },
+      {
+        "phase": 0.68,
+        "nearestGripSurface_mm": {
+          "L": 0.025,
+          "R": 1.29
+        }
+      },
+      {
+        "phase": 0.76,
+        "nearestGripSurface_mm": {
+          "L": 0.023,
+          "R": 0.049
+        }
+      },
+      {
+        "phase": 0.95,
+        "nearestGripSurface_mm": {
+          "L": 0.009,
+          "R": 0.047
+        }
+      },
+      {
+        "phase": 1,
+        "nearestGripSurface_mm": {
+          "L": 0.011,
+          "R": 0.001
+        }
+      }
+    ],
+    "wedge": [
+      {
+        "phase": 0,
+        "nearestGripSurface_mm": {
+          "L": 0.045,
+          "R": 0.021
+        }
+      },
+      {
+        "phase": 0.28,
+        "nearestGripSurface_mm": {
+          "L": 0.002,
+          "R": 0.066
+        }
+      },
+      {
+        "phase": 0.52,
+        "nearestGripSurface_mm": {
+          "L": 0.023,
+          "R": 0.011
+        }
+      },
+      {
+        "phase": 0.63,
+        "nearestGripSurface_mm": {
+          "L": 0.007,
+          "R": 0.006
+        }
+      },
+      {
+        "phase": 0.68,
+        "nearestGripSurface_mm": {
+          "L": 0.017,
+          "R": 0.035
+        }
+      },
+      {
+        "phase": 0.76,
+        "nearestGripSurface_mm": {
+          "L": 0.022,
+          "R": 0.064
+        }
+      },
+      {
+        "phase": 0.95,
+        "nearestGripSurface_mm": {
+          "L": 0.01,
+          "R": 0.033
+        }
+      },
+      {
+        "phase": 1,
+        "nearestGripSurface_mm": {
+          "L": 0.015,
+          "R": 0.029
+        }
+      }
+    ],
+    "putter": [
+      {
+        "phase": 0,
+        "nearestGripSurface_mm": {
+          "L": 0.001,
+          "R": 2.401
+        }
+      },
+      {
+        "phase": 0.28,
+        "nearestGripSurface_mm": {
+          "L": 0.061,
+          "R": 2.221
+        }
+      },
+      {
+        "phase": 0.52,
+        "nearestGripSurface_mm": {
+          "L": 0.038,
+          "R": 1.783
+        }
+      },
+      {
+        "phase": 0.63,
+        "nearestGripSurface_mm": {
+          "L": 0.014,
+          "R": 1.255
+        }
+      },
+      {
+        "phase": 0.68,
+        "nearestGripSurface_mm": {
+          "L": 0.026,
+          "R": 1.221
+        }
+      },
+      {
+        "phase": 0.76,
+        "nearestGripSurface_mm": {
+          "L": 0.049,
+          "R": 1.286
+        }
+      },
+      {
+        "phase": 0.95,
+        "nearestGripSurface_mm": {
+          "L": 0.615,
+          "R": 0.949
+        }
+      },
+      {
+        "phase": 1,
+        "nearestGripSurface_mm": {
+          "L": 0.615,
+          "R": 0.949
+        }
+      }
+    ]
+  }
+}

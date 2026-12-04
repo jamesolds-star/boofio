@@ -1,0 +1,65 @@
+{
+  "modelSHA256": "c4aa76fc98672e2f2f0150e5bcf91ed305655cfe379b3ca7804c6fc60f17291f",
+  "blender": "4.3.2",
+  "joints": 115,
+  "boneCollections": {
+    "Core": 12,
+    "Expression": 49,
+    "Arms": 18,
+    "Grip": 26,
+    "Legs": 10
+  },
+  "packedImages": 18,
+  "materialsInScene": 65,
+  "framesPerSecond": 24,
+  "shotsAndFittedProps": {
+    "Idle": {
+      "startFrame": 0,
+      "endFrame": 201.6,
+      "maximumObservedJointDisplacementM": 0.202582,
+      "visibleClub": "driver"
+    },
+    "Swing_driver": {
+      "startFrame": 203,
+      "endFrame": 241.4,
+      "maximumObservedJointDisplacementM": 0.798964,
+      "visibleClub": "driver"
+    },
+    "Swing_iron": {
+      "startFrame": 243,
+      "endFrame": 278.52,
+      "maximumObservedJointDisplacementM": 0.783788,
+      "visibleClub": "iron"
+    },
+    "Swing_wedge": {
+      "startFrame": 280,
+      "endFrame": 310.24,
+      "maximumObservedJointDisplacementM": 0.615761,
+      "visibleClub": "wedge"
+    },
+    "Swing_putter": {
+      "startFrame": 312,
+      "endFrame": 337.44,
+      "maximumObservedJointDisplacementM": 0.157149,
+      "visibleClub": "putter"
+    },
+    "Result_birdie": {
+      "startFrame": 339,
+      "endFrame": 380.28,
+      "maximumObservedJointDisplacementM": 0.783861,
+      "visibleClub": "putter"
+    },
+    "Result_par": {
+      "startFrame": 382,
+      "endFrame": 414.16,
+      "maximumObservedJointDisplacementM": 0.420606,
+      "visibleClub": "putter"
+    },
+    "Result_bogey": {
+      "startFrame": 416,
+      "endFrame": 452.48,
+      "maximumObservedJointDisplacementM": 0.518721,
+      "visibleClub": "putter"
+    }
+  }
+}

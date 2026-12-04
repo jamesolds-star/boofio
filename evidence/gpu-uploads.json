@@ -1,0 +1,1409 @@
+{
+  "method": "Chromium 138, 960\u00d7540, software GPU, WebGL2 API instrumentation. Same dry Richmond tee and button sequence, manually stepped 60 Hz game clock. Bytes count dynamic vertex/index updates and typed texture sub-image calls. These are transfer sizes, not hardware frame-rate measurements. The archived comparison predates the 78-test Mac build.",
+  "builds": {
+    "archived_Richmond_HUD": {
+      "charging": {
+        "samples": 25,
+        "median_dynamic_geometry_bytes_per_frame": 5072160,
+        "maximum_single_dynamic_geometry_upload_bytes": 5003040,
+        "median_typed_texture_update_bytes_per_frame": 0,
+        "frames_with_palette_updates": 0,
+        "samples_detail": [
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          }
+        ]
+      },
+      "late_shaping": {
+        "samples": 25,
+        "median_dynamic_geometry_bytes_per_frame": 5072160,
+        "maximum_single_dynamic_geometry_upload_bytes": 5003040,
+        "median_typed_texture_update_bytes_per_frame": 0,
+        "frames_with_palette_updates": 0,
+        "samples_detail": [
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          }
+        ]
+      },
+      "swing_and_followthrough": {
+        "samples": 24,
+        "median_dynamic_geometry_bytes_per_frame": 5076480,
+        "maximum_single_dynamic_geometry_upload_bytes": 5003040,
+        "median_typed_texture_update_bytes_per_frame": 0,
+        "frames_with_palette_updates": 0,
+        "samples_detail": [
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              73440
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              73440
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              73440
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              73440
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              73440
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              73440
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              73440
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              73440
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              73440
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              73440
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              73440
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              73440
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              5003040,
+              73440
+            ],
+            "texture": []
+          }
+        ]
+      },
+      "flight_after_takeover": {
+        "samples": 25,
+        "median_dynamic_geometry_bytes_per_frame": 70080,
+        "maximum_single_dynamic_geometry_upload_bytes": 70080,
+        "median_typed_texture_update_bytes_per_frame": 0,
+        "frames_with_palette_updates": 0,
+        "samples_detail": [
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          }
+        ]
+      }
+    },
+    "Boofio_playtest": {
+      "charging": {
+        "samples": 25,
+        "median_dynamic_geometry_bytes_per_frame": 69120,
+        "maximum_single_dynamic_geometry_upload_bytes": 69120,
+        "median_typed_texture_update_bytes_per_frame": 0,
+        "frames_with_palette_updates": 0,
+        "samples_detail": [
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          }
+        ]
+      },
+      "late_shaping": {
+        "samples": 25,
+        "median_dynamic_geometry_bytes_per_frame": 69120,
+        "maximum_single_dynamic_geometry_upload_bytes": 69120,
+        "median_typed_texture_update_bytes_per_frame": 4224,
+        "frames_with_palette_updates": 16,
+        "samples_detail": [
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          }
+        ]
+      },
+      "swing_and_followthrough": {
+        "samples": 24,
+        "median_dynamic_geometry_bytes_per_frame": 73440,
+        "maximum_single_dynamic_geometry_upload_bytes": 73440,
+        "median_typed_texture_update_bytes_per_frame": 4224,
+        "frames_with_palette_updates": 24,
+        "samples_detail": [
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              69120
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              73440
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              73440
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              73440
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              73440
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              73440
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              73440
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              73440
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              73440
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              73440
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              73440
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              73440
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              73440
+            ],
+            "texture": [
+              4224
+            ]
+          },
+          {
+            "buffer": [
+              73440
+            ],
+            "texture": [
+              4224
+            ]
+          }
+        ]
+      },
+      "flight_after_takeover": {
+        "samples": 25,
+        "median_dynamic_geometry_bytes_per_frame": 70080,
+        "maximum_single_dynamic_geometry_upload_bytes": 70080,
+        "median_typed_texture_update_bytes_per_frame": 0,
+        "frames_with_palette_updates": 0,
+        "samples_detail": [
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          },
+          {
+            "buffer": [
+              70080
+            ],
+            "texture": []
+          }
+        ]
+      }
+    }
+  },
+  "independent_repeat": "Reproduced each recorded API upload sample with the portable tools/measure-uploads.py script."
+}

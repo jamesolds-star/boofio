@@ -1,0 +1,65 @@
+{
+  "browser": "138.0.7204.0",
+  "viewport": "960×560",
+  "input": "Actual Space keypresses, DOM club/aim change events, pointer clicks. Only rAF timing was controlled. Fresh browser profile, no state seeded.",
+  "route": [
+    {
+      "actor": "Boofio",
+      "kit": "Boofio_Skinned.glb",
+      "club": "driver_seed",
+      "stroke": "Stroke 1",
+      "lie": "TEE",
+      "notification": ""
+    },
+    {
+      "actor": "Boofio",
+      "kit": "Boofio_Skinned.glb",
+      "club": "driver_seed",
+      "stroke": "Stroke 2",
+      "lie": "FAIRWAY",
+      "notification": "Fairway · 143 m to pin"
+    },
+    {
+      "actor": "Boofio",
+      "kit": "Boofio_Skinned.glb",
+      "club": "iron_seed",
+      "stroke": "Stroke 3",
+      "lie": "GREEN",
+      "notification": "Green · 3.8 m to pin"
+    },
+    {
+      "actor": "Boofio",
+      "kit": "Boofio_Skinned.glb",
+      "club": "putter_seed",
+      "stroke": "Stroke 3",
+      "lie": "GREEN",
+      "notification": "Birdie · 3 strokes"
+    }
+  ],
+  "card": "Prince’s 8th · 3 strokes · Par 4",
+  "payout": "+85 BP  ·  +47 Seed Money",
+  "earned": {
+    "bp": 85,
+    "seedMoney": 47
+  },
+  "purchased": {
+    "bp": 85,
+    "seedMoney": 17,
+    "item": "founding-buds"
+  },
+  "followingTee": {
+    "actor": "Boofio",
+    "kit": "founding_buds.glb",
+    "club": "driver_seed",
+    "stroke": "Stroke 1",
+    "lie": "TEE",
+    "notification": ""
+  },
+  "afterReload": {
+    "kit": "founding_buds.glb",
+    "bp": 85,
+    "seedMoney": 17,
+    "holes": 1
+  },
+  "pageErrors": []
+}

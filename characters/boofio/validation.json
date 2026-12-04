@@ -1,0 +1,61 @@
+{
+  "source_sha256": "08e13ce73db2b220baba8152fe5dd63c1907a951792b6b4b142771cd39037c9d",
+  "skinned_sha256": "da5d8acfaf78981e53d92b9778b9320bd66f056801e6130a4a82b5b995698788",
+  "mesh_primitives": 8,
+  "vertices": 20103,
+  "triangles": 36482,
+  "joint_count": 66,
+  "images_byte_identical": 8,
+  "source_topology_uv_and_materials_identical": true,
+  "max_rest_pose_world_position_delta_m": 1.0500064773211193e-07,
+  "max_abs_weight_sum_error": 1.1920928955078125e-07,
+  "weights_per_vertex_max": 4,
+  "max_glove_displacement_in_diagnostic_m": 0.6248846850904408,
+  "has_production_golf_animation": false,
+  "locally_integrated_into_claude_build": false,
+  "independent_import": {
+    "application": "Blender 4.3.2",
+    "armatures": 1,
+    "bones": 66,
+    "bound_mesh_objects": 8,
+    "triangles": 36482,
+    "diagnostic_gloves_moved_m": 0.624885
+  },
+  "prev_skinned_sha256": "d12de25da7f07d218d764422a74efe3642a469d164d073c303c9a3f4975a4c69",
+  "lower_body_rebind": {
+    "description": "Each shoe/cuff must follow the leg it belongs to even where its mesh overlaps the other leg across x=0. We remapped only wrong-side nonzero influences for both separate shoe components and trouser sections below the crotch. Material, geometry and bind checks repeated on the corrected file.",
+    "poses": 36,
+    "checks": {
+      "trousers": {
+        "component_count": 2,
+        "separated_section_ceiling_m": 0.419,
+        "vertices_corrected": 124,
+        "original_highest_wrong_side_weight": 0.5098439455032349,
+        "remaining_wrong_side_weights": 0,
+        "before": {
+          "worst_edge_growth_m": 0.163054,
+          "worst_pose_p99_edge_growth_m": 0.093415
+        },
+        "after": {
+          "worst_edge_growth_m": 0.07446,
+          "worst_pose_p99_edge_growth_m": 0.046242
+        }
+      },
+      "shoes": {
+        "component_count": 2,
+        "separated_section_ceiling_m": 0.3,
+        "vertices_corrected": 32,
+        "original_highest_wrong_side_weight": 1.0,
+        "remaining_wrong_side_weights": 0,
+        "before": {
+          "worst_edge_growth_m": 0.208447,
+          "worst_pose_p99_edge_growth_m": 0.195656
+        },
+        "after": {
+          "worst_edge_growth_m": 0.0,
+          "worst_pose_p99_edge_growth_m": 0.0
+        }
+      }
+    }
+  }
+}

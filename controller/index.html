@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#142b29"><title>Controller check · Putt Putt Give</title>
+<link rel="stylesheet" href="controller.css">
+<header><div class="mast">PUTT PUTT <em>GIVE</em></div><h1>Controller check</h1><p>Pair your Powerwave in Mac Bluetooth settings, return here and press any button.</p></header>
+<main>
+<section><div class="sectionhead"><h2>Controller</h2><output id="connected">Waiting for a controller</output></div>
+<label>Connected device<select id="device"><option>No controller detected</option></select></label>
+<div class="row"><label>Stick dead zone <strong id="zoneValue">16%</strong><input type="range" id="zone" min="5" max="45" value="16"></label><span id="layout">Waiting for input</span></div>
+<div class="actions"><button id="calibrate" class="primary" disabled>Calibrate controls</button><button id="practice" disabled>Rehearse a shot</button></div>
+<div id="task" hidden tabindex="-1"><div class="sectionhead"><h3 id="taskTitle"></h3><span id="count"></span></div><p id="instruction" role="status"></p><div class="actions"><button id="skip" hidden>Skip this control</button><button id="cancel">Cancel</button></div></div>
+<p id="status" role="status">Use the printed Switch button letters.</p></section>
+<section><div class="sectionhead"><h2>Live inputs</h2><span id="seen">0 tested</span></div><div id="buttons"></div>
+<div id="sticks"><div class="stickWrap"><div class="stick" aria-hidden="true"><b id="leftDot"></b></div><div>Left stick <output id="leftReading">0.00, 0.00</output></div></div><div class="stickWrap"><div class="stick" aria-hidden="true"><b id="rightDot"></b></div><div>Right stick <output id="rightReading">0.00, 0.00</output></div></div></div>
+<details><summary>Raw device readings</summary><pre id="raw">Waiting for a controller</pre></details></section>
+<section><h2>Profile &amp; test report</h2><p>Export your button mapping for Claude. The test report includes the browser, device layout and actions observed in this session.</p><div class="actions"><button id="profile" disabled>Save profile file</button><button id="report" disabled>Save test report</button><button id="importer">Load profile</button><input type="file" accept="application/json,.json" id="importFile" hidden></div></section>
+</main>
+<script src="powerwave.js"></script><script src="controller-ui.js"></script>
+</html>

@@ -1,0 +1,25 @@
+{
+  "release": "Putt Putt Give · Sativa Cup",
+  "node_tests": 135,
+  "failed": 0,
+  "base": "Separate copy of earlier Richmond HUD archive and prior portable Boofio playtest",
+  "quickplay": "a546deb346d9ae4495fd9078bd4655278e7db0f82fcbe048637d1a05a72b124b",
+  "actual_movie": {
+    "fps": 30,
+    "frames": 674,
+    "width": 1280,
+    "height": 720,
+    "sha256": "bcfbd247781face5fefbdf653460d68d68918661f8d72ad893271b814e44a447"
+  },
+  "scout_landmark_reads": {
+    "tee": "Tee · 0 m from mapped tee · 391 m to pin · +0.0 m elevation change",
+    "fairway": "Fairway · 205 m from mapped tee · 186 m to pin · -6.9 m elevation change",
+    "bunker0": "Bunker · 336 m from mapped tee · 58 m to pin · -6.6 m elevation change",
+    "bunker1": "Bunker · 377 m from mapped tee · 19 m to pin · -8.2 m elevation change",
+    "green": "Green · 391 m from mapped tee · 0 m to pin · -6.5 m elevation change"
+  },
+  "primary_hardware_checks_pending": [
+    "Mac target hardware frame time",
+    "Physical Powerwave Core Bluetooth input"
+  ]
+}

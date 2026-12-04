@@ -1,0 +1,71 @@
+{
+  "engine": "WebKitGTK WebGL 2 on software OpenGL",
+  "image": "Direct canvas framebuffer from Richmond course renderer at fixed swing phases.",
+  "frames": [
+    {
+      "label": "Clementine-address",
+      "id": "clementine",
+      "club": "Driver",
+      "swing": 0,
+      "actor": "Clementine",
+      "equipment": "driver_seed",
+      "glError": 0
+    },
+    {
+      "label": "Clementine-top",
+      "id": "clementine",
+      "club": "Driver",
+      "swing": 0.407,
+      "actor": "Clementine",
+      "equipment": "driver_seed",
+      "glError": 0
+    },
+    {
+      "label": "Kush-impact",
+      "id": "kush",
+      "club": "5 Iron",
+      "swing": 0.59,
+      "actor": "Kush",
+      "equipment": "iron_seed",
+      "glError": 0
+    },
+    {
+      "label": "Kush-finish",
+      "id": "kush",
+      "club": "5 Iron",
+      "swing": 1,
+      "actor": "Kush",
+      "equipment": "iron_seed",
+      "glError": 0
+    },
+    {
+      "label": "Haze-putt",
+      "id": "haze",
+      "club": "Putter",
+      "swing": 0.59,
+      "actor": "Haze",
+      "equipment": "putter_seed",
+      "glError": 0
+    },
+    {
+      "label": "Haze-finish",
+      "id": "haze",
+      "club": "Wedge",
+      "swing": 0.79,
+      "actor": "Haze",
+      "equipment": "wedge_seed",
+      "glError": 0
+    }
+  ],
+  "lifecycle": {
+    "event": "done",
+    "initialGolfer": "Boofio",
+    "restoredGolfer": "Boofio",
+    "overlappingPrepareRejectedStale": true,
+    "rivalFetches": [
+      "Clementine.glb",
+      "Kush.glb",
+      "Haze.glb"
+    ]
+  }
+}

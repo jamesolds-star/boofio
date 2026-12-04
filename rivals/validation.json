@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Clementine",
+    "sha256": "e06bc1c6b6319ea40d47781d855dd0d6346d224099b9363bd74a7534a48cb57e",
+    "triangles": 68478,
+    "joints": 34,
+    "images": 4,
+    "clips": [
+      "Breathing",
+      "Citrus cheer",
+      "Five iron address"
+    ],
+    "maximum_weight_sum_error": 0,
+    "maximum_normal_length_error": 5.960464477539063e-08,
+    "maximum_bind_pose_error_m": 4.99851096975969e-08,
+    "maximum_address_vertex_travel_m": 0.5551682772765382,
+    "palms_to_exported_club_sockets_error_m": {
+      "Grip_Lead": 4.986134249845593e-09,
+      "Grip_Trail": 8.957131160775702e-09
+    },
+    "clubface_to_ball_center_error_m": 5.812130568347578e-11,
+    "lowest_address_vertex_m": -0.0018384944271387519
+  },
+  {
+    "name": "Kush",
+    "sha256": "a17a3a948f95cd4f25e933569456a4f66ab67739bff37dfb38576461b1c477e9",
+    "triangles": 65052,
+    "joints": 34,
+    "images": 4,
+    "clips": [
+      "Breathing",
+      "Captain nod",
+      "Five iron address"
+    ],
+    "maximum_weight_sum_error": 0,
+    "maximum_normal_length_error": 5.960464477539063e-08,
+    "maximum_bind_pose_error_m": 6.171845610199239e-08,
+    "maximum_address_vertex_travel_m": 0.525312792119665,
+    "palms_to_exported_club_sockets_error_m": {
+      "Grip_Lead": 6.202422749211409e-09,
+      "Grip_Trail": 1.7381567883196202e-08
+    },
+    "clubface_to_ball_center_error_m": 5.626140488308801e-11,
+    "lowest_address_vertex_m": -0.0017796640204013323
+  },
+  {
+    "name": "Haze",
+    "sha256": "a2d2f5b8a39b8d627c1d31ada40a098b2df833d89f4637f5e4ad13655bacf430",
+    "triangles": 64428,
+    "joints": 34,
+    "images": 4,
+    "clips": [
+      "Breathing",
+      "Club flourish",
+      "Five iron address"
+    ],
+    "maximum_weight_sum_error": 0,
+    "maximum_normal_length_error": 5.960464477539063e-08,
+    "maximum_bind_pose_error_m": 5.5732297227336004e-08,
+    "maximum_address_vertex_travel_m": 0.5455078809779694,
+    "palms_to_exported_club_sockets_error_m": {
+      "Grip_Lead": 1.2492739861596331e-08,
+      "Grip_Trail": 1.2395244040076652e-08
+    },
+    "clubface_to_ball_center_error_m": 6.189916404313644e-11,
+    "lowest_address_vertex_m": -0.0019579990517380177
+  }
+]

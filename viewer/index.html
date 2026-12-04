@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Boofio · Putt Putt Give</title><link rel="stylesheet" href="range.css"></head>
+<body><main><canvas id="course" aria-label="Boofio's three-dimensional swing practice"></canvas>
+<header><div class="identity"><img src="../richmond/assets/wordmark.png" alt="Putt Putt Give"><span>Practice range</span></div><button id="views" title="Change camera (C)">Three-quarter</button></header>
+<div id="status" role="status">Loading Boofio and his equipment…</div>
+<footer><div id="kit"><div class="golfer">Boofio</div><div id="clubTitle">High Driver</div><div id="finish">Acapulco Gold</div></div>
+<div class="actions"><button id="swing"><strong>A</strong> Swing</button><button id="settings" aria-expanded="false">Bag &amp; replay</button></div></footer>
+<section id="menu" hidden aria-label="Bag and replay"><div class="panelhead"><h1>Bag &amp; replay</h1><button id="close" aria-label="Close bag and replay">×</button></div>
+<label>Club<select id="clubChoice"><option value="driver">High Driver</option><option value="iron">Pineapple Express 5 Iron</option><option value="wedge">Kief Catcher wedge</option><option value="putter">Pre-Roll putter</option></select></label>
+<label>Finish<select id="finishChoice"><option value="seed">Seed</option><option value="sprout">Sprout</option><option value="flower">Flower</option><option selected value="acapulco-gold">Acapulco Gold</option><option value="diamond-dust">Diamond Dust</option></select></label>
+<label>Outfit<select id="outfitChoice"><option value="default">Original</option><option value="founding_buds">Founding Buds</option><option value="purple_haze">Purple Haze</option><option value="acapulco_gold">Acapulco Gold</option></select></label>
+<label>Camera<select id="cameraChoice"><option>Three-quarter</option><option>Down the line</option><option>Face on</option><option>Grip close-up</option></select></label>
+<label>Stroke <span id="percent">0%</span><input id="scrub" type="range" min="0" max="1000" value="0" step="1"></label>
+<div class="buttons"><button id="address">Address</button><button id="impact">Impact</button><button id="finishBtn">Finish</button></div>
+<p>Space swings. C changes camera. Left and right arrows step through the stroke.</p></section></main><script type="module" src="range.mjs"></script></body></html>

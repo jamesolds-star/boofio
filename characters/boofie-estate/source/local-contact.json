@@ -1,0 +1,420 @@
+{
+  "raysPerUniqueSample": 28,
+  "percentageColumns": [
+    0,
+    10,
+    50,
+    90,
+    100
+  ],
+  "sourceTriangles": 277218,
+  "coloredGroups": 31,
+  "coloredVertices": 140373,
+  "sourceSHA256": "ade71eaee2edbaed5a704d58ac841837b951040535cb348b95745ff6930df44d",
+  "outputSHA256": "bbe90ee81f3618705a6a1bbbd1f856b20ea37c66838118ed694ad5338d3d77cb",
+  "materials": [
+    {
+      "material": "Estate | Ivory pique",
+      "role": "shirt",
+      "vertices": 12575,
+      "radius_mm": 34,
+      "linear_visibility_percentiles": [
+        0.5938,
+        0.6533,
+        0.9778,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Estate | Warm peach skin",
+      "role": "skin",
+      "vertices": 5820,
+      "radius_mm": 47,
+      "linear_visibility_percentiles": [
+        0.577,
+        0.6825,
+        0.9249,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Estate | Pearl knit collar",
+      "role": "shirt",
+      "vertices": 7202,
+      "radius_mm": 34,
+      "linear_visibility_percentiles": [
+        0.5899,
+        0.6726,
+        0.9492,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Estate | Forest contrast rib",
+      "role": "shirt_trim",
+      "vertices": 4580,
+      "radius_mm": 21,
+      "linear_visibility_percentiles": [
+        0.7603,
+        0.8664,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Estate | Oat topstitch",
+      "role": "thread",
+      "vertices": 1294,
+      "radius_mm": 17,
+      "linear_visibility_percentiles": [
+        0.8023,
+        0.8339,
+        0.8689,
+        0.9893,
+        1.0
+      ]
+    },
+    {
+      "material": "Estate | Tortoise buttons",
+      "role": "hardware",
+      "vertices": 630,
+      "radius_mm": 17,
+      "linear_visibility_percentiles": [
+        0.8121,
+        0.847,
+        0.9583,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Estate | Prince checker cloth",
+      "role": "trousers",
+      "vertices": 9783,
+      "radius_mm": 33,
+      "linear_visibility_percentiles": [
+        0.5821,
+        0.6703,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Estate | Bridle waistband",
+      "role": "waistband",
+      "vertices": 1495,
+      "radius_mm": 20,
+      "linear_visibility_percentiles": [
+        0.6988,
+        0.7818,
+        0.9349,
+        0.9955,
+        1.0
+      ]
+    },
+    {
+      "material": "Estate | Oat cable stockings",
+      "role": "socks",
+      "vertices": 4848,
+      "radius_mm": 23,
+      "linear_visibility_percentiles": [
+        0.6882,
+        0.8032,
+        0.9897,
+        0.9988,
+        1.0
+      ]
+    },
+    {
+      "material": "Estate | Espresso outsole",
+      "role": "shoe_sole",
+      "vertices": 3576,
+      "radius_mm": 18,
+      "linear_visibility_percentiles": [
+        0.7681,
+        0.796,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Estate | Stacked leather welt",
+      "role": "shoes",
+      "vertices": 6440,
+      "radius_mm": 25,
+      "linear_visibility_percentiles": [
+        0.6426,
+        0.7429,
+        0.9758,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Estate | Chestnut oxford uppers",
+      "role": "shoes",
+      "vertices": 9963,
+      "radius_mm": 25,
+      "linear_visibility_percentiles": [
+        0.6425,
+        0.681,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Estate | Oiled shoe throat",
+      "role": "shoes",
+      "vertices": 4564,
+      "radius_mm": 25,
+      "linear_visibility_percentiles": [
+        0.6426,
+        0.6834,
+        0.908,
+        0.9949,
+        1.0
+      ]
+    },
+    {
+      "material": "Estate | Brushed brass",
+      "role": "hardware",
+      "vertices": 1175,
+      "radius_mm": 17,
+      "linear_visibility_percentiles": [
+        0.8183,
+        0.8331,
+        0.9143,
+        0.9897,
+        0.9999
+      ]
+    },
+    {
+      "material": "Complexion | painted cheek and chin",
+      "role": "skin",
+      "vertices": 11757,
+      "radius_mm": 47,
+      "linear_visibility_percentiles": [
+        0.57,
+        0.7052,
+        0.9569,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Hair | burnished chestnut",
+      "role": "hair",
+      "vertices": 12085,
+      "radius_mm": 32,
+      "linear_visibility_percentiles": [
+        0.7571,
+        0.9166,
+        0.996,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Complexion | warm eyelid",
+      "role": "skin",
+      "vertices": 3344,
+      "radius_mm": 47,
+      "linear_visibility_percentiles": [
+        0.57,
+        0.599,
+        0.8159,
+        0.9999,
+        1.0
+      ]
+    },
+    {
+      "material": "Complexion | apricot",
+      "role": "skin",
+      "vertices": 2772,
+      "radius_mm": 47,
+      "linear_visibility_percentiles": [
+        0.6147,
+        0.7255,
+        0.9752,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Brows | dark umber",
+      "role": "hair",
+      "vertices": 1564,
+      "radius_mm": 32,
+      "linear_visibility_percentiles": [
+        0.7975,
+        0.8666,
+        0.9901,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Lips | terracotta",
+      "role": "skin",
+      "vertices": 792,
+      "radius_mm": 47,
+      "linear_visibility_percentiles": [
+        0.7117,
+        0.8612,
+        0.9863,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Moustache | walnut",
+      "role": "hair",
+      "vertices": 5394,
+      "radius_mm": 32,
+      "linear_visibility_percentiles": [
+        0.8055,
+        0.8636,
+        0.9893,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Balmoral | loden herringbone",
+      "role": "cap",
+      "vertices": 5514,
+      "radius_mm": 30,
+      "linear_visibility_percentiles": [
+        0.6333,
+        0.7522,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Balmoral | grosgrain underband",
+      "role": "cap_trim",
+      "vertices": 1272,
+      "radius_mm": 19,
+      "linear_visibility_percentiles": [
+        0.7273,
+        0.809,
+        0.9196,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Balmoral | rolled wool welt",
+      "role": "cap_trim",
+      "vertices": 2596,
+      "radius_mm": 19,
+      "linear_visibility_percentiles": [
+        0.7057,
+        0.7536,
+        0.9059,
+        0.9913,
+        1.0
+      ]
+    },
+    {
+      "material": "Balmoral | saddle stitch",
+      "role": "cap_trim",
+      "vertices": 621,
+      "radius_mm": 19,
+      "linear_visibility_percentiles": [
+        0.7071,
+        0.7248,
+        0.8426,
+        0.9574,
+        0.9856
+      ]
+    },
+    {
+      "material": "Hat pin | chased antique gold",
+      "role": "cap_hardware",
+      "vertices": 357,
+      "radius_mm": 16,
+      "linear_visibility_percentiles": [
+        0.8362,
+        0.8517,
+        0.9535,
+        0.9961,
+        0.9997
+      ]
+    },
+    {
+      "material": "Hat pin | polished rib",
+      "role": "cap_hardware",
+      "vertices": 754,
+      "radius_mm": 16,
+      "linear_visibility_percentiles": [
+        0.8087,
+        0.8459,
+        0.9373,
+        0.9999,
+        1.0
+      ]
+    },
+    {
+      "material": "Boofie \u2022 pearl cabretta",
+      "role": "glove",
+      "vertices": 12912,
+      "radius_mm": 19,
+      "linear_visibility_percentiles": [
+        0.7156,
+        0.8198,
+        0.9773,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Boofie \u2022 rolled ivory welt",
+      "role": "glove",
+      "vertices": 1278,
+      "radius_mm": 19,
+      "linear_visibility_percentiles": [
+        0.7655,
+        0.9305,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "material": "Boofie \u2022 inset seam",
+      "role": "glove",
+      "vertices": 3000,
+      "radius_mm": 19,
+      "linear_visibility_percentiles": [
+        0.7264,
+        0.8,
+        0.9044,
+        0.9848,
+        1.0
+      ]
+    },
+    {
+      "material": "Boofie \u2022 silk lockstitch",
+      "role": "glove",
+      "vertices": 416,
+      "radius_mm": 19,
+      "linear_visibility_percentiles": [
+        0.7642,
+        0.8441,
+        0.9278,
+        0.9841,
+        0.9957
+      ]
+    }
+  ]
+}

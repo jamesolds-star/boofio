@@ -1,0 +1,35 @@
+{
+  "browser": "138.0.7204.0",
+  "source": "Sativa Cup pause replay picker, actual Play through hole checkbox and Watch button",
+  "golfer": "Kush",
+  "recordedShotCount": 4,
+  "startedShotNumber": 3,
+  "first": {
+    "phases": [
+      "address",
+      "swing",
+      "flight",
+      "settle"
+    ],
+    "names": [
+      "Kush"
+    ],
+    "next": 4
+  },
+  "final": {
+    "phases": [
+      "address",
+      "swing",
+      "flight",
+      "settle",
+      "done"
+    ],
+    "actors": [
+      "Kush"
+    ]
+  },
+  "heldAtFinalShot": true,
+  "returnedToPause": true,
+  "entireCareerDatabaseMatched": true,
+  "pageErrors": []
+}

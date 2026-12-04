@@ -1,0 +1,433 @@
+{
+  "format": "glTF 2.0 binary, metres, +Y up, +Z face direction at address. Exported origin sits on the lead grip.",
+  "sockets": [
+    "Grip_Lead",
+    "Grip_Trail",
+    "Impact_Face",
+    "Shaft_Head"
+  ],
+  "integration": "Resolve the current grip and impact transforms at strike. Apply a uniform visual fit to the existing club anchors; keep the simulator authoritative for club selection, physical loft, contact, reach and shot. Use PBR and a reflected environment to read Gold and Diamond. Load only equipped assets.",
+  "variants": [
+    {
+      "id": "driver_seed",
+      "type": "driver",
+      "display_name": "High Driver",
+      "finish": "Seed",
+      "file": "driver_seed.glb",
+      "triangles": 2290,
+      "face_anchor_m": [
+        -0.17811770554586273,
+        -0.5418237731077624,
+        0.030345594327694073
+      ],
+      "visual_loft_degrees": 11,
+      "trail_anchor_m": [
+        -0.02333040259058185,
+        -0.09721001079409083,
+        0.002430250269852269
+      ],
+      "source_nominal_length_m": 1.12,
+      "grip_to_face_m": 0.5711565225301692
+    },
+    {
+      "id": "driver_sprout",
+      "type": "driver",
+      "display_name": "High Driver",
+      "finish": "Sprout",
+      "file": "driver_sprout.glb",
+      "triangles": 2290,
+      "face_anchor_m": [
+        -0.17811770554586273,
+        -0.5418237731077624,
+        0.030345594327694073
+      ],
+      "visual_loft_degrees": 11,
+      "trail_anchor_m": [
+        -0.02333040259058185,
+        -0.09721001079409083,
+        0.002430250269852269
+      ],
+      "source_nominal_length_m": 1.12,
+      "grip_to_face_m": 0.5711565225301692
+    },
+    {
+      "id": "driver_flower",
+      "type": "driver",
+      "display_name": "High Driver",
+      "finish": "Flower",
+      "file": "driver_flower.glb",
+      "triangles": 2290,
+      "face_anchor_m": [
+        -0.17811770554586273,
+        -0.5418237731077624,
+        0.030345594327694073
+      ],
+      "visual_loft_degrees": 11,
+      "trail_anchor_m": [
+        -0.02333040259058185,
+        -0.09721001079409083,
+        0.002430250269852269
+      ],
+      "source_nominal_length_m": 1.12,
+      "grip_to_face_m": 0.5711565225301692
+    },
+    {
+      "id": "driver_acapulco-gold",
+      "type": "driver",
+      "display_name": "High Driver",
+      "finish": "Acapulco Gold",
+      "file": "driver_acapulco-gold.glb",
+      "triangles": 2290,
+      "face_anchor_m": [
+        -0.17811770554586273,
+        -0.5418237731077624,
+        0.030345594327694073
+      ],
+      "visual_loft_degrees": 11,
+      "trail_anchor_m": [
+        -0.02333040259058185,
+        -0.09721001079409083,
+        0.002430250269852269
+      ],
+      "source_nominal_length_m": 1.12,
+      "grip_to_face_m": 0.5711565225301692
+    },
+    {
+      "id": "driver_diamond-dust",
+      "type": "driver",
+      "display_name": "High Driver",
+      "finish": "Diamond Dust",
+      "file": "driver_diamond-dust.glb",
+      "triangles": 2311,
+      "face_anchor_m": [
+        -0.17811770554586273,
+        -0.5418237731077624,
+        0.030345594327694073
+      ],
+      "visual_loft_degrees": 11,
+      "trail_anchor_m": [
+        -0.02333040259058185,
+        -0.09721001079409083,
+        0.002430250269852269
+      ],
+      "source_nominal_length_m": 1.12,
+      "grip_to_face_m": 0.5711565225301692
+    },
+    {
+      "id": "iron_seed",
+      "type": "iron",
+      "display_name": "Pineapple Express 5 Iron",
+      "finish": "Seed",
+      "file": "iron_seed.glb",
+      "triangles": 2128,
+      "face_anchor_m": [
+        -0.17017795798564442,
+        -0.5214081582735192,
+        0.017935203956837974
+      ],
+      "visual_loft_degrees": 27,
+      "trail_anchor_m": [
+        -0.02333040259058185,
+        -0.09721001079409083,
+        0.0024302502698522735
+      ],
+      "source_nominal_length_m": 0.974,
+      "grip_to_face_m": 0.5487701490053193
+    },
+    {
+      "id": "iron_sprout",
+      "type": "iron",
+      "display_name": "Pineapple Express 5 Iron",
+      "finish": "Sprout",
+      "file": "iron_sprout.glb",
+      "triangles": 2184,
+      "face_anchor_m": [
+        -0.17017795798564442,
+        -0.5214081582735192,
+        0.017935203956837974
+      ],
+      "visual_loft_degrees": 27,
+      "trail_anchor_m": [
+        -0.02333040259058185,
+        -0.09721001079409083,
+        0.0024302502698522735
+      ],
+      "source_nominal_length_m": 0.974,
+      "grip_to_face_m": 0.5487701490053193
+    },
+    {
+      "id": "iron_flower",
+      "type": "iron",
+      "display_name": "Pineapple Express 5 Iron",
+      "finish": "Flower",
+      "file": "iron_flower.glb",
+      "triangles": 2184,
+      "face_anchor_m": [
+        -0.17017795798564442,
+        -0.5214081582735192,
+        0.017935203956837974
+      ],
+      "visual_loft_degrees": 27,
+      "trail_anchor_m": [
+        -0.02333040259058185,
+        -0.09721001079409083,
+        0.0024302502698522735
+      ],
+      "source_nominal_length_m": 0.974,
+      "grip_to_face_m": 0.5487701490053193
+    },
+    {
+      "id": "iron_acapulco-gold",
+      "type": "iron",
+      "display_name": "Pineapple Express 5 Iron",
+      "finish": "Acapulco Gold",
+      "file": "iron_acapulco-gold.glb",
+      "triangles": 2184,
+      "face_anchor_m": [
+        -0.17017795798564442,
+        -0.5214081582735192,
+        0.017935203956837974
+      ],
+      "visual_loft_degrees": 27,
+      "trail_anchor_m": [
+        -0.02333040259058185,
+        -0.09721001079409083,
+        0.0024302502698522735
+      ],
+      "source_nominal_length_m": 0.974,
+      "grip_to_face_m": 0.5487701490053193
+    },
+    {
+      "id": "iron_diamond-dust",
+      "type": "iron",
+      "display_name": "Pineapple Express 5 Iron",
+      "finish": "Diamond Dust",
+      "file": "iron_diamond-dust.glb",
+      "triangles": 2205,
+      "face_anchor_m": [
+        -0.17017795798564442,
+        -0.5214081582735192,
+        0.017935203956837974
+      ],
+      "visual_loft_degrees": 27,
+      "trail_anchor_m": [
+        -0.02333040259058185,
+        -0.09721001079409083,
+        0.0024302502698522735
+      ],
+      "source_nominal_length_m": 0.974,
+      "grip_to_face_m": 0.5487701490053193
+    },
+    {
+      "id": "wedge_seed",
+      "type": "wedge",
+      "display_name": "Kief Catcher",
+      "finish": "Seed",
+      "file": "wedge_seed.glb",
+      "triangles": 2128,
+      "face_anchor_m": [
+        -0.16621178954524568,
+        -0.5048824564385238,
+        0.0175220614109631
+      ],
+      "visual_loft_degrees": 54,
+      "trail_anchor_m": [
+        -0.02333040259058182,
+        -0.09721001079409085,
+        0.0024302502698522704
+      ],
+      "source_nominal_length_m": 0.899,
+      "grip_to_face_m": 0.5318267353559056
+    },
+    {
+      "id": "wedge_sprout",
+      "type": "wedge",
+      "display_name": "Kief Catcher",
+      "finish": "Sprout",
+      "file": "wedge_sprout.glb",
+      "triangles": 2184,
+      "face_anchor_m": [
+        -0.16621178954524568,
+        -0.5048824564385238,
+        0.0175220614109631
+      ],
+      "visual_loft_degrees": 54,
+      "trail_anchor_m": [
+        -0.02333040259058182,
+        -0.09721001079409085,
+        0.0024302502698522704
+      ],
+      "source_nominal_length_m": 0.899,
+      "grip_to_face_m": 0.5318267353559056
+    },
+    {
+      "id": "wedge_flower",
+      "type": "wedge",
+      "display_name": "Kief Catcher",
+      "finish": "Flower",
+      "file": "wedge_flower.glb",
+      "triangles": 2184,
+      "face_anchor_m": [
+        -0.16621178954524568,
+        -0.5048824564385238,
+        0.0175220614109631
+      ],
+      "visual_loft_degrees": 54,
+      "trail_anchor_m": [
+        -0.02333040259058182,
+        -0.09721001079409085,
+        0.0024302502698522704
+      ],
+      "source_nominal_length_m": 0.899,
+      "grip_to_face_m": 0.5318267353559056
+    },
+    {
+      "id": "wedge_acapulco-gold",
+      "type": "wedge",
+      "display_name": "Kief Catcher",
+      "finish": "Acapulco Gold",
+      "file": "wedge_acapulco-gold.glb",
+      "triangles": 2184,
+      "face_anchor_m": [
+        -0.16621178954524568,
+        -0.5048824564385238,
+        0.0175220614109631
+      ],
+      "visual_loft_degrees": 54,
+      "trail_anchor_m": [
+        -0.02333040259058182,
+        -0.09721001079409085,
+        0.0024302502698522704
+      ],
+      "source_nominal_length_m": 0.899,
+      "grip_to_face_m": 0.5318267353559056
+    },
+    {
+      "id": "wedge_diamond-dust",
+      "type": "wedge",
+      "display_name": "Kief Catcher",
+      "finish": "Diamond Dust",
+      "file": "wedge_diamond-dust.glb",
+      "triangles": 2205,
+      "face_anchor_m": [
+        -0.16621178954524568,
+        -0.5048824564385238,
+        0.0175220614109631
+      ],
+      "visual_loft_degrees": 54,
+      "trail_anchor_m": [
+        -0.02333040259058182,
+        -0.09721001079409085,
+        0.0024302502698522704
+      ],
+      "source_nominal_length_m": 0.899,
+      "grip_to_face_m": 0.5318267353559056
+    },
+    {
+      "id": "putter_seed",
+      "type": "putter",
+      "display_name": "Pre-Roll",
+      "finish": "Seed",
+      "file": "putter_seed.glb",
+      "triangles": 2576,
+      "face_anchor_m": [
+        -0.11741729496827866,
+        -0.5232663926305618,
+        0.02713165981576405
+      ],
+      "visual_loft_degrees": 3,
+      "trail_anchor_m": [
+        -0.013860536950276373,
+        -0.09900383535911697,
+        0.0024750958839779226
+      ],
+      "source_nominal_length_m": 0.862,
+      "grip_to_face_m": 0.5369643058701643
+    },
+    {
+      "id": "putter_sprout",
+      "type": "putter",
+      "display_name": "Pre-Roll",
+      "finish": "Sprout",
+      "file": "putter_sprout.glb",
+      "triangles": 2576,
+      "face_anchor_m": [
+        -0.11741729496827866,
+        -0.5232663926305618,
+        0.02713165981576405
+      ],
+      "visual_loft_degrees": 3,
+      "trail_anchor_m": [
+        -0.013860536950276373,
+        -0.09900383535911697,
+        0.0024750958839779226
+      ],
+      "source_nominal_length_m": 0.862,
+      "grip_to_face_m": 0.5369643058701643
+    },
+    {
+      "id": "putter_flower",
+      "type": "putter",
+      "display_name": "Pre-Roll",
+      "finish": "Flower",
+      "file": "putter_flower.glb",
+      "triangles": 2576,
+      "face_anchor_m": [
+        -0.11741729496827866,
+        -0.5232663926305618,
+        0.02713165981576405
+      ],
+      "visual_loft_degrees": 3,
+      "trail_anchor_m": [
+        -0.013860536950276373,
+        -0.09900383535911697,
+        0.0024750958839779226
+      ],
+      "source_nominal_length_m": 0.862,
+      "grip_to_face_m": 0.5369643058701643
+    },
+    {
+      "id": "putter_acapulco-gold",
+      "type": "putter",
+      "display_name": "Pre-Roll",
+      "finish": "Acapulco Gold",
+      "file": "putter_acapulco-gold.glb",
+      "triangles": 2576,
+      "face_anchor_m": [
+        -0.11741729496827866,
+        -0.5232663926305618,
+        0.02713165981576405
+      ],
+      "visual_loft_degrees": 3,
+      "trail_anchor_m": [
+        -0.013860536950276373,
+        -0.09900383535911697,
+        0.0024750958839779226
+      ],
+      "source_nominal_length_m": 0.862,
+      "grip_to_face_m": 0.5369643058701643
+    },
+    {
+      "id": "putter_diamond-dust",
+      "type": "putter",
+      "display_name": "Pre-Roll",
+      "finish": "Diamond Dust",
+      "file": "putter_diamond-dust.glb",
+      "triangles": 2590,
+      "face_anchor_m": [
+        -0.11741729496827866,
+        -0.5232663926305618,
+        0.02713165981576405
+      ],
+      "visual_loft_degrees": 3,
+      "trail_anchor_m": [
+        -0.013860536950276373,
+        -0.09900383535911697,
+        0.0024750958839779226
+      ],
+      "source_nominal_length_m": 0.862,
+      "grip_to_face_m": 0.5369643058701643
+    }
+  ],
+  "fit": "boofio-right-handed-v1"
+}

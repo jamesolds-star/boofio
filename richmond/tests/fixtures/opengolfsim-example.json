@@ -1,0 +1,8 @@
+{
+  "type": "result",
+  "unit": "imperial",
+  "data": {
+    "shot": {"ballSpeed":135, "verticalLaunchAngle":11.1, "horizontalLaunchAngle":1.2, "spinSpeed":4800, "spinAxis":-2.5},
+    "result": {"height":18.7280, "carry":196.0678, "lateral":-0.0756, "total":202.5488, "roll":6.4825}
+  }
+}

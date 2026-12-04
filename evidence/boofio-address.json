@@ -1,0 +1,43 @@
+{
+  "environment": "WebKitGTK, WebGL 2, software renderer, normal richmond/ entry point, 960 x 540. Instrumented frame clock stepped at 30 Hz, real swing button started the power meter.",
+  "units": "seconds and bytes",
+  "clocked_idle_seconds": 1.7333333333333334,
+  "joint_palette_bytes": 4224,
+  "result": {
+    "event": "done",
+    "idle_palette_uploads": 41,
+    "meter_settling_uploads": 7,
+    "settled_meter_uploads": 0,
+    "settled_meter_frames": 33,
+    "one_megabyte_or_larger_buffer_uploads": 0,
+    "normal_start_button": "Set power Space",
+    "actor": "Boofio"
+  },
+  "checkpoints": [
+    {
+      "label": "address",
+      "t": 10.1,
+      "uploads": 2,
+      "palette_hash": "395ad079",
+      "error": 0,
+      "actor": "Boofio"
+    },
+    {
+      "label": "glance",
+      "t": 11.733333333333334,
+      "uploads": 41,
+      "palette_hash": "f21d24b2",
+      "error": 0,
+      "actor": "Boofio"
+    },
+    {
+      "label": "meter",
+      "t": 13.5,
+      "uploads": 48,
+      "palette_hash": "b31a8ade",
+      "error": 0,
+      "actor": "Boofio"
+    }
+  ],
+  "local_pose_test": "node --test animation/address.test.mjs (4 passed; all four clubs, fixed grip/foot transforms, reduced motion, release interpolation and sampling cap)."
+}

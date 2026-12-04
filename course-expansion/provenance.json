@@ -1,0 +1,107 @@
+{
+  "venue": "Richmond Park Golf Club",
+  "course": "Prince’s",
+  "hole": 7,
+  "official_scorecard": "https://www.richmondparkgolfclub.org.uk/the-courses-updated/",
+  "cards": {
+    "white": {
+      "yards": 430,
+      "par": 4,
+      "strokeIndex": 1
+    },
+    "yellow": {
+      "yards": 409,
+      "par": 4,
+      "strokeIndex": 1
+    },
+    "red": {
+      "yards": 403,
+      "par": 5,
+      "strokeIndex": 7
+    }
+  },
+  "hole_way": 793278537,
+  "course_tags": {
+    "course:name": "Prince's",
+    "golf": "hole",
+    "handicap": "1",
+    "par": "4",
+    "ref": "7"
+  },
+  "centreline_nodes": [
+    7417674219,
+    7417674220,
+    7417674221
+  ],
+  "tee_node_tags": {},
+  "pin_node_tags": {
+    "golf": "pin"
+  },
+  "frame": {
+    "teeEN": [
+      521897.7951422135,
+      173564.00080741936
+    ],
+    "right": [
+      0.6780490292602607,
+      0.7350166759463475
+    ],
+    "forward": [
+      -0.7350166759463475,
+      0.6780490292602607
+    ],
+    "length": 391.26713861548086,
+    "routeLength": 392.1673161889635,
+    "trueBearingDegrees": 314.13692446639755,
+    "gridBearingDegrees": 312.6913747805997,
+    "teeWGS84": [
+      -0.2472482,
+      51.4479526
+    ],
+    "pinWGS84": [
+      -0.2512935,
+      51.4503987
+    ]
+  },
+  "teeElevationODN": 25.310461632719786,
+  "pinElevationODN": 18.76765836843288,
+  "vector_snapshot_url": "https://api.openstreetmap.org/api/0.6/map?bbox=-0.258,51.444,-0.243,51.454",
+  "ea_dataset": "https://environment.data.gov.uk/dataset/13787b9a-26a4-4775-8523-806d13af58fc",
+  "spatial_reference": "EPSG:27700 planar metres, heights relative to Ordnance Datum Newlyn",
+  "transformer": "OSGeo GDAL 3.10.3 / inverse EPSG:1314 + EPSG:19916, source traditional longitude/latitude axis order, stated operation accuracy 2 m",
+  "source_hashes_sha256": {
+    "site.xml": "5d7ae5d3ea5c527ee7cb50f12fbfd84cac443ad638682753c26c3ab0a4933fc2",
+    "terrain.tif": "d352bb3582e6c547a3561d19c25d35744366d1bb116a5a593e3d404b6ca1caf6"
+  },
+  "bounds_local_m": {
+    "minX": -62,
+    "maxX": 62,
+    "minZ": -24,
+    "maxZ": 426
+  },
+  "native_window": {
+    "xoff": 340,
+    "yoff": 249,
+    "columns": 420,
+    "rows": 401,
+    "native_posting_m": 1,
+    "valid_cells": 168420,
+    "missing_cells": 0,
+    "center_west_e": 521540.5,
+    "center_north_n": 173900.5,
+    "source_min_elevation_m": 7.699999809265137,
+    "source_max_elevation_m": 34.17100143432617
+  },
+  "reconstruction": {
+    "corridor_test_points": 10395,
+    "native_bilinear_rms_difference_m": 0.0019266539166329867,
+    "max_abs_difference_m": 0.004999697074644871,
+    "sha256_uncompressed_int16_le": "d9f5d858b91818f7bad3ce12e9b9d57ac4687a460086c3bb1f985365496606d7",
+    "note": "Quantisation agreement with the source DTM, not survey accuracy."
+  },
+  "preview_surface_source_sha256": "a91becb161499cf72ea296b9aecda554b10a6b46603da16c5ca1adf1581c886a",
+  "archive_wcs_urls": {
+    "terrain.tif": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image%2Ftiff&subset=E%28521200%2C522150%29&subset=N%28173250%2C174150%29",
+    "first-return.tif": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-surface-model-first-return-dsm-1m/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageID=df4e3ec3-315e-48aa-aaaf-b5ae74d7b2bb__Lidar_Composite_Elevation_FZ_DSM_1m&format=image%2Ftiff&subset=E%28521200%2C522150%29&subset=N%28173250%2C174150%29"
+  }
+}

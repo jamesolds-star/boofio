@@ -1,0 +1,51 @@
+{
+  "evidence": "Headless solver replay through career API",
+  "daily": {
+    "key": "richmond-princes-8/daily-v1/2026-12-03",
+    "day": "2026-12-03",
+    "seed": 3285889310,
+    "goal": {
+      "id": "first-fairway",
+      "label": "Finish your opening shot on the fairway, green or in the cup"
+    },
+    "course": "richmond-princes-8",
+    "par": 4,
+    "conditions": {
+      "wind": [
+        0.6,
+        1.8
+      ],
+      "wetness": 0.24
+    }
+  },
+  "score": {
+    "roundId": "richmond-solver-check",
+    "strokes": 3,
+    "par": 4,
+    "baseBP": 85,
+    "baseSeed": 47,
+    "bonusBP": 30,
+    "bonusSeed": 20,
+    "dailyObjectiveMet": true
+  },
+  "shots": [
+    {
+      "club": "Driver",
+      "lie": "Fairway",
+      "status": "Stopped",
+      "carry_m": 209.4
+    },
+    {
+      "club": "7 Iron",
+      "lie": "Green",
+      "status": "Stopped",
+      "carry_m": 136.3
+    },
+    {
+      "club": "Putter",
+      "lie": "Green",
+      "status": "Holed",
+      "carry_m": 0
+    }
+  ]
+}

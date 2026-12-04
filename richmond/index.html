@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11291f">
+<title>Putt Putt Give · Richmond Estate</title>
+<link rel="stylesheet" href="src/screen.css"><link rel="stylesheet" href="src/clubhouse.css"><link rel="stylesheet" href="../progression/clubhouse.css">
+<link rel="stylesheet" href="../estate/ui/estate.css">
+</head>
+<body>
+
+<main>
+ <div class="viewport">
+    <canvas id="course" tabindex="-1" aria-label="Three-dimensional view of the eighth hole at Richmond Park"></canvas><div id="map-fallback" hidden></div>
+    <div id="fallback" hidden>3D unavailable · Tap the map to aim</div>
+    <div class="readout"><div class="status-line"><b class="hole-badge">Hole 8</b><span>Par 4</span><span>402 yd</span></div><div class="player-line"><span class="estate-medal"><canvas width="100" height="100" data-estate-crest aria-hidden="true"></canvas></span><strong>Boofio</strong><b id="hud-stroke">Stroke 1</b><i id="hud-score">E</i></div></div><canvas id="mini-hole" width="150" height="150" aria-label="Hole map with ball and flag positions"></canvas>
+    <div id="wind-overlay" class="wind-pill" title="Wind blowing along the arrow, relative to your aim"><b id="wind-arrow" aria-hidden="true">↑</b><span class="wind-reading"><strong id="wind-short">—</strong><small id="wind-intent"></small></span></div>
+    <div id="meter" class="meter" aria-label="Shot meter"><span id="meter-number">0%</span><div class="meter-shell"><div class="risk-flanks"></div><span class="range-label full" id="max-scale"></span><span class="range-label half" id="half-scale"></span><i id="fill"></i><i id="target-tick" hidden title="Estimated power to reach the selected target"></i><div id="shape-bands" aria-hidden="true"><b>•</b><b>•</b><b>•</b></div></div><span id="meter-phase">POWER</span></div>
+    <div id="estate-club" data-club="driver"><button type="button" id="bag-toggle" title="Club bag" aria-label="Open club bag" aria-expanded="false" aria-controls="club-rail"><canvas id="estate-club-icon" width="126" height="85" aria-hidden="true"></canvas></button><div class="club-select"><button type="button" id="estate-prev" aria-label="Previous club">‹</button><strong id="estate-club-name">Driver</strong><button type="button" id="estate-next" aria-label="Next club">›</button></div><div id="club-rail" aria-label="Club selection" role="group"></div></div><div id="shot-distance" hidden></div>
+    <div id="touch-shape" hidden><button type="button" aria-label="Shape low" data-lift="-1">↓</button><button type="button" aria-label="Shape left" data-side="-1">←</button><button type="button" aria-label="Shape right" data-side="1">→</button><button type="button" aria-label="Shape high" data-lift="1">↑</button></div>
+    <span class="reticle" id="reticle" hidden aria-hidden="true"></span>
+    <div id="scan-result" hidden></div>
+    <p id="notification" class="notification" aria-live="polite" hidden></p>
+    <button id="fast" class="scan-button" type="button" hidden>Hold to fast-forward</button>
+    <div id="view-adjust" hidden><button id="nearer" type="button">Nearer</button><button id="farther" type="button">Farther</button></div>
+    
+    <section id="rival-replay-overlay" aria-label="Sativa Cup replay" hidden>
+     <div class="replay-ribbon">
+      <img id="rival-replay-portrait" width="48" height="48" alt="">
+      <div class="replay-caption"><small>Sativa Cup replay</small><strong id="rival-replay-name"></strong><div class="replay-shot-line"><span id="rival-replay-stroke"></span><span id="rival-replay-club"></span></div></div>
+      <span id="rival-replay-phase" role="status" aria-live="polite" aria-atomic="true"></span>
+     </div>
+     <div class="replay-transport" role="group" aria-label="Replay controls">
+      <button type="button" id="rival-replay-prev" aria-label="Previous recorded stroke" title="Previous shot (Left arrow or ZL)"><kbd class="key-hint" aria-hidden="true">←</kbd><kbd class="pad-hint" aria-hidden="true">ZL</kbd> Previous</button><button type="button" id="rival-replay-next" aria-label="Next recorded stroke" title="Next shot (Right arrow or ZR)">Next <kbd class="key-hint" aria-hidden="true">→</kbd><kbd class="pad-hint" aria-hidden="true">ZR</kbd></button><button type="button" id="rival-replay-exit" title="Return to the round (Esc or B)"><kbd class="key-hint" aria-hidden="true">Esc</kbd><kbd class="pad-hint" aria-hidden="true">B</kbd> Exit replay</button>
+     </div>
+    </section>
+    <section id="round-result" hidden aria-live="polite"><small id="score-line"></small><strong id="score-name"></strong><span id="round-payout"></span><aside id="cup-board" hidden aria-label="Sativa Cup final standings"></aside>
+    <details id="result-replay-picker" class="replay-picker" hidden>
+     <summary>Watch rival shots</summary>
+     <div class="replay-picker-fields">
+      <label for="result-replay-rival">Golfer<select id="result-replay-rival"></select></label>
+      <label for="result-replay-stroke">Recorded stroke<select id="result-replay-stroke"></select></label>
+      <label class="replay-auto" for="result-replay-auto"><input type="checkbox" id="result-replay-auto"> Play through hole</label>
+      <button type="button" id="result-replay-watch" class="button gold">Watch shot</button>
+     </div>
+    </details><div><button id="score-clubhouse" class="button gold">Bud Club</button><button id="score-replay" class="button outline">Play again</button></div></section><div id="transition" aria-hidden="true"></div>
+    <dialog id="pause-layer" hidden aria-labelledby="pause-heading"><div class="menu-body"><img class="pause-wordmark" src="assets/wordmark.png" alt="Putt Putt Give"><div class="menu-title"><h2 id="pause-heading">Round paused</h2><button id="resume" class="button gold" type="button">Resume</button></div><details class="menu-section" open><summary>Clubhouse</summary><div class="round-actions"><label for="practice-finish">Practice club finish</label><select id="practice-finish"><option value="equipped" selected>My equipped finish</option><option value="seed">Seed</option><option value="sprout">Sprout</option><option value="flower">Flower</option><option value="acapulco-gold">Acapulco Gold</option><option value="diamond-dust">Diamond Dust</option></select></div><div class="round-actions"><button type="button" class="button gold" id="open-bud-club" disabled>Bud Club · equipment &amp; wardrobe</button></div><div class="round-actions"><button class="button outline" id="play-cup">Play Sativa Cup</button><span id="cup-status"></span></div>
+    <details id="pause-replay-picker" class="replay-picker" hidden>
+     <summary>Watch rival shots</summary>
+     <div class="replay-picker-fields">
+      <label for="pause-replay-rival">Golfer<select id="pause-replay-rival"></select></label>
+      <label for="pause-replay-stroke">Recorded stroke<select id="pause-replay-stroke"></select></label>
+      <label class="replay-auto" for="pause-replay-auto"><input type="checkbox" id="pause-replay-auto"> Play through hole</label>
+      <button type="button" id="pause-replay-watch" class="button gold">Watch shot</button>
+     </div>
+    </details><details class="cup-field"><summary>Meet the field</summary><ul aria-label="Sativa Cup rivals"><li><img src="../rivals/portraits/clementine.webp" width="80" height="80" alt="" loading="lazy"><strong>Clementine</strong><small>Long carries off the tee</small></li><li><img src="../rivals/portraits/kush.webp" width="80" height="80" alt="" loading="lazy"><strong>Kush</strong><small>Precise fairway placement</small></li><li><img src="../rivals/portraits/haze.webp" width="80" height="80" alt="" loading="lazy"><strong>Haze</strong><small>Backspin on approach shots</small></li></ul></details><p class="sources">Try each finish on the course. <a href="../viewer/">Swing studio</a> · <a href="../controller/">Controller setup</a></p></details><details class="menu-section"><summary>Settings &amp; weather</summary><div class="round-actions"><button id="sound" type="button" class="button outline" aria-pressed="true" aria-label="Course sound" title="Toggle course sound"><span aria-hidden="true" class="speaker-mark"></span><span id="sound-label">Sound on</span></button></div>
+     <div class="round-actions ash-voice-settings"><label for="ash-voice-mode">Ash commentary</label><select id="ash-voice-mode" aria-describedby="ash-voice-status"><option value="preview">Browser voice preview</option><option value="recorded">Recorded Ash clips</option><option value="off">Off</option></select><button type="button" id="ash-voice-preview" class="button outline">Test voice</button></div>
+     <div class="round-actions"><label for="ash-voice-volume">Ash volume</label><input id="ash-voice-volume" type="range" min="0" max="100" step="5" value="100"><output for="ash-voice-volume" id="ash-volume-level">100%</output></div>
+     <p class="sources ash-voice-note" id="ash-voice-status" aria-live="polite">Your browser reads Ash’s lines with a system voice.</p>
+     <div class="round-actions"><label for="putting-style">Putting · next round</label><select id="putting-style"><option value="arcade" selected>Arcade · gentle cup assist</option><option value="classic">Classic · unassisted</option></select></div>
+     <div class="round-actions"><label for="conditions">Round weather</label><select title="Selecting a weather mode starts a new round" id="conditions" aria-label="Round weather"><option value="live">Live at course</option><option value="dry" selected>Dry practice</option><option value="breeze">Crosswind practice</option><option value="rain">Rain practice</option></select><button id="restart" class="button outline" type="button">Restart hole</button></div>
+<section class="weather-card" aria-labelledby="wx-title">
+  <div class="weather-heading"><p class="caps teal">Course conditions</p><h2 id="wx-title">Checking Richmond Park…</h2><p id="wx-source" aria-live="polite">Looking up the course location</p></div>
+  <dl><div><dt>Air</dt><dd id="wx-temp">—</dd></div><div><dt>Wind from</dt><dd id="wind">—</dd></div><div><dt>Rain rate</dt><dd id="wx-rain">—</dd></div><div><dt>Modelled turf</dt><dd id="wx-turf">—</dd></div></dl>
+  <p class="sources">Selecting a weather mode starts a new round. · <a href="https://open-meteo.com/" target="_blank" rel="noopener">Weather data by Open-Meteo</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>
+ </section>
+</details><details class="menu-section"><summary>Yardage book &amp; stroke card</summary><aside class="panel" aria-label="Interactive course map">
+   <div class="panel-head"><div><p class="caps teal">Yardage book</p><h2 id="map-title">Hole map</h2></div><span id="count">Stroke 1</span></div>
+   <div class="tabs" aria-label="Map detail"><button id="hole-tab" aria-pressed="true" type="button">Whole hole</button><button id="green-tab" aria-pressed="false" type="button">Green read</button></div>
+   <canvas id="chart" width="340" height="398" aria-label="Clickable course map showing the tee, green and bunkers"></canvas>
+   <div class="map-stats"><div><span>Target</span><b id="target">—</b></div><div><span>Elevation</span><b id="rise">—</b></div><div><span>Target lie</span><b id="target-lie">—</b></div></div>
+   <p class="profile-label">Elevation to target</p><canvas id="profile" width="320" height="58" aria-label="Elevation profile from the ball to the target"></canvas>
+   <p id="terrain-note">Click to set your target</p>
+   <details id="player-card">
+    <summary><span class="player-portrait" aria-hidden="true"></span><span class="player-name"><strong>Boofio</strong><small>Stroke card</small></span><span class="score-open" aria-hidden="true">⌄</span></summary>
+    <p id="score-empty">Your first stroke will appear here.</p>
+    <ol id="stroke-list" aria-label="Strokes on this hole"></ol>
+   </details>
+   <p class="sources"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · <a href="https://environment.data.gov.uk/dataset/13787b9a-26a4-4775-8523-806d13af58fc" target="_blank" rel="noopener">© Environment Agency 2022, OGL</a></p>
+  </aside>
+ </details><details class="menu-section" id="scout-seven"><summary>Course scout · Prince’s 7th</summary>
+ <div class="scout-body"><p class="scout-cards" data-cards></p>
+ <canvas id="scout-map" width="896" height="276" tabindex="0" aria-describedby="scout-reading"></canvas>
+ <div class="scout-targets" role="group" aria-label="Survey landmarks"><button type="button" data-scout="tee">Tee</button><button type="button" data-scout="fairway">Fairway</button><button type="button" data-scout="bunker0">First bunker</button><button type="button" data-scout="bunker1">Second bunker</button><button type="button" data-scout="green">Pin</button></div>
+ <output id="scout-reading" aria-live="polite"></output>
+ <p class="sources">Survey preview · Choose a spot to read the terrain. Map © OpenStreetMap contributors. Elevation © Environment Agency 2022, OGL. Scorecard distances are measured from the club’s tees.</p></div>
+ </details><details class="menu-section"><summary>Controls &amp; shot options</summary><div class="shot-row">
+    <label for="club">Club<select id="club"></select></label>
+    <label for="aim">Aim <span id="aim-value">0°</span><input id="aim" type="range" min="-180" max="180" step=".1" value="0"></label>
+    </div>
+   <div class="shot-options">
+    <label>Curve preset<select id="shape"><option value="0">Straight</option><option value="-0.7">Draw left</option><option value="0.7">Fade right</option></select></label>
+    <label id="spin-label">Shot spin<select id="spin" disabled aria-label="Spin chosen with the shot buttons"><option value="standard">Standard</option><option value="topspin">Topspin</option><option value="backspin">Backspin</option><option value="super-backspin">Super backspin</option></select></label>
+    <label id="putt-label" hidden>Putt range<select id="putt-range"><option value="auto">Auto</option><option value="30">Short · 30 ft</option><option value="100">Medium · 100 ft</option><option value="200">Long · 200 ft</option></select></label>
+    <div class="shot-advice"><p><span id="shot-help">Aim on the map. Press Space to start the meter and again to set power.</span> <span id="range-hint"></span></p></div>
+   </div>
+   <details class="controls"><summary>Controls &amp; shot shaping</summary>
+   <p><label><input id="flight-trail" type="checkbox" checked> Show a fine trail behind airborne shots</label></p>
+   <p><b>Switch Pro layout.</b> A starts the meter. At the chosen power, press A once for normal, A twice for topspin, B once for backspin or B twice for super backspin. Use either stick during the second sweep for curve left/right and flight high/low. Longer holds build up to three arrows per section. Opposite input unwinds the curve.</p>
+   <p>Use the left stick to aim left/right and change club up/down. X opens the overhead map. Move the stick up/down or use ZR/ZL to zoom. R opens the rangefinder, then the elevation scan. Move the stick to measure a spot. Y changes a wedge between full and half or cycles the putter’s 30, 100 and 200 ft ranges. Press A once for a tap-in near the cup. Hold B to speed up a shot in flight. Press + to pause.</p>
+   <p><b>Keyboard and touch.</b> Space plays A. B, X, R and Y match the Switch actions. Use the arrow keys or WASD for the stick. P or Esc pauses. The onscreen swing and backspin buttons use the same tap sequences. Hold two onscreen arrows together for a diagonal. The curve preset and clickable yardage book are optional aiming aids.</p>
+   <p>On other standard controllers, use the same physical positions. The east face button starts the shot and the south face button adds backspin. On Xbox they are labelled B and A respectively. The north button opens the map and the west button changes shot type.</p></details>
+  </details></div><div id="bud-club" hidden></div></dialog>
+   <button class="button outline" id="pause" type="button" aria-pressed="false" aria-label="Pause game" title="Pause game (Esc)">Ⅱ</button><button id="shot-type" class="button outline" type="button" hidden>Shot type</button><div class="shot-actions" aria-label="Shot controls"><button id="swing" class="button gold" type="button">Start swing <kbd>Space</kbd></button>
+   <button id="back-input" class="back-button" type="button" hidden>Backspin <kbd>B</kbd></button>
+    <button id="overhead" class="overhead-button" type="button" aria-pressed="false"><kbd>X</kbd> Overhead</button>
+    <button id="scan" class="scan-button" type="button" aria-pressed="false"><kbd>R</kbd> Rangefinder</button>
+    </div><div id="aim-pad" aria-label="Adjust aim and curve"><button id="aim-left" aria-label="Aim left">◀</button><button type="button" id="curve-preset" aria-label="Cycle shot curve">Straight</button><button id="aim-right" aria-label="Aim right">▶</button></div><div class="pin-line"><b id="distance"></b><small>to pin</small><span id="lie"></span></div></div>
+   </main>
+<script type="module" src="src/play.mjs"></script>
+</body>
+</html>

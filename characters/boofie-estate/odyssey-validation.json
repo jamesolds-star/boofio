@@ -1,0 +1,25 @@
+{
+  "runtime": {
+    "joints": 115,
+    "skinnedPrimitives": 35,
+    "triangles": 263592,
+    "weightError": 1.1920928955078125e-07,
+    "clips": []
+  },
+  "portable": {
+    "joints": 115,
+    "skinnedPrimitives": 35,
+    "triangles": 263592,
+    "weightError": 1.1920928955078125e-07,
+    "clips": [
+      "Idle",
+      "Swing_driver",
+      "Swing_iron",
+      "Swing_wedge",
+      "Swing_putter",
+      "Result_birdie",
+      "Result_par",
+      "Result_bogey"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "baseline": {
+    "file": "characters/boofio/Boofio_Skinned.glb",
+    "sha256": "da5d8acfaf78981e53d92b9778b9320bd66f056801e6130a4a82b5b995698788"
+  },
+  "checks": {
+    "render": "Studio flex and golf poses derived from the actual imported mesh, materials and garment skin weights.",
+    "performance": "No on-device performance claim.",
+    "animation": "Finite for nine phases of the new driver, 5 iron, wedge and putter pose sampler; torso and sleeve skinning use Boofio local space.",
+    "clearance": "Below-hem trouser geometry and scalp coverage use the supplied Boofio topology. Check again if the character mesh changes."
+  },
+  "variants": {
+    "acapulco_gold": {
+      "file_sha256": "d6dcd6b426531b6c55bc3a1d158e5443db5a6cebf5613efc06ad8de5519de109",
+      "source_skin_joints": 66,
+      "garment_triangles": 35212,
+      "equipped_triangles": 67290,
+      "materials_in_wearable": 6,
+      "max_bind_error_m": 5.802003122390431e-08,
+      "max_abs_weight_sum_error": 1.1920928955078125e-07,
+      "finite_pose_samples": 36,
+      "max_distance_from_bind_over_shots_m": 0.78238
+    },
+    "founding_buds": {
+      "file_sha256": "77b15f44a2067108e7784dd35130f9d2026125f72d7ea4994bdabbd569367bb5",
+      "source_skin_joints": 66,
+      "garment_triangles": 13806,
+      "equipped_triangles": 44672,
+      "materials_in_wearable": 6,
+      "max_bind_error_m": 4.569191891512503e-08,
+      "max_abs_weight_sum_error": 0,
+      "finite_pose_samples": 36,
+      "max_distance_from_bind_over_shots_m": 0.22482
+    },
+    "founding_buds__acapulco_gold": {
+      "file_sha256": "590f5fd91541a4ffe81d2488714a7daeaeba8960226add5fee705e80becfb2e3",
+      "source_skin_joints": 66,
+      "garment_triangles": 49018,
+      "equipped_triangles": 75480,
+      "materials_in_wearable": 12,
+      "max_bind_error_m": 5.802003122390431e-08,
+      "max_abs_weight_sum_error": 1.1920928955078125e-07,
+      "finite_pose_samples": 36,
+      "max_distance_from_bind_over_shots_m": 0.78238
+    },
+    "founding_buds__purple_haze": {
+      "file_sha256": "d67aaf263f9da57af05b10ee528b9a13565a897b78f9a17b8fbc94b5ae5d824d",
+      "source_skin_joints": 66,
+      "garment_triangles": 50888,
+      "equipped_triangles": 77350,
+      "materials_in_wearable": 13,
+      "max_bind_error_m": 5.802003122390431e-08,
+      "max_abs_weight_sum_error": 1.1920928955078125e-07,
+      "finite_pose_samples": 36,
+      "max_distance_from_bind_over_shots_m": 0.78238
+    },
+    "purple_haze": {
+      "file_sha256": "55ddc1b451865c3aeb4e1171142eb156f1bfa83ca40a2e7b75ba60c903c0209a",
+      "source_skin_joints": 66,
+      "garment_triangles": 37082,
+      "equipped_triangles": 69160,
+      "materials_in_wearable": 7,
+      "max_bind_error_m": 5.802003122390431e-08,
+      "max_abs_weight_sum_error": 1.1920928955078125e-07,
+      "finite_pose_samples": 36,
+      "max_distance_from_bind_over_shots_m": 0.78238
+    }
+  },
+  "independent_blender_import": {
+    "version": "4.3.2",
+    "wearable_files": 3,
+    "fully_equipped_files": 5,
+    "checks": "One armature with 66 bones in each file. All garment geometry and visible equipped character geometry bound to that armature. Imported polygon totals match the generated triangle counts."
+  }
+}

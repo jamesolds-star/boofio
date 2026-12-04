@@ -1,0 +1,21 @@
+{
+  "browser": "138.0.7204.0",
+  "viewport": [
+    640,
+    432
+  ],
+  "source": "non-standard synthetic Gamepad, A bound to raw index 3 on real Richmond course",
+  "checks": [
+    "Plus opens pause",
+    "D-pad Down selects Bud Club",
+    "remapped A opens Bud Club",
+    "D-pad navigates the actual clubhouse",
+    "held B closes career once and leaves pause open",
+    "release then B resumes game",
+    "remapped A starts the actual shot meter",
+    "B locks backspin and launches a shot with a positive flight distance",
+    "Keyboard P, Down, Enter and Escape navigate the real pause and clubhouse, then resume the round"
+  ],
+  "sampledFlightHUD": "120 m",
+  "pageErrors": []
+}

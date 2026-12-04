@@ -1,0 +1,115 @@
+{
+  "artifact": "Putt_Putt_Give_Cup_Quickplay.html",
+  "bytes": 18997977,
+  "sha256": "a546deb346d9ae4495fd9078bd4655278e7db0f82fcbe048637d1a05a72b124b",
+  "verifiedAssets": 70,
+  "modules": 49,
+  "renderer": "Chromium, WebGL, ANGLE SwiftShader",
+  "entryPoint": "Pause > Play Sativa Cup > Pause > Watch CPU shot",
+  "directFile": {
+    "origin": "file",
+    "tee": "Boofio",
+    "rival": {
+      "actor": "Haze",
+      "equipment": "driver_seed",
+      "kit": "haze",
+      "replayRival": "haze",
+      "replayStroke": "1",
+      "replayPhase": "address"
+    },
+    "flight": {
+      "actor": "Haze",
+      "equipment": "driver_seed",
+      "kit": "haze",
+      "replayRival": "haze",
+      "replayStroke": "1",
+      "replayPhase": "flight"
+    },
+    "scoreBefore": [
+      "Stroke 1",
+      "E"
+    ],
+    "scoreAfterReplay": [
+      "Stroke 1",
+      "E"
+    ],
+    "scoutResult": "Green \u00b7 391 m from mapped tee \u00b7 0 m to pin \u00b7 -6.5 m elevation change",
+    "scoutRaster": {
+      "colors": 84,
+      "width": 896,
+      "height": 276
+    },
+    "careerStores": [
+      "days",
+      "profiles",
+      "rounds"
+    ],
+    "careerUnchanged": true,
+    "resumedPlayerStroke": 2,
+    "workers": [
+      "blob:null/3ea5e229-c116-4b2c-9566-ec02f2e685dd"
+    ],
+    "scriptErrors": [],
+    "externalRequests": []
+  },
+  "localhost": {
+    "origin": "http",
+    "tee": "Boofio",
+    "rival": {
+      "actor": "Haze",
+      "equipment": "driver_seed",
+      "kit": "haze",
+      "replayRival": "haze",
+      "replayStroke": "1",
+      "replayPhase": "address"
+    },
+    "flight": {
+      "actor": "Haze",
+      "equipment": "driver_seed",
+      "kit": "haze",
+      "replayRival": "haze",
+      "replayStroke": "1",
+      "replayPhase": "flight"
+    },
+    "scoreBefore": [
+      "Stroke 1",
+      "E"
+    ],
+    "scoreAfterReplay": [
+      "Stroke 1",
+      "E"
+    ],
+    "scoutResult": "Green \u00b7 391 m from mapped tee \u00b7 0 m to pin \u00b7 -6.5 m elevation change",
+    "scoutRaster": {
+      "colors": 84,
+      "width": 896,
+      "height": 276
+    },
+    "careerStores": [
+      "days",
+      "profiles",
+      "rounds"
+    ],
+    "careerUnchanged": true,
+    "resumedPlayerStroke": 2,
+    "workers": [
+      "http://127.0.0.1:45739/rivals/match-worker.mjs"
+    ],
+    "scriptErrors": [],
+    "externalRequests": []
+  },
+  "screenshots": {
+    "address": {
+      "filename": "quickplay-cup-address.jpg",
+      "width": 774,
+      "height": 464,
+      "sha256": "6919b18e11f64f47dcf7ce838331dcb2c79dba443cbd5842acc5eaa920b52fcf"
+    },
+    "flight": {
+      "filename": "quickplay-cup-flight.jpg",
+      "width": 774,
+      "height": 464,
+      "sha256": "1402e79207c08f03f4e0f2bedb9747da87c995bc8aba33a4c53f69ddc8da1161"
+    }
+  }
+}

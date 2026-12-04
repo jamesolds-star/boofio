@@ -1,0 +1,113 @@
+{
+  "method": "Fresh Chromium context. Nine complete playable Richmond holes from ordinary keyboard/aim/club controls. Presentation clock sampled at lock, contact, settle and result. No career seeding or direct balance writes. Normal Bud Club purchase buttons and actual in-hand WebGL equipment IDs.",
+  "browser": "138.0.7204.0",
+  "scorecard": [
+    {
+      "hole": 1,
+      "score": 3,
+      "bp": 85,
+      "walletAfterPayout": 47
+    },
+    {
+      "hole": 2,
+      "score": 3,
+      "bp": 170,
+      "walletAfterPayout": 64
+    },
+    {
+      "hole": 3,
+      "score": 3,
+      "bp": 255,
+      "walletAfterPayout": 111
+    },
+    {
+      "hole": 4,
+      "score": 3,
+      "bp": 340,
+      "walletAfterPayout": 93
+    },
+    {
+      "hole": 5,
+      "score": 3,
+      "bp": 425,
+      "walletAfterPayout": 140
+    },
+    {
+      "hole": 6,
+      "score": 3,
+      "bp": 510,
+      "walletAfterPayout": 77
+    },
+    {
+      "hole": 7,
+      "score": 3,
+      "bp": 595,
+      "walletAfterPayout": 124
+    },
+    {
+      "hole": 8,
+      "score": 3,
+      "bp": 680,
+      "walletAfterPayout": 171
+    },
+    {
+      "hole": 9,
+      "score": 3,
+      "bp": 765,
+      "walletAfterPayout": 218
+    }
+  ],
+  "purchases": [
+    {
+      "finish": "sprout",
+      "cost": 30,
+      "hole": 1,
+      "balance": 17,
+      "runtime": {
+        "club": "driver_sprout",
+        "actor": "Boofio",
+        "selector": "equipped"
+      },
+      "reloadVerified": true
+    },
+    {
+      "finish": "flower",
+      "cost": 65,
+      "hole": 3,
+      "balance": 46,
+      "runtime": {
+        "club": "driver_flower",
+        "actor": "Boofio",
+        "selector": "equipped"
+      }
+    },
+    {
+      "finish": "acapulco-gold",
+      "cost": 110,
+      "hole": 5,
+      "balance": 30,
+      "runtime": {
+        "club": "driver_acapulco-gold",
+        "actor": "Boofio",
+        "selector": "equipped"
+      }
+    },
+    {
+      "finish": "diamond-dust",
+      "cost": 175,
+      "hole": 9,
+      "balance": 43,
+      "runtime": {
+        "club": "driver_diamond-dust",
+        "actor": "Boofio",
+        "selector": "equipped"
+      },
+      "reloadVerified": true
+    }
+  ],
+  "lifetimeBP": 765,
+  "earnedSeed": 423,
+  "spentSeed": 380,
+  "finalSeed": 43,
+  "pageErrors": []
+}

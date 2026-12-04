@@ -1,0 +1,167 @@
+﻿cue_id,spoken_text,script_condition,status,disabled_reason,requires_completed_clip,recording_filename
+TEE-001,"Boof, you handle the golf. I brought the grass. Bit embarrassing. They've got heaps.",First arrival at the tee,Mapped,,,ash_tee_001.wav
+TEE-002,"I brought three things. Tees, weed... Good. Both of them.",First session at the tee,Mapped,,,ash_tee_002.wav
+TEE-003,Prince's eighth. Par four. I wrote it on a rolling paper. We'll have to go from memory now.,A round begins on the eighth hole of the Prince’s course,Mapped,,,ash_tee_003.wav
+TEE-004,I owe you an apology for last round. Found my grinder. Still think you took it.,Starting another round,Mapped,,,ash_tee_004.wav
+TEE-005,Back already? Same tee. Same brother. Different brownie. Could be a completely different sport.,First tee after replaying a completed hole,Mapped,,,ash_tee_005.wav
+TEE-006,"It's a par four. Driver, iron, putt, putt. Look at that. High as balls and I can still count to par.","First tee of a par four, player ready",Mapped,,,ash_tee_006.wav
+TEE-007,One button and you get a bird's-eye view? My edible takes forty minutes.,Overhead map opened for the first time,Mapped,,,ash_tee_007.wav
+TEE-008,"Go on, scan it. I read greens by eye. Also identified oregano by eye. Whole lasagne was a write-off.",Player heads to the aiming scan,Mapped,,,ash_tee_008.wav
+TEE-009,Third look. The fairway hasn't moved. I know because that was also my concern when the edible kicked in.,Overhead view reopened three times before a shot,Mapped,,,ash_tee_009.wav
+TEE-010,"Uphill. Take more club. That green's higher than me, and I just apologised to your golf bag.",Rangefinder marks an uphill target,Mapped,,,ash_tee_010.wav
+TEE-011,Downhill. You get free carry. It's the golf equivalent of finding a nug in your jacket.,Rangefinder marks a downhill target,Mapped,,,ash_tee_011.wav
+TEE-012,Headwind. Take more club. See this smoke coming back into my face? That's my wind tunnel.,Material headwind before a full shot,Mapped,,,ash_tee_012.wav
+TEE-013,Wind's helping. Take a little off. No point putting a whole ounce into a shot the breeze is paying for.,Strong tailwind before a full shot,Mapped,,,ash_tee_013.wav
+TEE-014,"Start it left. My smoke's going right. You wanted a rangefinder, Mum gave you me.",Crosswind blowing toward golfer’s right,Mapped,,,ash_tee_014.wav
+TEE-015,Barely a breath of wind. That little cloud of weed smoke by your shoulder's a private matter.,Near-calm wind at address,Mapped,,,ash_tee_015.wav
+TEE-016,That's a long way down. Last time I dropped that far the gummy had worn off and I was in a garden centre.,First encounter with a steep drop from tee to target,Held for telemetry,The opening target on the only playable hole drops about 1.2 m over 216 m. No first steep-drop encounter is tracked.,,ash_tee_016.wav
+SWG-001,"Driver. Big head, huge sweet spot. Basically me forty minutes into a brownie.",Driver selected on the tee,Mapped,,,ash_swg_001.wav
+SWG-002,An iron off the tee. Leaving yourself a sensible second shot. I didn't even know our family had a low-dose option.,Iron chosen in place of driver on the tee,Mapped,,,ash_swg_002.wav
+SWG-003,"It's a five or a seven, mate. You picked a strain called Intergalactic Nanna with less research.",Player switches repeatedly between a five iron and a seven iron before a shot,Mapped,,,ash_swg_003.wav
+SWG-004,Half a wedge. Where was this sense of portion control when you cut my birthday brownie?,Half-wedge selected,Mapped,,,ash_swg_004.wav
+SWG-005,"Pick a line, Boof. I've ordered a kebab on edibles faster than this.",Repeated aim changes without starting,Mapped,,,ash_swg_005.wav
+SWG-006,Club up. Into this wind a high shot just hangs there. Lovely quality in a brownie. Bloody useless in a seven iron.,Headwind into a long approach,Mapped,,,ash_swg_006.wav
+SWG-007,Right on the mark. That settles who's cutting the hash brownies at Christmas.,Power locked close to target mark. Deliver only after contact,Mapped,,,ash_swg_007.wav
+SWG-008,A microdose of driver. Shall we give it twenty minutes and see if it goes any further?,Driver locked below 45 percent on a full tee shot,Mapped,,,ash_swg_008.wav
+SWG-009,Full-strength swing. Little warning on the dispensary packet. May cause sudden loss of fairway.,Power lock exceeds the shift-risk threshold,Mapped,,,ash_swg_009.wav
+SWG-010,Topspin. Lovely. A tidy roll that doesn't leave half the contents on my carpet.,Topspin chosen on a full shot,Mapped,,,ash_swg_010.wav
+SWG-011,"Want it to check up, do you? Backspin. If it comes back, ask where my grinder is.",Backspin chosen on an approach,Mapped,,,ash_swg_011.wav
+SWG-012,Double backspin. You want it coming back like me halfway home without the stash tin.,Super backspin chosen on an approach,Mapped,,,ash_swg_012.wav
+SWG-013,A little draw. That's what you said before you finished my joint.,Right-handed golfer commits a single draw shape and it visibly curves,Mapped,,,ash_swg_013.wav
+FLT-001,"Soft fade, right back on line. I can't get a smoke ring through a window that wide.",Rightward shot shaping brings the ball back toward target,Mapped,,,ash_flt_001.wav
+FLT-002,"Left, then right. Ball got halfway out the door and remembered its grinder.",Ball visibly curves one way then the other in flight,Mapped,,,ash_flt_002.wav
+FLT-003,Kept it under the wind. Beautiful little stinger. Stealthier than a flatmate with a dry-herb vape.,Low flight holds beneath a material headwind,Mapped,,,ash_flt_003.wav
+FLT-004,"That's higher than me, and I just said well played to a tee marker.",Apex exceeds a high flight threshold,Mapped,,,ash_flt_004.wav
+FLT-005,Still airborne. I had a whole edible thought and forgot it twice.,Long hang time on a full drive,Mapped,,,ash_flt_005.wav
+FLT-006,So far left it's joined a hemp co-op. They're voting on a name.,Large confirmed miss left of aim line,Mapped,,,ash_flt_006.wav
+FLT-007,See where it went? Right. Same direction as my smoke. That's two reliable witnesses and you.,Crosswind carries a shot right of its original aim line,Mapped,,,ash_flt_007.wav
+FLT-008,Striped it. I stood up to clap. This edible had me convinced I was already standing.,Long straight drive lands in the fairway,Mapped,,,ash_flt_008.wav
+FLT-009,That's the longest I've seen you keep anything straight since Mum asked whose bong that was.,Long drive settles near the middle of the fairway,Mapped,,,ash_flt_009.wav
+FLT-010,Two hundred metres on the fly. About the radius I searched when you put my grinder somewhere safe.,Drive carries at least 200 metres,Mapped,,,ash_flt_010.wav
+FLT-011,Flew the green. Classic second brownie. First one was going to get you there.,Approach comes to rest past the back of the green,Mapped,,,ash_flt_011.wav
+FLT-012,"That's a grower, mate. Eight weeks under a grow light, it'll reach the green.","Approach stops short of the green, well outside putting range",Mapped,,,ash_flt_012.wav
+FLT-013,Lovely hook. My joints look like that when I fall asleep on the tin.,"A practice drive hooks badly left relative to the intended line, for a right-handed golfer",Held for telemetry,"A hook and right-handed avatar are observable, but the current game has no practice-only round.",,ash_flt_013.wav
+FLT-014,Dry fairway. Look how much extra roll you get. My papers cost six bucks.,Dry conditions and a long confirmed rollout on firm fairway,Mapped,,,ash_flt_014.wav
+LIE-001,Back on short grass. Shame. I was starting to recognise that strain.,Recovery from rough finishes on fairway,Mapped,,,ash_lie_001.wav
+LIE-002,All that fairway and you found the only bit they sell by the ounce.,Shot settles in rough,Mapped,,,ash_lie_002.wav
+LIE-003,"Back in the weeds. Do they stamp your little loyalty card, or what?",Player returns to rough on a later stroke,Mapped,,,ash_lie_003.wav
+LIE-004,"More loft. That grass can grab the hosel. Christ, I'm baked and I still know what a hosel is.",Address in deep rough with an iron,Held for telemetry,The mapped hole labels ordinary rough only; it provides no deep-rough surface.,,ash_lie_004.wav
+LIE-005,See how the long stuff killed the run? Sticky grass. Probably should've bought less of it.,First landing in rough followed by very little run,Mapped,,,ash_lie_005.wav
+LIE-006,The fringe is just the green wearing a hemp cardigan. Go on. Tell me I'm wrong.,Approach finishes on fringe,Mapped,,,ash_lie_006.wav
+LIE-007,"Firmer off the fringe. That first bit of grass takes pace off. Finally, my grass research counts for something.","Putter selected on fringe, aimed onto green",Mapped,,,ash_lie_007.wav
+LIE-008,A bowl that big and all you've packed in it is one ball.,Shot settles in bunker,Mapped,,,ash_lie_008.wav
+LIE-009,"Let the bounce do the work. I'd demonstrate, but I've got hash on both thumbs.",Address in greenside bunker with wedge selected,Mapped,,,ash_lie_009.wav
+LIE-010,"Still in the bowl? Mate, puff, puff, pass. Other people are waiting.",Bunker shot finishes in the same bunker,Mapped,,,ash_lie_010.wav
+LIE-011,"Out of the sand and safely on. See, that's a recovery. Mine involved a gummy and two days off.",Bunker escape finishes safely on green,Mapped,,,ash_lie_011.wav
+LIE-012,"Sand to tap-in. Oh, piss off. How am I getting smoked by a bloke I taught to tie his shoes?",Bunker escape settles inside tap-in range,Mapped,,,ash_lie_012.wav
+LIE-013,"You got it out of the bowl. Nobody specified which postcode. Relax, I know people at the dispensary there.",Bunker shot carries across green and settles beyond it,Mapped,,,ash_lie_013.wav
+LIE-014,Came down like a cat on carpet. What strain is that wedge?,High wedge lands on green and stops close to first landing point,Mapped,,,ash_lie_014.wav
+LIE-015,One hop. Handbrake. Somebody told that ball Mum could smell the weed.,Wedge bites sharply on first bounce and nearly stops,Mapped,,,ash_lie_015.wav
+LIE-016,It came back to you. Mark the date. I've been trying that with my grinder since Easter.,Wedge reverses direction towards player after landing,Mapped,,,ash_lie_016.wav
+LIE-017,So that's what you meant by a long roll. Bit disappointed. I brought papers.,Topspin shot rolls substantially beyond first landing,Mapped,,,ash_lie_017.wav
+LIE-018,Pin high. You got the dose right. We can talk about direction when the room stops moving.,Approach finishes pin-high with lateral distance remaining,Mapped,,,ash_lie_018.wav
+LIE-019,That was a microdose of wedge. Did you want the green to feel anything?,Wedge finishes short of intended green,Mapped,,,ash_lie_019.wav
+LIE-020,"Is that a prescription wedge, or can anyone get one?",Approach rests within tap-in range. No prior claim about contact quality,Mapped,,,ash_lie_020.wav
+LIE-021,That's proper backspin. Last thing I saw reverse that fast was Dad when he smelt the skunk in my flat.,Approach pulls back substantially,Mapped,,,ash_lie_021.wav
+LIE-022,"Water hazard. Let it go, Boof. I've already lost a vape rescuing a vape. That's how they get you.",Ball settles in water and the game confirms a water penalty,Mapped,,,ash_lie_022.wav
+LIE-023,"Out of bounds. White stakes. Different property. Hang on, is that my old dealer's place?",Out-of-bounds penalty confirmed on the player’s shot,Mapped,,,ash_lie_023.wav
+LIE-024,Stroke and distance. They charge you twice for the same mistake. Remind me to open a dispensary here.,"First shot after a penalty, back at previous spot",Mapped,,,ash_lie_024.wav
+LIE-025,Wet green took the pace right off. Same thing happened to my joint. You look happier about yours.,Rain is falling and the ball checks quickly on the wet green,Mapped,,,ash_lie_025.wav
+LIE-026,"One forty-three. Seven iron for you. I'd take an eight, but I'm higher up.","Dry practice on Prince’s eighth. Player is 143 metres from the pin, holding a seven iron",Held for telemetry,"The course, distance, club and dry preset are observable; the preset also awards career progress and does not establish a practice round.",,ash_lie_026.wav
+LIE-027,Inside four metres with a seven. I'm getting a contact high off your golf. This is new for us.,A seven-iron approach stops on the green between three and four metres from the pin,Mapped,,,ash_lie_027.wav
+GRN-001,"Uphill. Give it a little extra. Put the vape down, Boofio. I meant pace.",Uphill putt at address,Mapped,,,ash_grn_001.wav
+GRN-002,Downhill. Soft hands. Like you're taking the last gummy and I'm still awake.,Downhill putt at address,Mapped,,,ash_grn_002.wav
+GRN-003,Bent right at the end. Looks exactly like that joint you rolled on the bus.,Putt turns noticeably right late in its run. Speak once it settles,Mapped,,,ash_grn_003.wav
+GRN-004,"Uphill, then left. I can read all that and the edible packet is still upside down.",Uphill putt with an observable left break,Mapped,,,ash_grn_004.wav
+GRN-005,From out there? Give us a look at that putter. I want to know what it's laced with.,Long lag putt finishes within tap-in distance,Mapped,,,ash_grn_005.wav
+GRN-006,High side. A good player's miss. I miss high all the time. Apparently mine doesn't count.,Putt misses on high side of a known cross-slope,Mapped,,,ash_grn_006.wav
+GRN-007,You needed to aim higher. Our family's been getting high for generations and this is where you let us down?,Putt misses on low side of a known cross-slope,Mapped,,,ash_grn_007.wav
+GRN-008,"Perfect line. Absolutely no legs. Indica, I'm guessing.",Putt tracks close to correct line and stops short,Mapped,,,ash_grn_008.wav
+GRN-009,That was a five-milligram putt. You gave it the whole brownie.,Putt passes very close to cup and finishes well long,Mapped,,,ash_grn_009.wav
+GRN-010,Missed by a rolling paper. One of those thin ones you buy when you owe me money.,Putt passes narrowly outside rim without holing,Mapped,,,ash_grn_010.wav
+GRN-011,The cup took one drag and passed it straight back.,Reserve until the game can confirm actual cup-rim contact and exit,Held for telemetry,"The solver reports capture and near misses, but has no rejected rim-contact event.",,ash_grn_011.wav
+GRN-012,"Normally I'd give you that. You still owe me half a gummy, though. I'm keeping very accurate books.",Player faces a tap-in after a missed putt,Mapped,,,ash_grn_012.wav
+GRN-013,You read both breaks? I've read “resealable” on this gummy bag four times and I still need scissors.,Putt holes after a measured change in break direction,Mapped,,,ash_grn_013.wav
+GRN-014,That went in? Right. I've misjudged two things today. You and half a brownie.,Holed putt from beyond 3 m,Mapped,,,ash_grn_014.wav
+GRN-015,"Excellent line. If the hole gets the munchies and comes looking for it, you're in.",Putt stops short of the cup,Mapped,,,ash_grn_015.wav
+GRN-016,Want me to exhale? One good puff and that's in.,Putt stops within one ball width of the front of the cup,Mapped,,,ash_grn_016.wav
+GRN-017,"Right past it. If that ball comes back with rolling papers, I take it all back.",Ball runs well beyond the hole,Mapped,,,ash_grn_017.wav
+GRN-018,That's a beauty. Hurt to say that out loud. Cottonmouth and professional jealousy.,Putt holes after visibly breaking on the slope,Mapped,,,ash_grn_018.wav
+CRD-001,Regulation par. Four strokes of CBD oil. I felt absolutely nothing.,Par on a par four,Mapped,,,ash_crd_001.wav
+CRD-002,"Level par. Good. Since that edible kicked in, that's the only thing that is.",Hole completed at par on any hole,Mapped,,,ash_crd_002.wav
+CRD-003,"Par from the sand. You could find a dropped joint at the beach, couldn't you?",Saved par after playing from a bunker,Mapped,,,ash_crd_003.wav
+CRD-004,"If Mum asks, I read that birdie putt. If she asks how, leave the brownie out of it.",Birdie after a breaking putt,Mapped,,,ash_crd_004.wav
+CRD-005,Three on a par four? Give me the card. I'm too baked to add and suddenly very keen to check.,Birdie on a par four,Mapped,,,ash_crd_005.wav
+CRD-006,"Lovely birdie. Bit inconsiderate. I was enjoying being the gifted, stoned one.",Holed for birdie. alternate to the score call,Mapped,,,ash_crd_006.wav
+CRD-007,"It's a bogey, Boof. Weed blurs the edges. It doesn't change arithmetic.",Hole completed one over par,Mapped,,,ash_crd_007.wav
+CRD-008,"Double bogey. I'd say let's both forget it, but I had an edible. I've done my half.",Hole completed two over par,Mapped,,,ash_crd_008.wav
+CRD-009,Two under? I need the wrapper off that brownie. Could be an eagle. Could be Thursday.,Holed for eagle,Mapped,,,ash_crd_009.wav
+CRD-010,A hole in one. Shit. I ate one brownie and missed the entire middle of golf.,Hole in one,Mapped,,,ash_crd_010.wav
+CRD-011,"Three putts. At least when a joint goes round, somebody else gets a turn.",Hole completed with exactly three putts,Mapped,,,ash_crd_011.wav
+CRD-012,"Bogey, then birdie. Whatever strain that second golfer's on, keep his number.",Birdie immediately after a bogey,Mapped,,,ash_crd_012.wav
+CRD-013,"I'm proud of you. If you tell anyone, I was baked and looking at a duck.",Birdie confirmed,Mapped,,,ash_crd_013.wav
+CRD-014,"Seven, Boof. You can roll the scorecard into a joint. The seven will be on the inside.",Player holes out with a score of seven strokes,Mapped,,,ash_crd_014.wav
+CRD-015,"Two birdies on the trot. Tell you what, little brother. You can have the good grinder when I die.",Score screen opens on a second consecutive birdie,Mapped,,,ash_crd_015.wav
+CLB-001,Boof Points. You get rewarded for being Boofio. I'm baked every day. Where's my loyalty card?,BP reward credited,Mapped,,,ash_clb_001.wav
+CLB-002,Seed Money. A little pot that grows. Dad always said one of us would go into finance.,Seed Money credited without a level-up,Mapped,,,ash_clb_002.wav
+CLB-003,You're a level higher. So am I. Who cut these brownies into career milestones?,Player gains a level,Mapped,,,ash_clb_003.wav
+CLB-004,Founding Buds? You turned up after I'd rolled everything. That's a guest cap.,Player equips the Founding Buds cap,Mapped,,,ash_clb_004.wav
+CLB-005,Now turn round. Yep. That Purple Haze jacket says “ask me about terpenes” from both sides.,Purple Haze jacket equipped,Mapped,,,ash_clb_005.wav
+CLB-006,Gold suits you. You look like you own a dispensary and make the staff call you Coach.,Acapulco Gold jacket equipped,Mapped,,,ash_clb_006.wav
+CLB-007,"Your driver's sprouted. Aw, its first little bud. I'm taking a photo before you introduce it to a tree.",Sprout driver upgrade earned,Mapped,,,ash_clb_007.wav
+CLB-008,Your driver's in flower. Nice healthy bud. The basil you left at my place would like a word.,Flower driver upgrade earned,Mapped,,,ash_clb_008.wav
+CLB-009,Acapulco Gold. Beautiful driver. Stop sniffing the head cover.,Acapulco Gold driver newly equipped,Mapped,,,ash_clb_009.wav
+CLB-010,"Diamond Dust. Finally, a little concentrate in your bag.",Diamond Dust driver newly equipped,Mapped,,,ash_clb_010.wav
+CLB-011,"Just looking? You do this at the dispensary. Sniff every jar, then buy papers.",Gold or diamond finish previewed but not purchased,Mapped,,,ash_clb_011.wav
+CLB-012,Sativa Flight. Says “uplifting.” So did that brownie. I spent an hour on the laundry floor.,Sativa Flight club family selected,Mapped,,,ash_clb_012.wav
+CLB-013,"Indica Touch. Soft hands on the green, absolutely no plans after lunch.",Indica Touch club family selected,Mapped,,,ash_clb_013.wav
+CLB-014,Daily Grind? I've brought mine. Oh. Yours has rules.,First visit to the Daily Grind screen for the course day,Mapped,,,ash_clb_014.wav
+CLB-015,One more Daily Grind? That's exactly what you said three bowls ago.,Repeat attempt on the same Daily Grind,Mapped,,,ash_clb_015.wav
+CLB-016,You've finished the Daily Grind and there's no kief on the carpet. Personal best.,Daily objective bonus credited,Mapped,,,ash_clb_016.wav
+CLB-017,"Three bears and two baked brothers. If Goldilocks rings, tell her we're full.",Sativa Cup field introduced,Mapped,,,ash_clb_017.wav
+CLB-018,Clementine reckons it's the citrus terpenes. Funny how the terpenes have shoulders.,Clementine finishes a long fairway drive,Mapped,,,ash_clb_018.wav
+CLB-019,Kush takes less club and finds the middle. A bear named after weed has just taught you restraint.,Kush takes less club than Boofio on a comparable tee shot and finds the fairway,Held for telemetry,All Richmond rivals take Driver from the tee. Kush cannot take less club than Boofio.,,ash_clb_019.wav
+CLB-020,See that check? First Purple Haze I've ever seen stop exactly where it meant to.,Haze's approach checks sharply on the green. Use only when the actual replay shows the check,Mapped,,,ash_clb_020.wav
+CLB-021,"You won the Sativa Cup. I'm proud of you, Boof. Repeat that and I'll blame the edible.",Boofio wins the Sativa Cup outright,Mapped,,,ash_clb_021.wav
+CLB-022,Joint first. You keep the trophy. Read the first word again.,Finishing tied for first in the cup,Mapped,,,ash_clb_022.wav
+CLB-023,"You spent your seed money on a cap. Look at you, reinvesting in the overheads.",Buying the first cap with Seed Money,Mapped,,,ash_clb_023.wav
+CLB-024,Diamond driver. Move the bong. This one's getting the glass cabinet.,Equipping a diamond driver,Mapped,,,ash_clb_024.wav
+CLB-025,Eighty-five Boof Points. I supplied the weed and the emotional support. When does payroll come through?,First award of exactly 85 Boof Points after a birdie,Mapped,,,ash_clb_025.wav
+ARC-001,"Mum asked what we're doing. I wrote, “Enjoying the grass.” That's two honest answers for the price of one.","First tee on a new round, once controls are idle",Mapped,,,ash_arc_001.wav
+ARC-002,There. A photo of grass I can send Mum without cropping out a bong.,Drive finishes on fairway,Mapped,,ARC-001,ash_arc_002.wav
+ARC-003,"Mum saw the fairway picture. “How stoned are you?” I said, “Why?” “You sent it to me six times.”",Hole finished,Mapped,,ARC-002,ash_arc_003.wav
+ARC-004,Downhill. Treat the pace like an edible. Easy to wish you'd had a little more.,"First putt of a hole is downhill, during green read",Mapped,,,ash_arc_004.wav
+ARC-005,Ah. Both halves of the edible before the first half kicked in. Classic you.,Putt rolls past the cup and finishes long,Mapped,,ARC-004,ash_arc_005.wav
+ARC-006,Two putts. Edible rules would've saved you one of those and an awful afternoon at IKEA.,The very next putt holes out. Exactly two putts taken on this hole,Mapped,,ARC-005,ash_arc_006.wav
+ARC-007,Think of the ball as a nug you dropped in my carpet. Suddenly you've got focus.,Shot finishes in deep rough or rough,Mapped,,,ash_arc_007.wav
+ARC-008,"Out first go? When it was an eighth in my actual rug, you said it belonged to the house now.",Immediate recovery finishes on fairway or green,Mapped,,ARC-007,ash_arc_008.wav
+ARC-009,Good save. Come round Sunday. Bring that wedge. There's still an eighth in the rug.,Hole finished at par or better,Mapped,,ARC-008,ash_arc_009.wav
+ARC-010,"Oh, you can make things come back? Show my weed grinder that trick.",Backspin locked and strike already audible. Speak only if there is room in flight,Mapped,,,ash_arc_010.wav
+ARC-011,Look at it coming back to you. In my head it's carrying my grinder and a little apology note.,Ball's ground travel measurably reverses along shot line,Mapped,,ARC-010,ash_arc_011.wav
+ARC-012,My weed grinder's been at yours so long I've filled out a change-of-address card for it. I'll leave it in the cup.,Hole finished,Mapped,,ARC-011,ash_arc_012.wav
+ARC-013,Greenside bunker. I'm naming a strain after that shot. Beige Regret.,Shot settles in a greenside bunker,Mapped,,,ash_arc_013.wav
+ARC-014,Out in one. Beige Regret's a fast-acting hybrid. That goes on the jar.,First escape from that bunker finishes on the green,Mapped,,ARC-013,ash_arc_014.wav
+ARC-015,"Beige Regret, final strain review. Sand up front. Smug little prick on the finish.",Par saved,Mapped,,ARC-014,ash_arc_015.wav
+ARC-016,My rolling paper says left to right. They charge you all that money for a flag that does the same thing.,Course wind reads as a clear left-to-right crosswind at address,Mapped,,,ash_arc_016.wav
+ARC-017,Moving right. An apology to the rolling paper whenever you're ready.,Neutral-shaped shot shows measurable right drift in flight,Mapped,,ARC-016,ash_arc_017.wav
+ARC-018,"Middle of the fairway. You can keep that rolling paper. Actually, give it back. It's my last one.",The same ball rests safely on fairway. Let the line wait until the quiet walk-up on this hole,Mapped,,ARC-017,ash_arc_018.wav
+IDL-001,I can smell weed. God. For a second I thought there was a third brother.,"Long idle, club already chosen",Mapped,,,ash_idl_001.wav
+IDL-002,Sorry about the crinkle. Munchies. Who individually wraps a biscuit like it's evidence?,"Rare pause at address, at least twelve seconds without input or speech",Mapped,,,ash_idl_002.wav
+IDL-003,This scorecard's terrible rolling paper. Purely an observation. Is there a spare scorecard?,"Rare sustained idle at tee, before meter starts",Mapped,,,ash_idl_003.wav
+IDL-004,Flag's dead still. The breeze I can feel is me blowing on a hot chip. Good weed.,"Rare idle with near-calm course wind, before meter starts",Held for telemetry,Even in perfectly calm conditions the rendered flag still waves.,,ash_idl_004.wav
+IDL-005,Tailwind. Free delivery. Even my weed bloke wants nine bucks for that.,"Tailwind at least 3 m/s aligned with aim, during quiet setup",Mapped,,,ash_idl_005.wav
+IDL-006,Rain's soaked my socks. Weed's in three bags. Interesting to see my priorities laid out.,"Live or practice rain, long gap before swing",Mapped,,,ash_idl_006.wav
+IDL-007,"If I sound far away, I'm under the scorecard keeping my last rolling paper dry.","Live or practice rain, idle with sound clear",Mapped,,,ash_idl_007.wav
+IDL-008,Proper crosswind. My left ear just got a contact high off my right pocket.,"High crosswind, quiet setup and no player input",Mapped,,,ash_idl_008.wav
+IDL-009,This weed's incredible. I can hear your eyebrows reading the green.,Open green scan left idle for at least ten seconds,Mapped,,,ash_idl_009.wav
+IDL-010,I'm so high I can hear the grass growing. Take your time. I'd like to hear the second verse.,"Material pause while reading a green, well clear of a putt",Mapped,,,ash_idl_010.wav
+IDL-011,You can restart the whole hole? Wish I'd known that before the second gummy.,First pause following a clean restart of a practice hole,Held for telemetry,A weather preset or round reset does not identify a clean restart of a practice hole.,,ash_idl_011.wav
+IDL-012,I like this bit. Just us and the smell of cut grass. The other smell is also technically cut grass.,A rare pause after both brothers have had a good hole,Held for telemetry,Ash does not play a scored ball. There is no pair of completed brother scores.,,ash_idl_012.wav
+SNP-001,"Pin high. Finally, company.",An approach settles pin-high,Mapped,,,ash_snp_001.wav
+SNP-002,Sticky little bastard.,A wedge checks sharply at the first bounce,Mapped,,,ash_snp_002.wav
+SNP-003,Microdosed it.,Short putt comes to rest on line,Mapped,,,ash_snp_003.wav
+SNP-004,Lovely bowl. Terrible ashtray.,First bounce in a greenside bunker,Mapped,,,ash_snp_004.wav
+SNP-005,One Rizla wide.,A putt narrowly misses the cup,Mapped,,,ash_snp_005.wav
+SNP-006,Joint effort. Mostly me.,Boofio holes a pressure putt with a confirmed read,Held for telemetry,A scouting view or a holed putt does not confirm the read and pressure described by the line.,,ash_snp_006.wav
+SNP-007,Nice draw. Who rolled it?,The ball curves smoothly toward target,Mapped,,,ash_snp_007.wav
+SNP-008,"Proper top-shelf gear, that.",Club upgrade notification confirms Diamond Dust,Mapped,,,ash_snp_008.wav

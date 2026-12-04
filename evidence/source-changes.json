@@ -1,0 +1,221 @@
+{
+  "base": "Putt_Putt_Give_Playtest.zip",
+  "meaning": "null base_sha256 means this relative path is new in the Cup edition. Preserve any independently changed Mac file and merge the related feature.",
+  "entries": [
+    {
+      "path": "animation/address.test.mjs",
+      "base_sha256": null,
+      "cup_sha256": "21f634435ef54247aabd650033fdb856e9a78224015fe8ace638ad5bc07b246e"
+    },
+    {
+      "path": "animation/boofio-address.mjs",
+      "base_sha256": null,
+      "cup_sha256": "37b32d578056935dc541cfd530682ee53ea72e4d2008cea02abed06ed0154cc9"
+    },
+    {
+      "path": "richmond/index.html",
+      "base_sha256": "4af1c40926aba91eba4d0d37039c03ffd807bdb418e371a538b2fb0c12fa07ac",
+      "cup_sha256": "f11001c0e2567d1a52a01514dbc3824baf4919cfd80d00ba0dd05fa1218cec40"
+    },
+    {
+      "path": "richmond/src/boofio.mjs",
+      "base_sha256": "e42b36eb08dfca8a5cfd79efe3a4450c81d75cfb7f23c0f5c6fd1e9f20bc0f29",
+      "cup_sha256": "f3aa6ab372f02e23b10f8ffad9123f9c462fa23c769058a4f83f4258c788828f"
+    },
+    {
+      "path": "richmond/src/clubhouse.css",
+      "base_sha256": "5d8e87eaa9d94ea0b88a16548a09ab5149256f9a63bab586f202d80c62c35125",
+      "cup_sha256": "df87bd7ff921632354acb3eb72a0ce2529eb5cec6cff9bf6a39144c1f1d79ea6"
+    },
+    {
+      "path": "richmond/src/cup-playback.mjs",
+      "base_sha256": null,
+      "cup_sha256": "b7f0f592e5e2928c130f396361155350f86012e5629e9204b8241fc47a2cf7f7"
+    },
+    {
+      "path": "richmond/src/cup.mjs",
+      "base_sha256": "4ee47af9c6dc1b261b741a4028577b14908cfb04692b7e89b9b1a1830de1a74d",
+      "cup_sha256": "6196ed44138c236dd9f23f5f1846373bc9f7bfd5133dd98152495aa3e94d41b6"
+    },
+    {
+      "path": "richmond/src/play.mjs",
+      "base_sha256": "c78884253020c8d27b1a1e08eb1cd515cfa3b7f979dcc7e9da1b16820fb8bd4c",
+      "cup_sha256": "bb70b982131c1f09a800a653b5e342511a6656e332ce5935ee3e4c36c382a7af"
+    },
+    {
+      "path": "richmond/src/replay-controls.mjs",
+      "base_sha256": null,
+      "cup_sha256": "6f6cd6cef10e4a14c588de7897c8c53ceafad6b40ea7be095f215e7f2ca9ccca"
+    },
+    {
+      "path": "richmond/src/rival-actor.mjs",
+      "base_sha256": null,
+      "cup_sha256": "ed13ca07f450c8d3acd7b387590b7b283850e080ea9e2962ab5b1fd168565dd1"
+    },
+    {
+      "path": "richmond/src/scene.mjs",
+      "base_sha256": "62160a6fc40772c7457d02fe990b2552198696c5da9f0d4a6f99410c85ec70b9",
+      "cup_sha256": "b302e74f5d20bb59f25fc697fd9770b992df124e6e0bca86de25be63ee4c4540"
+    },
+    {
+      "path": "richmond/src/scout.mjs",
+      "base_sha256": null,
+      "cup_sha256": "693b8b279a7318d1ec5de48d82c083fe8b683df30993c0bc5a656a2c7a71d3be"
+    },
+    {
+      "path": "richmond/tests/cup-playback.test.mjs",
+      "base_sha256": null,
+      "cup_sha256": "606d45db6682e0664e19807bfe8599b21cdc190f273977518e625a37762517a9"
+    },
+    {
+      "path": "rivals/README.md",
+      "base_sha256": "b3908deef0b231bbfb58027e136948ab681be01dbbc15ce6be5a38eb2479d793",
+      "cup_sha256": "1b9f9acee52afd73e35843c409c13b5c7c064eed3aed425b910a09ff8d325fcf"
+    },
+    {
+      "path": "rivals/match.mjs",
+      "base_sha256": "79394e047b571c3299c2c0ec9abd475e1d55dc8e23370589d3b76267294ae37a",
+      "cup_sha256": "5c5ea86b8f3d0750b118f1c983b0025f98440ad654bad602faf76e2250643f08"
+    },
+    {
+      "path": "rivals/replay.mjs",
+      "base_sha256": null,
+      "cup_sha256": "f1ad930c6be4320b91f722c7883eab4aa7dd80f6768f5a8697a89b478d9263ce"
+    },
+    {
+      "path": "rivals/rival-pose-data.mjs",
+      "base_sha256": null,
+      "cup_sha256": "635ab80fc3832a8cf793bab2eecba79fadfe677effe28ed86628ec021d976c8b"
+    },
+    {
+      "path": "rivals/rival-poses.mjs",
+      "base_sha256": null,
+      "cup_sha256": "727fbd126e39566be705afc229bc1d87ed18291654ea8fb6851e18a3f127adcc"
+    },
+    {
+      "path": "rivals/source/build_pose_data.py",
+      "base_sha256": null,
+      "cup_sha256": "acf6120e35bae05a48f10dcf6d00cd4a00a9080177d9f86293a99834652f069a"
+    },
+    {
+      "path": "rivals/tests/replay.test.mjs",
+      "base_sha256": null,
+      "cup_sha256": "5069d08433d3078a6b30955d1344b440b40b8fcd515ad98a263a471a0e2648f7"
+    },
+    {
+      "path": "rivals/tests/rival-poses.test.mjs",
+      "base_sha256": null,
+      "cup_sha256": "bf288e12c1bca69d3d5e9389f879d2343acd31d354119524d8f94e0a0f6d5ab0"
+    },
+    {
+      "path": "viewer/skinned-glb.mjs",
+      "base_sha256": "1f08493ec6c1c36e5f47b6458668ebed6d26d3a02f7654004b6677a34a10e5c5",
+      "cup_sha256": "acadf597a816be80d65f289152b335d85716920bd6d27170130fd41e27f096ff"
+    },
+    {
+      "path": "course-expansion/SOURCES.md",
+      "base_sha256": null,
+      "cup_sha256": "9cabb506744d245c003aa187c7fbfeeade395483b97590fb6afe4e0f46efed14"
+    },
+    {
+      "path": "course-expansion/course.test.mjs",
+      "base_sha256": null,
+      "cup_sha256": "22acaf6650b89aa624a8c838a97d39c63bc9fc5f069e3c0d21f19722e122b19b"
+    },
+    {
+      "path": "course-expansion/derive.py",
+      "base_sha256": null,
+      "cup_sha256": "9a93e7fe56622ba9e131f1af0dfcf753ef0b1e666264502c499a0cc70680a124"
+    },
+    {
+      "path": "course-expansion/prince7-data.mjs",
+      "base_sha256": null,
+      "cup_sha256": "66ba07ea760023a19c57d67bea63895dad5ef3346bfd3be8e1f14fa01b3c9297"
+    },
+    {
+      "path": "course-expansion/prince7-flight.md",
+      "base_sha256": null,
+      "cup_sha256": "edfb7e7c0750a0bdd58c3ca9a8440d0ec7cfa306d6cbdfc126c1e73f03dbc3d6"
+    },
+    {
+      "path": "course-expansion/prince7-flight.mjs",
+      "base_sha256": null,
+      "cup_sha256": "6d57ea3b3cbbbc54ffc9db880e9145ff90f7f0b7215b741e2edb53f9d529767a"
+    },
+    {
+      "path": "course-expansion/prince7-flight.test.mjs",
+      "base_sha256": null,
+      "cup_sha256": "5a7f3b3f604c3bb783a891d5e991449d87effc66332d7ce216dd403cd0debc84"
+    },
+    {
+      "path": "course-expansion/prince7-osm.geojson",
+      "base_sha256": null,
+      "cup_sha256": "d98426403a876ebdea1a38bf9f6fda55d6554fc02cd1b9b0dc74fc7129be6e59"
+    },
+    {
+      "path": "course-expansion/prince7-route-map.mjs",
+      "base_sha256": null,
+      "cup_sha256": "96843a4fa2718b4b6dc66881af39f3c08ca9917861fd4ee01c510b41ccd54ac5"
+    },
+    {
+      "path": "course-expansion/prince7-route-map.svg",
+      "base_sha256": null,
+      "cup_sha256": "8f427e6d959488119f2ba49631c05783249e4b47b8c0a709ffb826ee952fd812"
+    },
+    {
+      "path": "course-expansion/prince7-route-report.mjs",
+      "base_sha256": null,
+      "cup_sha256": "11f5af31b93675c383bd8f800c0d1a74c1e9926b919df76ba962f8b60a289733"
+    },
+    {
+      "path": "course-expansion/prince7-route-results.json",
+      "base_sha256": null,
+      "cup_sha256": "d577ed7a5ae2c6d2bf4e72460503c6a99a747467bdc85c4d352a41bea04cd71b"
+    },
+    {
+      "path": "course-expansion/prince7-routes.mjs",
+      "base_sha256": null,
+      "cup_sha256": "1437271f69af6e7a8ef4807664fc342b5401c597b4b5df8a9a506f73a33e66b0"
+    },
+    {
+      "path": "course-expansion/prince7-yardage-book.png",
+      "base_sha256": null,
+      "cup_sha256": "7bc1f520759680f6d9e54d7d2f31bacf25efb08a2247687ae6fe1a10d0e5489a"
+    },
+    {
+      "path": "course-expansion/prince7.mjs",
+      "base_sha256": null,
+      "cup_sha256": "bc3b5f2a71b81db57a43d6ad68ed079b22242a786f92497c973e6035f1308970"
+    },
+    {
+      "path": "course-expansion/provenance.json",
+      "base_sha256": null,
+      "cup_sha256": "044abac4515d59524c2915217b0d367bdcf244974a715e0b2003340a042237b0"
+    },
+    {
+      "path": "course-expansion/render-yardage.py",
+      "base_sha256": null,
+      "cup_sha256": "1a3758b44224e2e27505d3a73df318d5d65ccc027be3e9c97b01c01e957fc2d2"
+    },
+    {
+      "path": "course-expansion/source-checks.json",
+      "base_sha256": null,
+      "cup_sha256": "2952764e9a484744f7f95363689481dce8205b207c6c36e1ddec63cbecbce212"
+    },
+    {
+      "path": "tools/build-quickplay.py",
+      "base_sha256": "a141502149cebbd34010f229b83e5dafc7b95b413c235eb30b618864b10537ab",
+      "cup_sha256": "71606b574b65f6a2d1cb04c5009ca54ca1286076a3ae1ec1f08e7c33958b0b7f"
+    },
+    {
+      "path": "tools/quickplay-loader.js",
+      "base_sha256": "bbb8c21604eb16a1ed004ba85b5c2749146485b2ba5a56d5d3572d463b133b44",
+      "cup_sha256": "2f4e88d1ad6e0792636644ae76145d7fd6a2b666ad0126961622c181cf77c062"
+    },
+    {
+      "path": "tools/verify-replay-isolation.py",
+      "base_sha256": null,
+      "cup_sha256": "fc425e4d37b221d9681bb0c942d4766405157402cb8744c22780950dcee91085"
+    }
+  ]
+}

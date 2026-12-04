@@ -1,0 +1,411 @@
+{
+  "course": "Richmond Park · Prince’s 7",
+  "stage": "Survey-backed simulator fixtures",
+  "distances": "metres",
+  "verticalDatum": "heights relative to mapped tee, local Y up",
+  "rollMetric": "path after first impact, or full putting path",
+  "cupSurfaceHeightM": -6.54,
+  "weatherPresets": {
+    "dry": {
+      "wind": [
+        0,
+        0
+      ],
+      "wetness": 0,
+      "temperatureC": 16
+    },
+    "wet": {
+      "wind": [
+        4,
+        -2
+      ],
+      "wetness": 0.78,
+      "temperatureC": 12
+    }
+  },
+  "routes": [
+    {
+      "id": "dry-tee-to-cup",
+      "strokes": [
+        {
+          "club": "Driver",
+          "fromXZ": [
+            0,
+            0
+          ],
+          "startingLie": "Tee",
+          "endXYZ": [
+            9.99,
+            -7.332,
+            238.943
+          ],
+          "finishingLie": "Fairway",
+          "status": "Stopped",
+          "carryM": 219.56,
+          "rollM": 20.447,
+          "peakAboveStartM": 36.336,
+          "elapsedS": 12.88,
+          "halfwayXYZ": [
+            14.484,
+            19.832,
+            188.38
+          ],
+          "firstImpact": {
+            "timeS": 8.345,
+            "surface": "Fairway",
+            "xz": [
+              14.277,
+              219.095
+            ]
+          },
+          "cupEntry": null
+        },
+        {
+          "club": "7 Iron",
+          "fromXZ": [
+            9.99,
+            238.943
+          ],
+          "startingLie": "Fairway",
+          "endXYZ": [
+            -1.977,
+            -6.585,
+            386.775
+          ],
+          "finishingLie": "Green",
+          "status": "Stopped",
+          "carryM": 142.276,
+          "rollM": 6.156,
+          "peakAboveStartM": 29.115,
+          "elapsedS": 8.34,
+          "halfwayXYZ": [
+            2.642,
+            16.391,
+            349.003
+          ],
+          "firstImpact": {
+            "timeS": 5.868,
+            "surface": "Green",
+            "xz": [
+              -0.449,
+              380.835
+            ]
+          },
+          "cupEntry": null
+        },
+        {
+          "club": "Putter",
+          "fromXZ": [
+            -1.977,
+            386.775
+          ],
+          "startingLie": "Green",
+          "endXYZ": [
+            0.017,
+            -6.63,
+            391.241
+          ],
+          "finishingLie": "Green",
+          "status": "Holed",
+          "carryM": 0,
+          "rollM": 4.894,
+          "peakAboveStartM": 0.066,
+          "elapsedS": 2.726,
+          "halfwayXYZ": [
+            -0.159,
+            -6.529,
+            390.546
+          ],
+          "firstImpact": null,
+          "cupEntry": {
+            "timeS": 1.803,
+            "speedMps": 1.257,
+            "rimRadiusM": 0.054
+          }
+        }
+      ]
+    },
+    {
+      "id": "wet-crosswind-tee-to-cup",
+      "strokes": [
+        {
+          "club": "Driver",
+          "fromXZ": [
+            0,
+            0
+          ],
+          "startingLie": "Tee",
+          "endXYZ": [
+            11.352,
+            -6.981,
+            229.161
+          ],
+          "finishingLie": "Fairway",
+          "status": "Stopped",
+          "carryM": 221.142,
+          "rollM": 8.42,
+          "peakAboveStartM": 41.292,
+          "elapsedS": 11.13,
+          "halfwayXYZ": [
+            9.104,
+            34.068,
+            174.916
+          ],
+          "firstImpact": {
+            "timeS": 8.863,
+            "surface": "Fairway",
+            "xz": [
+              12.216,
+              220.805
+            ]
+          },
+          "cupEntry": null
+        },
+        {
+          "club": "5 Iron",
+          "fromXZ": [
+            11.352,
+            229.161
+          ],
+          "startingLie": "Fairway",
+          "endXYZ": [
+            -1.984,
+            -6.585,
+            386.752
+          ],
+          "finishingLie": "Green",
+          "status": "Stopped",
+          "carryM": 155.22,
+          "rollM": 2.946,
+          "peakAboveStartM": 31.493,
+          "elapsedS": 7.95,
+          "halfwayXYZ": [
+            0.415,
+            22.979,
+            340.324
+          ],
+          "firstImpact": {
+            "timeS": 6.467,
+            "surface": "Green",
+            "xz": [
+              -1.526,
+              383.845
+            ]
+          },
+          "cupEntry": null
+        },
+        {
+          "club": "Putter",
+          "fromXZ": [
+            -1.984,
+            386.752
+          ],
+          "startingLie": "Green",
+          "endXYZ": [
+            0.018,
+            -6.63,
+            391.242
+          ],
+          "finishingLie": "Green",
+          "status": "Holed",
+          "carryM": 0,
+          "rollM": 4.915,
+          "peakAboveStartM": 0.066,
+          "elapsedS": 2.599,
+          "halfwayXYZ": [
+            -0.142,
+            -6.528,
+            390.642
+          ],
+          "firstImpact": null,
+          "cupEntry": {
+            "timeS": 1.674,
+            "speedMps": 1.262,
+            "rimRadiusM": 0.054
+          }
+        }
+      ]
+    },
+    {
+      "id": "greenside-bunker-recovery",
+      "strokes": [
+        {
+          "club": "Wedge",
+          "fromXZ": [
+            -11.36,
+            376.36
+          ],
+          "startingLie": "Bunker",
+          "endXYZ": [
+            1.599,
+            -6.462,
+            387.799
+          ],
+          "finishingLie": "Green",
+          "status": "Stopped",
+          "carryM": 16.305,
+          "rollM": 1.482,
+          "peakAboveStartM": 5.942,
+          "elapsedS": 3.79,
+          "halfwayXYZ": [
+            -0.123,
+            -5.089,
+            386.26
+          ],
+          "firstImpact": {
+            "timeS": 2.07,
+            "surface": "Green",
+            "xz": [
+              0.873,
+              387.14
+            ]
+          },
+          "cupEntry": null
+        },
+        {
+          "club": "Putter",
+          "fromXZ": [
+            1.599,
+            387.799
+          ],
+          "startingLie": "Green",
+          "endXYZ": [
+            0.03,
+            -6.63,
+            391.261
+          ],
+          "finishingLie": "Green",
+          "status": "Holed",
+          "carryM": 0,
+          "rollM": 3.8,
+          "peakAboveStartM": 0.005,
+          "elapsedS": 2.604,
+          "halfwayXYZ": [
+            0.353,
+            -6.51,
+            390.782
+          ],
+          "firstImpact": null,
+          "cupEntry": {
+            "timeS": 1.683,
+            "speedMps": 1.253,
+            "rimRadiusM": 0.054
+          }
+        }
+      ]
+    }
+  ],
+  "pairedWeather": {
+    "basis": "Each dry stroke replayed from its original lie, with identical club, heading, power and spin. Pairs are [dry,wet]. Conditions are fixtures.",
+    "shots": [
+      {
+        "club": "Driver",
+        "originXZ": [
+          0,
+          0
+        ],
+        "carryM": [
+          219.56,
+          207.607
+        ],
+        "rollM": [
+          20.447,
+          3.682
+        ],
+        "endDisplacementXZ": [
+          20.659,
+          -29.925
+        ],
+        "status": [
+          "Stopped",
+          "Stopped"
+        ],
+        "endSurface": [
+          "Fairway",
+          "Rough"
+        ],
+        "finishDistanceToPinM": [
+          152.651,
+          184.808
+        ]
+      },
+      {
+        "club": "7 Iron",
+        "originXZ": [
+          9.99,
+          238.943
+        ],
+        "carryM": [
+          142.276,
+          135.341
+        ],
+        "rollM": [
+          6.156,
+          0.644
+        ],
+        "endDisplacementXZ": [
+          12.048,
+          -12.003
+        ],
+        "status": [
+          "Stopped",
+          "Stopped"
+        ],
+        "endSurface": [
+          "Green",
+          "Rough"
+        ],
+        "finishDistanceToPinM": [
+          4.908,
+          19.327
+        ]
+      },
+      {
+        "club": "Putter",
+        "originXZ": [
+          -1.977,
+          386.775
+        ],
+        "carryM": [
+          0,
+          0
+        ],
+        "rollM": [
+          4.894,
+          4.466
+        ],
+        "endDisplacementXZ": [
+          -0.213,
+          -0.402
+        ],
+        "status": [
+          "Holed",
+          "Stopped"
+        ],
+        "endSurface": [
+          "Green",
+          "Green"
+        ],
+        "finishDistanceToPinM": [
+          0.031,
+          0.47
+        ]
+      }
+    ]
+  },
+  "surveyExitExample": {
+    "kind": "survey-edge",
+    "lastInside": {
+      "x": 61.99229470841518,
+      "z": -0.1738579188520168
+    },
+    "edge": {
+      "x": 62,
+      "z": -0.17390427543550152
+    },
+    "attempted": {
+      "x": 62.41230222695299,
+      "z": -0.17638476853485868
+    }
+  }
+}

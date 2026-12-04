@@ -1,0 +1,29 @@
+{
+  "birdie": {
+    "sampled_frames": 241,
+    "peak_ankle_lift_m": 0.07998943057207011,
+    "lowest_ankle_vs_start_m": -3.0531133177191805e-16,
+    "peak_right_fist_above_shoulder_m": 0.408450618188263,
+    "max_change_to_lead_palm_grip_offset_m": 3.1051550219984847e-16,
+    "minimum_putter_face_height_m": 0.0791390177057979,
+    "fist_recoil_m": 0.17582399887408884,
+    "fist_rebound_m": 0.14330770232506373
+  },
+  "par": {
+    "sampled_frames": 241,
+    "peak_ankle_lift_m": 1.6653345369377348e-16,
+    "lowest_ankle_vs_start_m": -2.7755575615628914e-16,
+    "peak_right_fist_above_shoulder_m": -0.23204324950065897,
+    "max_change_to_lead_palm_grip_offset_m": 2.5326962749261384e-16,
+    "minimum_putter_face_height_m": 0.08051861572628705
+  },
+  "bogey": {
+    "sampled_frames": 241,
+    "peak_ankle_lift_m": 1.942890293094024e-16,
+    "lowest_ankle_vs_start_m": -2.7755575615628914e-16,
+    "peak_right_fist_above_shoulder_m": -0.22074363230547456,
+    "max_change_to_lead_palm_grip_offset_m": 2.0816681711721685e-16,
+    "minimum_putter_face_height_m": 0.08051861572628705,
+    "head_shake_degrees": 28.02956972342059
+  }
+}

@@ -1,0 +1,587 @@
+{
+  "mesh": "Boofie_Estate_Golfer.glb",
+  "motion": "Boofie_Estate_Golfer.glb",
+  "clips": {
+    "driver": [
+      {
+        "phase": 0,
+        "nearestGripSurface_mm": {
+          "L": 0.283,
+          "R": 2.123
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 5
+        }
+      },
+      {
+        "phase": 0.12,
+        "nearestGripSurface_mm": {
+          "L": 0.111,
+          "R": 1.111
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 5
+        }
+      },
+      {
+        "phase": 0.28,
+        "nearestGripSurface_mm": {
+          "L": 0.151,
+          "R": 0.097
+        },
+        "digitsWithin6mm": {
+          "L": 2,
+          "R": 4
+        }
+      },
+      {
+        "phase": 0.4,
+        "nearestGripSurface_mm": {
+          "L": 0.019,
+          "R": 0.045
+        },
+        "digitsWithin6mm": {
+          "L": 4,
+          "R": 4
+        }
+      },
+      {
+        "phase": 0.52,
+        "nearestGripSurface_mm": {
+          "L": 0.144,
+          "R": 0.055
+        },
+        "digitsWithin6mm": {
+          "L": 3,
+          "R": 4
+        }
+      },
+      {
+        "phase": 0.6,
+        "nearestGripSurface_mm": {
+          "L": 0.079,
+          "R": 0.152
+        },
+        "digitsWithin6mm": {
+          "L": 3,
+          "R": 4
+        }
+      },
+      {
+        "phase": 0.63,
+        "nearestGripSurface_mm": {
+          "L": 0.243,
+          "R": 0.076
+        },
+        "digitsWithin6mm": {
+          "L": 3,
+          "R": 4
+        }
+      },
+      {
+        "phase": 0.68,
+        "nearestGripSurface_mm": {
+          "L": 0.302,
+          "R": 0.091
+        },
+        "digitsWithin6mm": {
+          "L": 4,
+          "R": 5
+        }
+      },
+      {
+        "phase": 0.73,
+        "nearestGripSurface_mm": {
+          "L": 0.137,
+          "R": 0.366
+        },
+        "digitsWithin6mm": {
+          "L": 4,
+          "R": 3
+        }
+      },
+      {
+        "phase": 0.8,
+        "nearestGripSurface_mm": {
+          "L": 0.148,
+          "R": 0.091
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 2
+        }
+      },
+      {
+        "phase": 0.9,
+        "nearestGripSurface_mm": {
+          "L": 0.074,
+          "R": 0.095
+        },
+        "digitsWithin6mm": {
+          "L": 4,
+          "R": 2
+        }
+      },
+      {
+        "phase": 0.95,
+        "nearestGripSurface_mm": {
+          "L": 0.152,
+          "R": 0.173
+        },
+        "digitsWithin6mm": {
+          "L": 4,
+          "R": 2
+        }
+      },
+      {
+        "phase": 1,
+        "nearestGripSurface_mm": {
+          "L": 0.147,
+          "R": 0.131
+        },
+        "digitsWithin6mm": {
+          "L": 4,
+          "R": 2
+        }
+      }
+    ],
+    "iron": [
+      {
+        "phase": 0,
+        "nearestGripSurface_mm": {
+          "L": 0.141,
+          "R": 0.416
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 3
+        }
+      },
+      {
+        "phase": 0.12,
+        "nearestGripSurface_mm": {
+          "L": 0.161,
+          "R": 0.284
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 3
+        }
+      },
+      {
+        "phase": 0.28,
+        "nearestGripSurface_mm": {
+          "L": 0.12,
+          "R": 0.086
+        },
+        "digitsWithin6mm": {
+          "L": 2,
+          "R": 4
+        }
+      },
+      {
+        "phase": 0.4,
+        "nearestGripSurface_mm": {
+          "L": 0.16,
+          "R": 0.204
+        },
+        "digitsWithin6mm": {
+          "L": 4,
+          "R": 4
+        }
+      },
+      {
+        "phase": 0.52,
+        "nearestGripSurface_mm": {
+          "L": 0.081,
+          "R": 0.045
+        },
+        "digitsWithin6mm": {
+          "L": 3,
+          "R": 4
+        }
+      },
+      {
+        "phase": 0.6,
+        "nearestGripSurface_mm": {
+          "L": 0.098,
+          "R": 0.116
+        },
+        "digitsWithin6mm": {
+          "L": 3,
+          "R": 4
+        }
+      },
+      {
+        "phase": 0.63,
+        "nearestGripSurface_mm": {
+          "L": 0.137,
+          "R": 0.142
+        },
+        "digitsWithin6mm": {
+          "L": 3,
+          "R": 4
+        }
+      },
+      {
+        "phase": 0.68,
+        "nearestGripSurface_mm": {
+          "L": 0.061,
+          "R": 1.431
+        },
+        "digitsWithin6mm": {
+          "L": 3,
+          "R": 5
+        }
+      },
+      {
+        "phase": 0.73,
+        "nearestGripSurface_mm": {
+          "L": 0.101,
+          "R": 0.109
+        },
+        "digitsWithin6mm": {
+          "L": 4,
+          "R": 2
+        }
+      },
+      {
+        "phase": 0.8,
+        "nearestGripSurface_mm": {
+          "L": 0.093,
+          "R": 0.125
+        },
+        "digitsWithin6mm": {
+          "L": 4,
+          "R": 2
+        }
+      },
+      {
+        "phase": 0.9,
+        "nearestGripSurface_mm": {
+          "L": 0.143,
+          "R": 0.062
+        },
+        "digitsWithin6mm": {
+          "L": 4,
+          "R": 2
+        }
+      },
+      {
+        "phase": 0.95,
+        "nearestGripSurface_mm": {
+          "L": 0.086,
+          "R": 0.133
+        },
+        "digitsWithin6mm": {
+          "L": 4,
+          "R": 2
+        }
+      },
+      {
+        "phase": 1,
+        "nearestGripSurface_mm": {
+          "L": 0.07,
+          "R": 0.016
+        },
+        "digitsWithin6mm": {
+          "L": 4,
+          "R": 2
+        }
+      }
+    ],
+    "wedge": [
+      {
+        "phase": 0,
+        "nearestGripSurface_mm": {
+          "L": 0.11,
+          "R": 0.091
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 3
+        }
+      },
+      {
+        "phase": 0.12,
+        "nearestGripSurface_mm": {
+          "L": 0.11,
+          "R": 0.354
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 3
+        }
+      },
+      {
+        "phase": 0.28,
+        "nearestGripSurface_mm": {
+          "L": 0.126,
+          "R": 0.073
+        },
+        "digitsWithin6mm": {
+          "L": 3,
+          "R": 4
+        }
+      },
+      {
+        "phase": 0.4,
+        "nearestGripSurface_mm": {
+          "L": 0.192,
+          "R": 0.178
+        },
+        "digitsWithin6mm": {
+          "L": 2,
+          "R": 4
+        }
+      },
+      {
+        "phase": 0.52,
+        "nearestGripSurface_mm": {
+          "L": 0.221,
+          "R": 0.077
+        },
+        "digitsWithin6mm": {
+          "L": 3,
+          "R": 4
+        }
+      },
+      {
+        "phase": 0.6,
+        "nearestGripSurface_mm": {
+          "L": 0.153,
+          "R": 0.09
+        },
+        "digitsWithin6mm": {
+          "L": 4,
+          "R": 4
+        }
+      },
+      {
+        "phase": 0.63,
+        "nearestGripSurface_mm": {
+          "L": 0.053,
+          "R": 0.212
+        },
+        "digitsWithin6mm": {
+          "L": 2,
+          "R": 4
+        }
+      },
+      {
+        "phase": 0.68,
+        "nearestGripSurface_mm": {
+          "L": 0.312,
+          "R": 0.142
+        },
+        "digitsWithin6mm": {
+          "L": 3,
+          "R": 4
+        }
+      },
+      {
+        "phase": 0.73,
+        "nearestGripSurface_mm": {
+          "L": 0.069,
+          "R": 0.195
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 2
+        }
+      },
+      {
+        "phase": 0.8,
+        "nearestGripSurface_mm": {
+          "L": 0.047,
+          "R": 0.348
+        },
+        "digitsWithin6mm": {
+          "L": 4,
+          "R": 2
+        }
+      },
+      {
+        "phase": 0.9,
+        "nearestGripSurface_mm": {
+          "L": 0.134,
+          "R": 0.107
+        },
+        "digitsWithin6mm": {
+          "L": 4,
+          "R": 2
+        }
+      },
+      {
+        "phase": 0.95,
+        "nearestGripSurface_mm": {
+          "L": 0.057,
+          "R": 0.255
+        },
+        "digitsWithin6mm": {
+          "L": 4,
+          "R": 2
+        }
+      },
+      {
+        "phase": 1,
+        "nearestGripSurface_mm": {
+          "L": 0.151,
+          "R": 0.288
+        },
+        "digitsWithin6mm": {
+          "L": 4,
+          "R": 2
+        }
+      }
+    ],
+    "putter": [
+      {
+        "phase": 0,
+        "nearestGripSurface_mm": {
+          "L": 0.29,
+          "R": 2.478
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 5
+        }
+      },
+      {
+        "phase": 0.12,
+        "nearestGripSurface_mm": {
+          "L": 0.253,
+          "R": 2.481
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 5
+        }
+      },
+      {
+        "phase": 0.28,
+        "nearestGripSurface_mm": {
+          "L": 0.215,
+          "R": 2.264
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 5
+        }
+      },
+      {
+        "phase": 0.4,
+        "nearestGripSurface_mm": {
+          "L": 0.099,
+          "R": 1.818
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 5
+        }
+      },
+      {
+        "phase": 0.52,
+        "nearestGripSurface_mm": {
+          "L": 0.083,
+          "R": 1.782
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 5
+        }
+      },
+      {
+        "phase": 0.6,
+        "nearestGripSurface_mm": {
+          "L": 0.256,
+          "R": 1.335
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 5
+        }
+      },
+      {
+        "phase": 0.63,
+        "nearestGripSurface_mm": {
+          "L": 0.209,
+          "R": 1.26
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 5
+        }
+      },
+      {
+        "phase": 0.68,
+        "nearestGripSurface_mm": {
+          "L": 0.185,
+          "R": 1.239
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 5
+        }
+      },
+      {
+        "phase": 0.73,
+        "nearestGripSurface_mm": {
+          "L": 0.256,
+          "R": 1.28
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 5
+        }
+      },
+      {
+        "phase": 0.8,
+        "nearestGripSurface_mm": {
+          "L": 0.48,
+          "R": 1.183
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 5
+        }
+      },
+      {
+        "phase": 0.9,
+        "nearestGripSurface_mm": {
+          "L": 0.616,
+          "R": 1.024
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 5
+        }
+      },
+      {
+        "phase": 0.95,
+        "nearestGripSurface_mm": {
+          "L": 0.659,
+          "R": 0.997
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 5
+        }
+      },
+      {
+        "phase": 1,
+        "nearestGripSurface_mm": {
+          "L": 0.659,
+          "R": 0.997
+        },
+        "digitsWithin6mm": {
+          "L": 5,
+          "R": 5
+        }
+      }
+    ]
+  },
+  "sampleMetric": "Minimum glove vertex distance to a sampled triangle of the actual club grip, in mm. Finger range is a secondary geometric sanity check."
+}

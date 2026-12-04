@@ -1,0 +1,126 @@
+{
+  "runtime": {
+    "file": "Boofie_Estate_Golfer.glb",
+    "bytes": 21533180,
+    "sha256": "7e36d52b33e79626242c30089a186ca67b3ec0e9150e5813b7f7c44db8597d17",
+    "skinJoints": 115,
+    "originalGolfJoints": 66,
+    "weightedDetailJoints": 49,
+    "materials": 37,
+    "embeddedImages": 31,
+    "trianglesIncludingProps": 277218,
+    "maximumNormalLengthError": 5.960464477539063e-08,
+    "maximumWeightSumError": 1.1920928955078125e-07,
+    "bindBoundsM": [
+      [
+        -0.7222808599472046,
+        0.004000000189989805,
+        -0.22584182024002075
+      ],
+      [
+        0.7167156934738159,
+        1.4865506887435913,
+        0.3245876133441925
+      ]
+    ],
+    "clips": []
+  },
+  "standalone": {
+    "file": "Boofie_Estate_Golfer.glb",
+    "bytes": 22905440,
+    "sha256": "e818d6f4f820dd29a16c17b23de464a6cced474a964a7cfdceef751b537770f7",
+    "skinJoints": 115,
+    "originalGolfJoints": 66,
+    "weightedDetailJoints": 49,
+    "materials": 66,
+    "embeddedImages": 31,
+    "trianglesIncludingProps": 286466,
+    "maximumNormalLengthError": 5.960464477539063e-08,
+    "maximumWeightSumError": 1.1920928955078125e-07,
+    "bindBoundsM": [
+      [
+        -0.7222808599472046,
+        0.004000000189989805,
+        -0.22584182024002075
+      ],
+      [
+        0.7167156934738159,
+        1.4865506887435913,
+        0.3245876133441925
+      ]
+    ],
+    "clips": [
+      {
+        "name": "Idle",
+        "channels": 137
+      },
+      {
+        "name": "Swing_driver",
+        "channels": 132
+      },
+      {
+        "name": "Swing_iron",
+        "channels": 132
+      },
+      {
+        "name": "Swing_wedge",
+        "channels": 132
+      },
+      {
+        "name": "Swing_putter",
+        "channels": 132
+      },
+      {
+        "name": "Result_birdie",
+        "channels": 132
+      },
+      {
+        "name": "Result_par",
+        "channels": 132
+      },
+      {
+        "name": "Result_bogey",
+        "channels": 132
+      }
+    ]
+  },
+  "materialRoles": {
+    "Estate | Ivory pique": "shirt",
+    "Estate | Oat topstitch": "thread",
+    "Estate | Pearl knit collar": "shirt",
+    "Estate | Forest contrast rib": "shirt_trim",
+    "Estate | Prince checker cloth": "trousers",
+    "Estate | Oat cable stockings": "socks",
+    "Estate | Stacked leather welt": "shoes",
+    "Estate | Chestnut oxford uppers": "shoes",
+    "Estate | Oiled shoe throat": "shoes",
+    "Estate | Espresso outsole": "shoe_sole",
+    "Estate | Bridle waistband": "waistband",
+    "Estate | Brushed brass": "hardware",
+    "Estate | Tortoise buttons": "hardware",
+    "Estate | Warm peach skin": "skin",
+    "Complexion | painted cheek and chin": "skin",
+    "Hair | burnished chestnut": "hair",
+    "Eyes | R teal iris and capillaries": "eyes",
+    "Complexion | warm eyelid": "skin",
+    "Complexion | apricot": "skin",
+    "Complexion | waterline": "skin",
+    "Skin | warm lash margin": "skin",
+    "Brows | dark umber": "hair",
+    "Eyes | L teal iris and capillaries": "eyes",
+    "Smile | deep sienna": "skin",
+    "Lips | terracotta": "skin",
+    "Skin | warm crease": "skin",
+    "Moustache | walnut": "hair",
+    "Balmoral | loden herringbone": "cap",
+    "Balmoral | grosgrain underband": "cap_trim",
+    "Balmoral | rolled wool welt": "cap_trim",
+    "Balmoral | saddle stitch": "cap_trim",
+    "Hat pin | chased antique gold": "cap_hardware",
+    "Hat pin | polished rib": "cap_hardware",
+    "Boofie \u2022 pearl cabretta": "glove",
+    "Boofie \u2022 rolled ivory welt": "glove",
+    "Boofie \u2022 inset seam": "glove",
+    "Boofie \u2022 silk lockstitch": "glove"
+  }
+}

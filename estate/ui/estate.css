@@ -1,0 +1,76 @@
+/* Glasshouse Estate. Every rim and type size is shared across the on-course instruments. */
+.viewport{
+ --edge:clamp(10px,1.55vw,27px);--brass:#d7b568;--ivory:#fff0bf;
+ --enamel:linear-gradient(161deg,#24442e 0%,#183c2a 20%,#0c2a20 65%,#10251b 100%);
+ --bezel:inset 0 0 0 1px #fff2b8aa,inset 0 0 0 3px #5e532c,inset 0 3px 12px #0006,0 1px 1px #392b18,0 3px 8px #17231665;
+ --read-size:clamp(14px,1.70vw,25px);--radar-size:clamp(68px,14.5vh,148px)
+}
+.readout{gap:5px;filter:none;font:italic 700 var(--read-size)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.02em}
+.status-line,.player-line,.wind-pill,.pin-line,#estate-club,.shot-actions #swing,#shot-type,#fast{
+ color:var(--ivory);background:var(--enamel);border:2px solid var(--brass);border-radius:50px;box-shadow:var(--bezel);text-shadow:0 2px 2px #070f08b3
+}
+.status-line,.player-line{justify-content:flex-start;min-height:1.64em;gap:.55em;padding:.1em .76em;box-sizing:border-box}
+.status-line{width:max-content}.status-line .hole-badge{font:inherit;clip-path:none;background:none;color:inherit;padding:0}
+.readout .status-line span{font:inherit;color:inherit}.readout .status-line span:last-child{display:none}
+.player-line{padding:.11em .65em .11em .22em;gap:.48em}
+.player-line strong,.player-line #hud-stroke{font:inherit;color:inherit;margin:0;white-space:nowrap}
+.player-line #hud-stroke{padding-left:.55em;border-left:1px solid #c2ae76a8}
+.player-line #hud-score{font:bold .53em system-ui;color:#d6ca9b}
+.estate-medal{height:1.48em;width:1.48em!important;display:grid;place-items:center;padding:0!important;border:1px solid #dcb458!important;border-radius:50%;background:radial-gradient(circle at 34% 25%,#456236,#23482a 62%,#112c1f);box-shadow:inset 0 0 0 1px #ac8955}
+.estate-medal canvas{width:95%;height:95%}
+#mini-hole{left:var(--edge);top:calc(var(--edge) + var(--read-size)*3.77 + 6px);border:3px solid #d5ac66;border-radius:50%;width:var(--radar-size);height:var(--radar-size);box-shadow:0 0 0 1px #5d4522,0 2px 4px #14241777}
+.wind-pill{left:var(--edge);top:calc(var(--edge) + var(--read-size)*3.77 + var(--radar-size) + 11px);height:2em;box-sizing:border-box;padding:0 .8em 0 .45em;gap:.3em;font-size:clamp(12px,1.3vw,18px)}
+.wind-reading strong{font:italic 700 1.1em Georgia,serif}.wind-reading small{display:none}#wind-arrow{border:0;font-size:1.32em;color:#fbdf80}
+.pin-line{top:calc(var(--edge) + var(--read-size)*3.77 + var(--radar-size) + clamp(39px,3.1vw,54px));font:600 clamp(9px,.9vw,13px)/1.1 system-ui;gap:.33em;padding:.42em .68em;background:#173b2bdc;border:1px solid #c8b27799;box-shadow:none}.pin-line span{color:#d8dfab}
+#meter{left:auto;right:calc(var(--edge) + .8vw);top:12%;bottom:37%;width:clamp(24px,2.55vw,47px);transform-origin:center bottom}
+#meter .meter-shell{width:100%;background:repeating-linear-gradient(to top,transparent 0,transparent calc(10% - 1px),#c3b77388 calc(10% - 1px),#c3b77388 10%),linear-gradient(90deg,#152d1e,#253c22 75%,#12291d);
+ border:3px solid #d1ae60;border-radius:35px;box-shadow:0 0 0 1px #514426,inset 0 0 0 2px #fff1ae,inset 0 0 0 4px #5f532c,0 3px 7px #18281b77;overflow:visible}
+#meter #fill{left:3px;right:3px;max-height:calc(100% - 5px);bottom:3px;border-radius:22px 22px 18px 18px;background:linear-gradient(to top,#278b32,#97bd31 54%,#ffdb43);box-shadow:inset 0 0 5px #e9ecaa88}
+#meter .risk-flanks{opacity:.23;border-radius:23px}#meter-number,#meter-phase{color:#fcf0c2;background:#143425e8;font:700 clamp(8px,.65vw,11px)/1.2 system-ui;letter-spacing:.055em;border-radius:12px}
+#meter .range-label{color:#fff1c7;text-shadow:0 1px 3px #122117;background:#173728a6}
+#pause{background:var(--enamel);border:1px solid var(--brass);color:var(--ivory);width:27px;height:27px}
+#estate-club{position:absolute;right:var(--edge);bottom:var(--edge);width:clamp(95px,11vw,179px);padding:.35em .4em .5em;display:grid;justify-items:center;border-radius:22px;box-sizing:border-box;gap:1px}
+#estate-club-icon{width:63%;max-height:7.5vh;object-fit:contain}
+.club-select{display:flex;align-items:center;justify-content:space-between;width:100%;gap:4px}
+.club-select strong{font:italic 700 clamp(14px,1.35vw,22px)/1.1 Georgia,serif;white-space:nowrap}
+.club-select button{padding:0 .22em;border:0;background:transparent;color:#ead7a4;font:bold 1.26em Georgia,serif}
+#club-rail{position:static;display:flex;flex-direction:row;justify-content:center;align-items:center;max-width:none;gap:2px}
+#club-rail button,#club-rail button.on{font-size:0;min-width:0;width:14px;height:15px;padding:0;border:0;border-radius:0;color:transparent;background:transparent;display:grid;place-items:center}
+#club-rail button::after{content:'';width:6px;height:6px;border-radius:50%;background:#aaa57d;box-shadow:inset 0 1px 1px #f8ecc588}
+#club-rail button.on::after{width:8px;height:8px;background:#ffe058;box-shadow:0 0 0 1px #ad9239}
+.shot-actions{display:contents}
+.shot-actions button{position:absolute;bottom:var(--edge);background:var(--enamel);border:1px solid #b79a5a;color:#f5eac0;border-radius:22px;font:600 clamp(10px,1.06vw,15px)/1.12 system-ui}
+.shot-actions #swing{position:absolute;left:50%;transform:translateX(-50%);bottom:var(--edge);padding:.35em 1em;min-width:7em;white-space:nowrap;font:italic 700 clamp(16px,2vw,32px)/1.12 Georgia,serif;letter-spacing:0}
+.shot-actions kbd{background:transparent;color:#dbc685;border:1px solid #bdab764f;font:600 .55em system-ui}
+.shot-actions #overhead{left:var(--edge)}.shot-actions #scan{left:calc(var(--edge) + clamp(73px,8vw,115px));right:auto}
+.shot-actions #back-input{bottom:calc(var(--edge) + 3em);left:50%;transform:translateX(-50%)}
+#aim-pad{bottom:calc(var(--edge) + 2.5em);gap:3px}#aim-pad button{background:#193b2ad6;border:1px solid #e0bd6b88;border-radius:18px}
+#shot-type,#fast{right:var(--edge);bottom:calc(var(--edge) + min(7.5vh,78px) + clamp(38px,3vw,50px));font-size:clamp(9px,.9vw,14px)}
+#notification,#scan-result{border:1px solid var(--brass);border-radius:20px;color:var(--ivory);background:var(--enamel);font-family:Georgia,serif}
+#pause-layer{color:#f7efda;background:#132e24f7;border:1px solid #c7a761}#pause-layer .menu-title{border-color:var(--brass)}
+#round-result{border-color:var(--brass);background:var(--enamel)}#score-name{font-family:Georgia,serif}
+.has-score #estate-club,.viewport.watching-rival #estate-club{display:none}
+@media(max-width:610px){
+ .shot-actions #overhead,.shot-actions #scan{font-size:0;width:34px;height:29px}.shot-actions #scan{left:calc(var(--edge) + 38px)}.shot-actions #overhead::after{content:'Map';font:600 10px system-ui}.shot-actions #scan::after{content:'Scan';font:600 10px system-ui}
+ .shot-actions #swing{min-width:0;padding:.4em .65em}#estate-club{width:87px;border-radius:15px}
+ .pin-line{max-width:100px;flex-wrap:wrap}.club-select strong{font-size:13px}
+}
+@media(max-height:460px){.viewport{--radar-size:53px;--read-size:12px}.pin-line{display:none}#estate-club-icon{height:22px;width:44px}#meter{top:17%;bottom:35%}}
+.shot-actions #overhead{right:auto;width:auto}
+.shot-actions #scan{width:auto;white-space:nowrap}
+.shot-actions #swing{right:auto}
+#meter .range-label{left:auto;right:calc(100% + 5px)}
+@media(max-width:610px){.shot-actions #overhead,.shot-actions #scan{width:34px}}
+
+/* Bevel and leaf ornaments belong to the gameplay HUD and stay clear of dialogs. */
+.viewport::after{content:"";position:absolute;inset:2px;pointer-events:none;border-radius:clamp(9px,1.6vw,24px);border:1px solid #c3a55fb0;box-shadow:inset 0 0 0 1px #25311d66}
+#aim-pad #curve-preset{width:auto;min-width:5em;padding:0 .6em;font:italic bold clamp(11px,.92vw,15px) Georgia,serif;color:var(--ivory)}
+#swing::before,#swing::after{content:"";display:inline-block;width:.6em;height:.85em;margin:0 .34em;vertical-align:-.04em;background:linear-gradient(130deg,#ffe88c,#b5984d);clip-path:polygon(46% 100%,51% 70%,6% 49%,41% 49%,10% 15%,47% 40%,54% 0,67% 39%,98% 12%,78% 51%,100% 44%,68% 71%,55% 100%)}
+#swing::after{transform:scaleX(-1)}
+@media(max-width:610px){#swing::before,#swing::after{display:none}}
+
+#bag-toggle{display:grid;place-items:center;border:0;background:transparent;width:100%;cursor:pointer;padding:0}
+#estate-club.bag-open #club-rail{position:absolute;inset:auto 0 calc(100% + 5px) auto;display:grid;gap:2px;justify-items:stretch;min-width:100%;padding:5px;background:var(--enamel);border:1px solid var(--brass);border-radius:12px;pointer-events:auto}
+#estate-club.bag-open #club-rail button{display:block;width:100%;height:auto;padding:.38em .6em;color:var(--ivory);text-align:left;white-space:nowrap;font:italic 700 clamp(12px,1.1vw,16px) Georgia,serif}
+#estate-club.bag-open #club-rail button.on{color:#f9d472;background:#52603b;border-radius:8px}
+#estate-club.bag-open #club-rail button::after{display:none}

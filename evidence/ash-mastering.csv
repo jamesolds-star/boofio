@@ -1,0 +1,167 @@
+id,status,text,file,source_words_per_minute,words_per_minute,pace_ceiling_wpm,tempo_ratio,trimmed_source_ms,decoded_ms,playable_ms,output_lufs,output_true_peak_dbtp
+TEE-001,mastered,"Boof, you handle the golf. I brought the grass. Bit embarrassing. They've got heaps.",ash_tee_001.mp3,122.2,116.0,122,0.949403,6875,7241,7289,-21.94,-3.07
+TEE-002,mastered,"I brought three things. Tees, weed... Good. Both of them.",ash_tee_002.mp3,105.6,105.6,122,1.0,5680,5680,5721,-23.02,-2.26
+TEE-003,mastered,Prince's eighth. Par four. I wrote it on a rolling paper. We'll have to go from memory now.,ash_tee_003.mp3,158.0,120.0,122,0.759443,6835,9000,9039,-21.94,-3.62
+TEE-004,mastered,I owe you an apology for last round. Found my grinder. Still think you took it.,ash_tee_004.mp3,164.4,118.4,122,0.72,5840,8111,8151,-21.96,-4.26
+TEE-005,mastered,Back already? Same tee. Same brother. Different brownie. Could be a completely different sport.,ash_tee_005.mp3,109.4,109.4,122,1.0,7680,7680,7707,-21.94,-4.35
+TEE-006,mastered,"It's a par four. Driver, iron, putt, putt. Look at that. High as balls and I can still count to par.",ash_tee_006.mp3,144.8,115.0,122,0.794048,8700,10957,10998,-22.12,-2.24
+TEE-007,mastered,One button and you get a bird's-eye view? My edible takes forty minutes.,ash_tee_007.mp3,152.2,120.0,122,0.788571,5520,7000,7027,-21.94,-5.14
+TEE-008,mastered,"Go on, scan it. I read greens by eye. Also identified oregano by eye. Whole lasagne was a write-off.",ash_tee_008.mp3,135.1,119.0,122,0.8806,8880,10084,10136,-21.94,-3.62
+TEE-009,mastered,Third look. The fairway hasn't moved. I know because that was also my concern when the edible kicked in.,ash_tee_009.mp3,153.2,121.0,122,0.789684,7440,9421,9457,-23.91,-2.27
+TEE-010,mastered,"Uphill. Take more club. That green's higher than me, and I just apologised to your golf bag.",ash_tee_010.mp3,141.8,117.0,122,0.825308,7195,8718,8752,-22.54,-2.28
+TEE-011,mastered,Downhill. You get free carry. It's the golf equivalent of finding a nug in your jacket.,ash_tee_011.mp3,162.2,118.0,122,0.727667,5920,8136,8177,-24.07,-2.18
+TEE-012,mastered,Headwind. Take more club. See this smoke coming back into my face? That's my wind tunnel.,ash_tee_012.mp3,139.5,119.0,122,0.852833,6880,8067,8098,-21.95,-2.4
+TEE-013,mastered,Wind's helping. Take a little off. No point putting a whole ounce into a shot the breeze is paying for.,ash_tee_013.mp3,185.9,133.8,122,0.72,6455,8965,9013,-21.94,-3.33
+TEE-014,mastered,"Start it left. My smoke's going right. You wanted a rangefinder, Mum gave you me.",ash_tee_014.mp3,134.8,115.0,122,0.852918,6675,7826,7863,-22.81,-2.26
+TEE-015,mastered,Barely a breath of wind. That little cloud of weed smoke by your shoulder's a private matter.,ash_tee_015.mp3,163.5,118.0,122,0.721882,6240,8644,8673,-22.41,-2.28
+TEE-016,mastered,That's a long way down. Last time I dropped that far the gummy had worn off and I was in a garden centre.,ash_tee_016.mp3,165.2,121.0,122,0.732577,8355,11405,11442,-21.94,-2.55
+SWG-001,mastered,"Driver. Big head, huge sweet spot. Basically me forty minutes into a brownie.",ash_swg_001.mp3,116.0,116.0,122,1.0,6725,6725,6766,-21.94,-4.92
+SWG-002,mastered,An iron off the tee. Leaving yourself a sensible second shot. I didn't even know our family had a low-dose option.,ash_swg_002.mp3,156.2,119.0,122,0.76178,8450,11092,11129,-21.93,-2.3
+SWG-003,mastered,"It's a five or a seven, mate. You picked a strain called Intergalactic Nanna with less research.",ash_swg_003.mp3,160.5,119.0,122,0.741418,6355,8571,8621,-24.04,-2.19
+SWG-004,mastered,Half a wedge. Where was this sense of portion control when you cut my birthday brownie?,ash_swg_004.mp3,164.2,120.0,122,0.730624,5845,8000,8046,-21.94,-5.55
+SWG-005,mastered,"Pick a line, Boof. I've ordered a kebab on edibles faster than this.",ash_swg_005.mp3,157.3,117.0,122,0.744,4960,6667,6714,-21.95,-4.71
+SWG-006,mastered,Club up. Into this wind a high shot just hangs there. Lovely quality in a brownie. Bloody useless in a seven iron.,ash_swg_006.mp3,147.3,119.0,122,0.807758,8960,11092,11129,-23.94,-2.31
+SWG-007,mastered,Right on the mark. That settles who's cutting the hash brownies at Christmas.,ash_swg_007.mp3,158.1,120.0,122,0.759229,4935,6500,6531,-22.29,-3.44
+SWG-008,mastered,A microdose of driver. Shall we give it twenty minutes and see if it goes any further?,ash_swg_008.mp3,179.6,129.3,122,0.72,5680,7889,7916,-21.94,-2.41
+SWG-009,mastered,Full-strength swing. Little warning on the dispensary packet. May cause sudden loss of fairway.,ash_swg_009.mp3,125.3,121.0,122,0.965985,7185,7438,7472,-22.46,-2.29
+SWG-010,mastered,Topspin. Lovely. A tidy roll that doesn't leave half the contents on my carpet.,ash_swg_010.mp3,134.6,118.0,122,0.876571,6240,7119,7158,-23.02,-2.22
+SWG-011,mastered,"Want it to check up, do you? Backspin. If it comes back, ask where my grinder is.",ash_swg_011.mp3,166.0,121.0,122,0.728967,6145,8430,8464,-23.31,-2.31
+SWG-012,mastered,Double backspin. You want it coming back like me halfway home without the stash tin.,ash_swg_012.mp3,144.2,120.0,122,0.832,6240,7500,7550,-21.95,-2.55
+SWG-013,mastered,A little draw. That's what you said before you finished my joint.,ash_swg_013.mp3,160.7,118.0,122,0.734222,4480,6102,6139,-23.63,-4.55
+FLT-001,mastered,"Soft fade, right back on line. I can't get a smoke ring through a window that wide.",ash_flt_001.mp3,158.9,120.0,122,0.755294,6420,8500,8543,-21.93,-3.93
+FLT-002,mastered,"Left, then right. Ball got halfway out the door and remembered its grinder.",ash_flt_002.mp3,131.8,116.0,122,0.88041,5920,6724,6766,-21.94,-4.09
+FLT-003,mastered,Kept it under the wind. Beautiful little stinger. Stealthier than a flatmate with a dry-herb vape.,ash_flt_003.mp3,158.5,118.0,122,0.744442,6435,8644,8673,-21.94,-2.98
+FLT-004,mastered,"That's higher than me, and I just said well played to a tee marker.",ash_flt_004.mp3,184.2,132.6,122,0.72,4560,6333,6374,-21.94,-4.05
+FLT-005,mastered,Still airborne. I had a whole edible thought and forgot it twice.,ash_flt_005.mp3,123.3,115.0,122,0.932778,5840,6261,6296,-21.95,-4.12
+FLT-006,mastered,So far left it's joined a hemp co-op. They're voting on a name.,ash_flt_006.mp3,178.0,128.1,122,0.72,4720,6556,6583,-21.94,-3.16
+FLT-007,mastered,See where it went? Right. Same direction as my smoke. That's two reliable witnesses and you.,ash_flt_007.mp3,125.4,121.0,122,0.96485,7655,7934,7968,-21.93,-3.0
+FLT-008,mastered,Striped it. I stood up to clap. This edible had me convinced I was already standing.,ash_flt_008.mp3,137.9,117.0,122,0.84825,6960,8205,8255,-21.95,-2.75
+FLT-009,mastered,That's the longest I've seen you keep anything straight since Mum asked whose bong that was.,ash_flt_009.mp3,179.1,129.0,122,0.72,5360,7444,7472,-21.93,-4.56
+FLT-010,mastered,Two hundred metres on the fly. About the radius I searched when you put my grinder somewhere safe.,ash_flt_010.mp3,168.8,121.5,122,0.72,6400,8889,8934,-21.94,-2.4
+FLT-011,mastered,Flew the green. Classic second brownie. First one was going to get you there.,ash_flt_011.mp3,143.8,120.0,122,0.834286,5840,7000,7027,-21.99,-2.24
+FLT-012,mastered,"That's a grower, mate. Eight weeks under a grow light, it'll reach the green.",ash_flt_012.mp3,168.3,121.2,122,0.72,4990,6931,6975,-21.97,-3.17
+FLT-013,mastered,Lovely hook. My joints look like that when I fall asleep on the tin.,ash_flt_013.mp3,172.7,124.3,122,0.72,4865,6757,6792,-22.54,-3.66
+FLT-014,mastered,Dry fairway. Look how much extra roll you get. My papers cost six bucks.,ash_flt_014.mp3,136.4,120.0,122,0.88,6160,7000,7027,-24.38,-2.25
+LIE-001,mastered,Back on short grass. Shame. I was starting to recognise that strain.,ash_lie_001.mp3,128.6,119.0,122,0.925556,5600,6050,6087,-22.2,-3.74
+LIE-002,mastered,All that fairway and you found the only bit they sell by the ounce.,ash_lie_002.mp3,172.7,124.3,122,0.72,4865,6757,6792,-21.94,-2.84
+LIE-003,mastered,"Back in the weeds. Do they stamp your little loyalty card, or what?",ash_lie_003.mp3,162.5,121.0,122,0.744615,4800,6446,6479,-21.93,-5.47
+LIE-004,mastered,"More loft. That grass can grab the hosel. Christ, I'm baked and I still know what a hosel is.",ash_lie_004.mp3,154.9,121.0,122,0.781193,7360,9421,9457,-23.25,-2.28
+LIE-005,mastered,See how the long stuff killed the run? Sticky grass. Probably should've bought less of it.,ash_lie_005.mp3,151.7,116.0,122,0.764875,6330,8276,8307,-22.04,-5.8
+LIE-006,mastered,The fringe is just the green wearing a hemp cardigan. Go on. Tell me I'm wrong.,ash_lie_006.mp3,167.1,120.3,122,0.72,5745,7979,8020,-23.9,-2.26
+LIE-007,mastered,"Firmer off the fringe. That first bit of grass takes pace off. Finally, my grass research counts for something.",ash_lie_007.mp3,151.9,117.0,122,0.770251,7505,9744,9770,-21.95,-3.69
+LIE-008,mastered,A bowl that big and all you've packed in it is one ball.,ash_lie_008.mp3,174.1,125.4,122,0.72,4480,6222,6270,-21.95,-3.06
+LIE-009,mastered,"Let the bounce do the work. I'd demonstrate, but I've got hash on both thumbs.",ash_lie_009.mp3,156.4,117.0,122,0.748151,5755,7692,7733,-24.45,-2.29
+LIE-010,mastered,"Still in the bowl? Mate, puff, puff, pass. Other people are waiting.",ash_lie_010.mp3,132.4,119.0,122,0.899111,5440,6050,6087,-22.38,-5.04
+LIE-011,mastered,"Out of the sand and safely on. See, that's a recovery. Mine involved a gummy and two days off.",ash_lie_011.mp3,143.9,115.0,122,0.798947,7920,9913,9953,-23.44,-2.24
+LIE-012,mastered,"Sand to tap-in. Oh, piss off. How am I getting smoked by a bloke I taught to tie his shoes?",ash_lie_012.mp3,177.1,127.5,122,0.72,7115,9882,9927,-21.94,-2.69
+LIE-013,mastered,"You got it out of the bowl. Nobody specified which postcode. Relax, I know people at the dispensary there.",ash_lie_013.mp3,155.4,115.0,122,0.739935,7335,9913,9953,-21.95,-3.13
+LIE-014,mastered,Came down like a cat on carpet. What strain is that wedge?,ash_lie_014.mp3,155.2,121.0,122,0.779778,4640,5950,5983,-21.95,-6.06
+LIE-015,mastered,One hop. Handbrake. Somebody told that ball Mum could smell the weed.,ash_lie_015.mp3,123.3,115.0,122,0.932778,5840,6261,6296,-21.93,-3.56
+LIE-016,mastered,It came back to you. Mark the date. I've been trying that with my grinder since Easter.,ash_lie_016.mp3,177.1,127.5,122,0.72,5760,8000,8046,-22.18,-2.31
+LIE-017,mastered,So that's what you meant by a long roll. Bit disappointed. I brought papers.,ash_lie_017.mp3,146.0,121.0,122,0.828996,5755,6942,6975,-21.94,-4.4
+LIE-018,mastered,Pin high. You got the dose right. We can talk about direction when the room stops moving.,ash_lie_018.mp3,176.6,127.2,122,0.72,5775,8021,8072,-23.23,-2.17
+LIE-019,mastered,That was a microdose of wedge. Did you want the green to feel anything?,ash_lie_019.mp3,166.7,120.0,122,0.72,5040,7000,7027,-22.53,-2.24
+LIE-020,mastered,"Is that a prescription wedge, or can anyone get one?",ash_lie_020.mp3,153.1,116.0,122,0.757867,3920,5173,5225,-21.94,-4.52
+LIE-021,mastered,That's proper backspin. Last thing I saw reverse that fast was Dad when he smelt the skunk in my flat.,ash_lie_021.mp3,174.0,125.3,122,0.72,6895,9576,9614,-21.9,-3.31
+LIE-022,mastered,"Water hazard. Let it go, Boof. I've already lost a vape rescuing a vape. That's how they get you.",ash_lie_022.mp3,150.7,118.0,122,0.783043,7565,9661,9692,-21.94,-3.45
+LIE-023,mastered,"Out of bounds. White stakes. Different property. Hang on, is that my old dealer's place?",ash_lie_023.mp3,132.4,118.0,122,0.891556,6800,7627,7654,-22.86,-2.26
+LIE-024,mastered,Stroke and distance. They charge you twice for the same mistake. Remind me to open a dispensary here.,ash_lie_024.mp3,142.1,117.0,122,0.823333,7600,9231,9274,-23.96,-5.64
+LIE-025,mastered,Wet green took the pace right off. Same thing happened to my joint. You look happier about yours.,ash_lie_025.mp3,159.6,121.0,122,0.757929,6765,8926,8960,-21.94,-4.21
+LIE-026,mastered,"One forty-three. Seven iron for you. I'd take an eight, but I'm higher up.",ash_lie_026.mp3,125.0,116.0,122,0.928,7200,7759,7811,-24.4,-2.22
+LIE-027,mastered,Inside four metres with a seven. I'm getting a contact high off your golf. This is new for us.,ash_lie_027.mp3,158.3,115.0,122,0.726316,7200,9913,9953,-21.94,-5.78
+GRN-001,mastered,"Uphill. Give it a little extra. Put the vape down, Boofio. I meant pace.",ash_grn_001.mp3,141.8,120.0,122,0.84643,5925,7000,7027,-24.81,-2.29
+GRN-002,mastered,Downhill. Soft hands. Like you're taking the last gummy and I'm still awake.,ash_grn_002.mp3,121.9,121.9,122,1.0,6400,6400,6427,-21.95,-2.95
+GRN-003,mastered,Bent right at the end. Looks exactly like that joint you rolled on the bus.,ash_grn_003.mp3,167.9,120.9,122,0.72,5360,7444,7472,-21.95,-3.56
+GRN-004,mastered,"Uphill, then left. I can read all that and the edible packet is still upside down.",ash_grn_004.mp3,151.9,116.0,122,0.763667,6320,8276,8307,-23.11,-2.25
+GRN-005,mastered,From out there? Give us a look at that putter. I want to know what it's laced with.,ash_grn_005.mp3,164.6,121.0,122,0.734963,6560,8926,8960,-22.39,-2.22
+GRN-006,mastered,High side. A good player's miss. I miss high all the time. Apparently mine doesn't count.,ash_grn_006.mp3,141.2,117.0,122,0.82875,6800,8205,8255,-21.95,-3.09
+GRN-007,mastered,You needed to aim higher. Our family's been getting high for generations and this is where you let us down?,ash_grn_007.mp3,172.8,124.4,122,0.72,6945,9646,9692,-21.94,-4.86
+GRN-008,mastered,"Perfect line. Absolutely no legs. Indica, I'm guessing.",ash_grn_008.mp3,87.0,87.0,122,1.0,5520,5520,5565,-21.96,-2.47
+GRN-009,mastered,That was a five-milligram putt. You gave it the whole brownie.,ash_grn_009.mp3,149.4,116.0,122,0.776556,4820,6207,6244,-22.53,-4.84
+GRN-010,mastered,Missed by a rolling paper. One of those thin ones you buy when you owe me money.,ash_grn_010.mp3,187.5,135.0,122,0.72,5440,7556,7602,-21.94,-2.32
+GRN-011,mastered,The cup took one drag and passed it straight back.,ash_grn_011.mp3,147.1,115.0,122,0.782,4080,5217,5251,-21.93,-3.98
+GRN-012,mastered,"Normally I'd give you that. You still owe me half a gummy, though. I'm keeping very accurate books.",ash_grn_012.mp3,150.5,119.0,122,0.790577,7175,9076,9117,-23.71,-2.26
+GRN-013,mastered,You read both breaks? I've read “resealable” on this gummy bag four times and I still need scissors.,ash_grn_013.mp3,157.0,116.0,122,0.738963,6880,9310,9352,-22.77,-2.25
+GRN-014,mastered,That went in? Right. I've misjudged two things today. You and half a brownie.,ash_grn_014.mp3,111.7,111.7,122,1.0,7520,7520,7550,-21.94,-2.63
+GRN-015,mastered,"Excellent line. If the hole gets the munchies and comes looking for it, you're in.",ash_grn_015.mp3,159.7,116.0,122,0.72629,5635,7759,7811,-21.93,-2.84
+GRN-016,mastered,Want me to exhale? One good puff and that's in.,ash_grn_016.mp3,153.1,121.0,122,0.790533,3920,4959,4990,-21.95,-2.58
+GRN-017,mastered,"Right past it. If that ball comes back with rolling papers, I take it all back.",ash_grn_017.mp3,169.5,122.0,122,0.72,5665,7868,7916,-22.89,-2.28
+GRN-018,mastered,That's a beauty. Hurt to say that out loud. Cottonmouth and professional jealousy.,ash_grn_018.mp3,118.8,118.8,122,1.0,6565,6565,6609,-22.65,-2.29
+CRD-001,mastered,Regulation par. Four strokes of CBD oil. I felt absolutely nothing.,ash_crd_001.mp3,94.2,94.2,122,1.0,7005,7005,7054,-21.94,-2.92
+CRD-002,mastered,"Level par. Good. Since that edible kicked in, that's the only thing that is.",ash_crd_002.mp3,131.1,119.0,122,0.907373,6405,7059,7106,-25.16,-2.29
+CRD-003,mastered,"Par from the sand. You could find a dropped joint at the beach, couldn't you?",ash_crd_003.mp3,184.4,132.8,122,0.72,4880,6778,6818,-21.95,-5.04
+CRD-004,mastered,"If Mum asks, I read that birdie putt. If she asks how, leave the brownie out of it.",ash_crd_004.mp3,167.3,120.5,122,0.72,6455,8965,9013,-21.94,-3.22
+CRD-005,mastered,Three on a par four? Give me the card. I'm too baked to add and suddenly very keen to check.,ash_crd_005.mp3,174.4,125.6,122,0.72,6880,9556,9587,-23.05,-2.26
+CRD-006,mastered,"Lovely birdie. Bit inconsiderate. I was enjoying being the gifted, stoned one.",ash_crd_006.mp3,113.9,113.9,122,1.0,6320,6320,6348,-21.95,-5.22
+CRD-007,mastered,"It's a bogey, Boof. Weed blurs the edges. It doesn't change arithmetic.",ash_crd_007.mp3,129.4,115.0,122,0.888856,5565,6261,6296,-21.95,-2.23
+CRD-008,mastered,"Double bogey. I'd say let's both forget it, but I had an edible. I've done my half.",ash_crd_008.mp3,150.0,117.0,122,0.78,6800,8718,8752,-21.94,-2.83
+CRD-009,mastered,Two under? I need the wrapper off that brownie. Could be an eagle. Could be Thursday.,ash_crd_009.mp3,155.8,117.0,122,0.75075,6160,8205,8255,-21.93,-4.25
+CRD-010,mastered,A hole in one. Shit. I ate one brownie and missed the entire middle of golf.,ash_crd_010.mp3,146.7,118.0,122,0.804491,6545,8136,8177,-21.98,-2.97
+CRD-011,mastered,"Three putts. At least when a joint goes round, somebody else gets a turn.",ash_crd_011.mp3,159.1,120.0,122,0.754286,5280,7000,7027,-21.94,-4.51
+CRD-012,mastered,"Bogey, then birdie. Whatever strain that second golfer's on, keep his number.",ash_crd_012.mp3,117.2,117.2,122,1.0,6145,6145,6192,-21.94,-4.29
+CRD-013,mastered,"I'm proud of you. If you tell anyone, I was baked and looking at a duck.",ash_crd_013.mp3,176.5,127.1,122,0.72,5440,7556,7602,-21.95,-3.36
+CRD-014,mastered,"Seven, Boof. You can roll the scorecard into a joint. The seven will be on the inside.",ash_crd_014.mp3,144.9,115.0,122,0.793725,7040,8870,8908,-21.94,-3.13
+CRD-015,mastered,"Two birdies on the trot. Tell you what, little brother. You can have the good grinder when I die.",ash_crd_015.mp3,181.1,130.4,122,0.72,6295,8743,8778,-21.95,-2.47
+CLB-001,mastered,Boof Points. You get rewarded for being Boofio. I'm baked every day. Where's my loyalty card?,ash_clb_001.mp3,127.7,121.0,122,0.947205,7515,7934,7968,-23.68,-2.24
+CLB-002,mastered,Seed Money. A little pot that grows. Dad always said one of us would go into finance.,ash_clb_002.mp3,156.2,118.0,122,0.755431,6530,8644,8673,-21.94,-4.36
+CLB-003,mastered,You're a level higher. So am I. Who cut these brownies into career milestones?,ash_clb_003.mp3,132.9,118.0,122,0.88781,6320,7119,7158,-21.96,-2.57
+CLB-004,mastered,Founding Buds? You turned up after I'd rolled everything. That's a guest cap.,ash_clb_004.mp3,131.8,118.0,122,0.89559,5920,6610,6662,-22.02,-2.27
+CLB-005,mastered,Now turn round. Yep. That Purple Haze jacket says “ask me about terpenes” from both sides.,ash_clb_005.mp3,118.8,118.8,122,1.0,8080,8080,8125,-22.18,-2.26
+CLB-006,mastered,Gold suits you. You look like you own a dispensary and make the staff call you Coach.,ash_clb_006.mp3,184.8,133.0,122,0.72,5520,7667,7707,-21.94,-3.12
+CLB-007,mastered,"Your driver's sprouted. Aw, its first little bud. I'm taking a photo before you introduce it to a tree.",ash_clb_007.mp3,154.9,121.0,122,0.781193,7360,9421,9457,-22.42,-2.24
+CLB-008,mastered,Your driver's in flower. Nice healthy bud. The basil you left at my place would like a word.,ash_clb_008.mp3,162.7,121.0,122,0.743926,6640,8926,8960,-24.36,-2.29
+CLB-009,mastered,Acapulco Gold. Beautiful driver. Stop sniffing the head cover.,ash_clb_009.mp3,100.7,100.7,122,1.0,5360,5360,5408,-21.94,-2.7
+CLB-010,mastered,"Diamond Dust. Finally, a little concentrate in your bag.",ash_clb_010.mp3,105.3,105.3,122,1.0,5130,5130,5173,-22.5,-2.36
+CLB-011,mastered,"Just looking? You do this at the dispensary. Sniff every jar, then buy papers.",ash_clb_011.mp3,132.9,117.0,122,0.880286,6320,7179,7210,-22.04,-2.26
+CLB-012,mastered,Sativa Flight. Says “uplifting.” So did that brownie. I spent an hour on the laundry floor.,ash_clb_012.mp3,122.6,121.0,122,0.986906,7830,7934,7968,-24.28,-2.23
+CLB-013,mastered,"Indica Touch. Soft hands on the green, absolutely no plans after lunch.",ash_clb_013.mp3,113.9,113.9,122,1.0,6320,6320,6348,-21.94,-2.48
+CLB-014,mastered,Daily Grind? I've brought mine. Oh. Yours has rules.,ash_clb_014.mp3,99.3,99.3,122,1.0,5440,5440,5486,-23.42,-2.23
+CLB-015,mastered,One more Daily Grind? That's exactly what you said three bowls ago.,ash_clb_015.mp3,139.7,119.0,122,0.852005,5155,6050,6087,-21.94,-6.66
+CLB-016,mastered,You've finished the Daily Grind and there's no kief on the carpet. Personal best.,ash_clb_016.mp3,143.8,116.0,122,0.806476,5840,7241,7289,-21.95,-2.42
+CLB-017,mastered,"Three bears and two baked brothers. If Goldilocks rings, tell her we're full.",ash_clb_017.mp3,125.0,117.0,122,0.936,6240,6667,6714,-22.08,-2.28
+CLB-018,mastered,Clementine reckons it's the citrus terpenes. Funny how the terpenes have shoulders.,ash_clb_018.mp3,128.6,115.0,122,0.894444,5600,6261,6296,-21.96,-2.89
+CLB-019,mastered,Kush takes less club and finds the middle. A bear named after weed has just taught you restraint.,ash_clb_019.mp3,149.7,118.0,122,0.788304,7215,9153,9196,-21.98,-2.88
+CLB-020,mastered,See that check? First Purple Haze I've ever seen stop exactly where it meant to.,ash_clb_020.mp3,164.7,119.0,122,0.722596,5465,7563,7602,-21.94,-2.55
+CLB-021,mastered,"You won the Sativa Cup. I'm proud of you, Boof. Repeat that and I'll blame the edible.",ash_clb_021.mp3,159.7,119.0,122,0.744918,6385,8571,8621,-21.95,-2.46
+CLB-022,mastered,Joint first. You keep the trophy. Read the first word again.,ash_clb_022.mp3,123.5,119.0,122,0.963718,5345,5546,5591,-21.94,-4.46
+CLB-023,mastered,"You spent your seed money on a cap. Look at you, reinvesting in the overheads.",ash_clb_023.mp3,154.1,115.0,122,0.746222,5840,7826,7863,-22.12,-2.24
+CLB-024,mastered,Diamond driver. Move the bong. This one's getting the glass cabinet.,ash_clb_024.mp3,128.9,116.0,122,0.899879,5120,5690,5721,-21.95,-3.04
+CLB-025,mastered,Eighty-five Boof Points. I supplied the weed and the emotional support. When does payroll come through?,ash_clb_025.mp3,135.6,121.0,122,0.892078,7520,8430,8464,-26.81,-2.24
+ARC-001,mastered,"Mum asked what we're doing. I wrote, “Enjoying the grass.” That's two honest answers for the price of one.",ash_arc_001.mp3,145.4,117.0,122,0.804632,7840,9744,9770,-23.54,-2.25
+ARC-002,mastered,There. A photo of grass I can send Mum without cropping out a bong.,ash_arc_002.mp3,154.4,115.0,122,0.744762,5440,7304,7341,-21.94,-5.59
+ARC-003,mastered,"Mum saw the fairway picture. “How stoned are you?” I said, “Why?” “You sent it to me six times.”",ash_arc_003.mp3,131.9,117.0,122,0.886737,8640,9744,9770,-21.94,-5.6
+ARC-004,mastered,Downhill. Treat the pace like an edible. Easy to wish you'd had a little more.,ash_arc_004.mp3,152.7,120.0,122,0.785998,5895,7500,7550,-21.93,-6.04
+ARC-005,mastered,Ah. Both halves of the edible before the first half kicked in. Classic you.,ash_arc_005.mp3,143.8,121.0,122,0.841238,5840,6942,6975,-22.14,-2.5
+ARC-006,mastered,Two putts. Edible rules would've saved you one of those and an awful afternoon at IKEA.,ash_arc_006.mp3,134.8,121.0,122,0.897417,7120,7934,7968,-23.72,-2.23
+ARC-007,mastered,Think of the ball as a nug you dropped in my carpet. Suddenly you've got focus.,ash_arc_007.mp3,157.9,118.0,122,0.747333,6080,8136,8177,-24.09,-2.2
+ARC-008,mastered,"Out first go? When it was an eighth in my actual rug, you said it belonged to the house now.",ash_arc_008.mp3,164.7,118.6,122,0.72,7285,10118,10162,-21.94,-3.34
+ARC-009,mastered,Good save. Come round Sunday. Bring that wedge. There's still an eighth in the rug.,ash_arc_009.mp3,154.0,116.0,122,0.753354,5845,7759,7811,-21.95,-3.35
+ARC-010,mastered,"Oh, you can make things come back? Show my weed grinder that trick.",ash_arc_010.mp3,162.5,120.0,122,0.738462,4800,6500,6531,-21.94,-2.83
+ARC-011,mastered,Look at it coming back to you. In my head it's carrying my grinder and a little apology note.,ash_arc_011.mp3,175.9,126.7,122,0.72,6480,9000,9039,-21.95,-2.49
+ARC-012,mastered,My weed grinder's been at yours so long I've filled out a change-of-address card for it. I'll leave it in the cup.,ash_arc_012.mp3,178.8,128.7,122,0.72,8055,11187,11233,-22.55,-2.25
+ARC-013,mastered,Greenside bunker. I'm naming a strain after that shot. Beige Regret.,ash_arc_013.mp3,106.4,106.4,122,1.0,6205,6205,6244,-21.95,-4.98
+ARC-014,mastered,Out in one. Beige Regret's a fast-acting hybrid. That goes on the jar.,ash_arc_014.mp3,134.6,117.0,122,0.869143,6240,7179,7210,-22.71,-2.23
+ARC-015,mastered,"Beige Regret, final strain review. Sand up front. Smug little prick on the finish.",ash_arc_015.mp3,120.7,120.7,122,1.0,6960,6960,7001,-22.68,-2.24
+ARC-016,mastered,My rolling paper says left to right. They charge you all that money for a flag that does the same thing.,ash_arc_016.mp3,187.5,135.0,122,0.72,6720,9333,9378,-21.94,-2.83
+ARC-017,mastered,Moving right. An apology to the rolling paper whenever you're ready.,ash_arc_017.mp3,127.0,117.0,122,0.920934,5195,5641,5669,-21.95,-2.72
+ARC-018,mastered,"Middle of the fairway. You can keep that rolling paper. Actually, give it back. It's my last one.",ash_arc_018.mp3,145.3,121.0,122,0.832994,7435,8926,8960,-24.35,-2.2
+IDL-001,mastered,I can smell weed. God. For a second I thought there was a third brother.,ash_idl_001.mp3,163.0,120.0,122,0.736,5520,7500,7550,-21.93,-4.89
+IDL-002,mastered,Sorry about the crinkle. Munchies. Who individually wraps a biscuit like it's evidence?,ash_idl_002.mp3,112.1,112.1,122,1.0,6955,6955,7001,-21.94,-4.34
+IDL-003,mastered,This scorecard's terrible rolling paper. Purely an observation. Is there a spare scorecard?,ash_idl_003.mp3,121.0,121.0,122,1.0,6445,6445,6479,-21.94,-2.89
+IDL-004,mastered,Flag's dead still. The breeze I can feel is me blowing on a hot chip. Good weed.,ash_idl_004.mp3,155.5,117.0,122,0.752471,6560,8718,8752,-21.95,-4.3
+IDL-005,mastered,Tailwind. Free delivery. Even my weed bloke wants nine bucks for that.,ash_idl_005.mp3,134.3,117.0,122,0.871,5360,6154,6192,-22.52,-5.66
+IDL-006,mastered,Rain's soaked my socks. Weed's in three bags. Interesting to see my priorities laid out.,ash_idl_006.mp3,130.8,119.0,122,0.909689,6880,7563,7602,-23.69,-2.25
+IDL-007,mastered,"If I sound far away, I'm under the scorecard keeping my last rolling paper dry.",ash_idl_007.mp3,164.5,118.5,122,0.72,5470,7597,7628,-21.95,-4.68
+IDL-008,mastered,Proper crosswind. My left ear just got a contact high off my right pocket.,ash_idl_008.mp3,152.3,115.0,122,0.755028,5515,7304,7341,-21.92,-3.22
+IDL-009,mastered,This weed's incredible. I can hear your eyebrows reading the green.,ash_idl_009.mp3,137.6,119.0,122,0.864555,4795,5546,5591,-22.65,-3.71
+IDL-010,mastered,I'm so high I can hear the grass growing. Take your time. I'd like to hear the second verse.,ash_idl_010.mp3,162.6,118.0,122,0.725596,7010,9661,9692,-21.95,-4.7
+IDL-011,mastered,You can restart the whole hole? Wish I'd known that before the second gummy.,ash_idl_011.mp3,154.4,116.0,122,0.751238,5440,7241,7289,-21.95,-6.28
+IDL-012,mastered,I like this bit. Just us and the smell of cut grass. The other smell is also technically cut grass.,ash_idl_012.mp3,154.6,117.0,122,0.7566,7760,10256,10293,-23.38,-2.2
+SNP-001,mastered,"Pin high. Finally, company.",ash_snp_001.mp3,65.1,65.1,132,1.0,3685,3685,3736,-21.94,-3.46
+SNP-002,mastered,Sticky little bastard.,ash_snp_002.mp3,71.1,71.1,132,1.0,2530,2530,2560,-25.28,-2.25
+SNP-003,mastered,Microdosed it.,ash_snp_003.mp3,57.0,57.0,132,1.0,2105,2105,2143,-21.94,-4.29
+SNP-004,mastered,Lovely bowl. Terrible ashtray.,ash_snp_004.mp3,66.7,66.7,132,1.0,3600,3600,3632,-21.95,-2.51
+SNP-005,mastered,One Rizla wide.,ash_snp_005.mp3,70.7,70.7,132,1.0,2545,2545,2587,-21.94,-5.61
+SNP-006,mastered,Joint effort. Mostly me.,ash_snp_006.mp3,78.9,78.9,132,1.0,3040,3040,3083,-23.63,-5.51
+SNP-007,mastered,Nice draw. Who rolled it?,ash_snp_007.mp3,107.7,107.7,132,1.0,2785,2785,2822,-21.94,-7.26
+SNP-008,mastered,"Proper top-shelf gear, that.",ash_snp_008.mp3,101.4,101.4,132,1.0,2960,2960,3005,-21.96,-5.76

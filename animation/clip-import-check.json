@@ -1,0 +1,14 @@
+{
+  "Blender": "4.3.2",
+  "bound_bones": 66,
+  "clips": {
+    "Swing_driver": 0.662321,
+    "Swing_iron": 0.715049,
+    "Swing_wedge": 0.662976,
+    "Swing_putter": 0.024724,
+    "Result_birdie": 0.949409,
+    "Result_par": 0.585261,
+    "Result_bogey": 0.676448
+  },
+  "measure": "Maximum animated glove vertex displacement in metres between Blender frames 0 and 15, for each imported armature action."
+}

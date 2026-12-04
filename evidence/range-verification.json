@@ -1,0 +1,250 @@
+{
+  "renderer": "WebKitGTK, Linux, software OpenGL via Mesa",
+  "visual_check_dimensions": [
+    1000,
+    580
+  ],
+  "kit_tests": [
+    {
+      "label": "address",
+      "diag": {
+        "bodyPrimitives": 8,
+        "triangles": 36482,
+        "joints": 66,
+        "paletteUploadBytesPerPose": 4224,
+        "bodyVertexUploadsPerFrame": 0,
+        "poseUploads": 3,
+        "type": "driver",
+        "finish": "acapulco-gold",
+        "outfit": "default",
+        "view": "Three-quarter",
+        "phase": 0,
+        "shotNumber": 0,
+        "playing": false,
+        "webglError": 0,
+        "dimensions": [
+          1000,
+          580
+        ]
+      }
+    },
+    {
+      "label": "backswing",
+      "diag": {
+        "bodyPrimitives": 8,
+        "triangles": 36482,
+        "joints": 66,
+        "paletteUploadBytesPerPose": 4224,
+        "bodyVertexUploadsPerFrame": 0,
+        "poseUploads": 5,
+        "type": "driver",
+        "finish": "acapulco-gold",
+        "outfit": "default",
+        "view": "Three-quarter",
+        "phase": 0.4,
+        "shotNumber": 0,
+        "playing": false,
+        "webglError": 0,
+        "dimensions": [
+          1000,
+          580
+        ]
+      }
+    },
+    {
+      "label": "impact",
+      "diag": {
+        "bodyPrimitives": 8,
+        "triangles": 36482,
+        "joints": 66,
+        "paletteUploadBytesPerPose": 4224,
+        "bodyVertexUploadsPerFrame": 0,
+        "poseUploads": 7,
+        "type": "driver",
+        "finish": "acapulco-gold",
+        "outfit": "default",
+        "view": "Down the line",
+        "phase": 0.68,
+        "shotNumber": 0,
+        "playing": false,
+        "webglError": 0,
+        "dimensions": [
+          1000,
+          580
+        ]
+      }
+    },
+    {
+      "label": "finish",
+      "diag": {
+        "bodyPrimitives": 8,
+        "triangles": 36482,
+        "joints": 66,
+        "paletteUploadBytesPerPose": 4224,
+        "bodyVertexUploadsPerFrame": 0,
+        "poseUploads": 9,
+        "type": "iron",
+        "finish": "diamond-dust",
+        "outfit": "default",
+        "view": "Three-quarter",
+        "phase": 1,
+        "shotNumber": 0,
+        "playing": false,
+        "webglError": 0,
+        "dimensions": [
+          1000,
+          580
+        ]
+      }
+    },
+    {
+      "label": "putt",
+      "diag": {
+        "bodyPrimitives": 8,
+        "triangles": 36482,
+        "joints": 66,
+        "paletteUploadBytesPerPose": 4224,
+        "bodyVertexUploadsPerFrame": 0,
+        "poseUploads": 11,
+        "type": "putter",
+        "finish": "diamond-dust",
+        "outfit": "default",
+        "view": "Face on",
+        "phase": 0,
+        "shotNumber": 0,
+        "playing": false,
+        "webglError": 0,
+        "dimensions": [
+          1000,
+          580
+        ]
+      }
+    },
+    {
+      "label": "purple_haze",
+      "diag": {
+        "bodyPrimitives": 14,
+        "triangles": 69160,
+        "joints": 66,
+        "paletteUploadBytesPerPose": 4224,
+        "bodyVertexUploadsPerFrame": 0,
+        "poseUploads": 14,
+        "type": "iron",
+        "finish": "diamond-dust",
+        "outfit": "purple_haze",
+        "view": "Three-quarter",
+        "phase": 0.18,
+        "shotNumber": 0,
+        "playing": false,
+        "webglError": 0,
+        "dimensions": [
+          1000,
+          580
+        ]
+      }
+    },
+    {
+      "label": "founding_buds",
+      "diag": {
+        "bodyPrimitives": 13,
+        "triangles": 44672,
+        "joints": 66,
+        "paletteUploadBytesPerPose": 4224,
+        "bodyVertexUploadsPerFrame": 0,
+        "poseUploads": 17,
+        "type": "iron",
+        "finish": "diamond-dust",
+        "outfit": "founding_buds",
+        "view": "Three-quarter",
+        "phase": 0.18,
+        "shotNumber": 0,
+        "playing": false,
+        "webglError": 0,
+        "dimensions": [
+          1000,
+          580
+        ]
+      }
+    },
+    {
+      "label": "acapulco_gold",
+      "diag": {
+        "bodyPrimitives": 13,
+        "triangles": 67290,
+        "joints": 66,
+        "paletteUploadBytesPerPose": 4224,
+        "bodyVertexUploadsPerFrame": 0,
+        "poseUploads": 20,
+        "type": "iron",
+        "finish": "diamond-dust",
+        "outfit": "acapulco_gold",
+        "view": "Three-quarter",
+        "phase": 0.18,
+        "shotNumber": 0,
+        "playing": false,
+        "webglError": 0,
+        "dimensions": [
+          1000,
+          580
+        ]
+      }
+    },
+    {
+      "label": "bag",
+      "diag": {
+        "bodyPrimitives": 13,
+        "triangles": 67290,
+        "joints": 66,
+        "paletteUploadBytesPerPose": 4224,
+        "bodyVertexUploadsPerFrame": 0,
+        "poseUploads": 20,
+        "type": "iron",
+        "finish": "diamond-dust",
+        "outfit": "acapulco_gold",
+        "view": "Three-quarter",
+        "phase": 0.18,
+        "shotNumber": 0,
+        "playing": false,
+        "webglError": 0,
+        "dimensions": [
+          1000,
+          580
+        ]
+      }
+    }
+  ],
+  "live_swing_input": {
+    "event": "input-test",
+    "diag": {
+      "bodyPrimitives": 8,
+      "triangles": 36482,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 35,
+      "type": "driver",
+      "finish": "sprout",
+      "outfit": "default",
+      "view": "Three-quarter",
+      "phase": 0.6037499999999999,
+      "shotNumber": 1,
+      "playing": true,
+      "webglError": 0,
+      "dimensions": [
+        1000,
+        580
+      ]
+    }
+  },
+  "movie": {
+    "path": "Boofio_Practice_Range.mp4",
+    "browser_rendered_frames": 174,
+    "encoded_fps": 24,
+    "width": 1024,
+    "height": 576,
+    "duration_seconds": 7.25,
+    "capture_method": "Deterministically stepped WebKit frames of address, driver, wedge and putt. Synchronized original sound cues added at the rig impact phases.",
+    "real_time_fps_benchmark": false
+  },
+  "scope": "Isolated practice stage. See the Richmond playtest for full trajectory and scoring."
+}

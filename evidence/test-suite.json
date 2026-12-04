@@ -1,0 +1,15 @@
+{
+  "node": "v24.22.3",
+  "project": "Portable Putt Putt Give playtest based on archived Richmond HUD",
+  "command_from_root": "node --test richmond/test/*.test.mjs richmond/tests/*.test.mjs rivals/tests/*.test.mjs progression/tests/career.test.mjs controller/powerwave.test.cjs controller/richmond-bridge.test.mjs",
+  "count": 100,
+  "passed": 100,
+  "failed": 0,
+  "additional_validation": [
+    "animation/check-swing.mjs --assert (2,004 samples)",
+    "animation/check-reactions.mjs (723 samples)",
+    "evidence/full-hole-career.json (actual Chromium player)",
+    "evidence/simulator-parity.json (seven mapped trajectories and six fixture comparisons against the archived build)",
+    "evidence/range-verification.json (WebKit)"
+  ]
+}

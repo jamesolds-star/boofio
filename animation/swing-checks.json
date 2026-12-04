@@ -1,0 +1,62 @@
+{
+  "driver": {
+    "maxLeadPalmToShaft_m": 0.008000000000000467,
+    "maxTrailPalmToShaft_m": 0.008000000000000266,
+    "atLead": 0.7,
+    "atTrail": 0.566,
+    "maxJointStep_m": 0.026632576113991287,
+    "impactFaceError_m": 2.0816681711721685e-17,
+    "leadFootHeightRange_m": 6.661338147750939e-16,
+    "faceUnderGround_m": 0,
+    "impactVelocity_m_s": [
+      11.836995813192482,
+      0.6568627588108417,
+      -0.4132016292082707
+    ]
+  },
+  "iron": {
+    "maxLeadPalmToShaft_m": 0.00800000000000022,
+    "maxTrailPalmToShaft_m": 0.008000000000000429,
+    "atLead": 0.934,
+    "atTrail": 0.762,
+    "maxJointStep_m": 0.02503178225993607,
+    "impactFaceError_m": 3.122502256758253e-17,
+    "leadFootHeightRange_m": 6.938893903907228e-16,
+    "faceUnderGround_m": 0,
+    "impactVelocity_m_s": [
+      11.499419110361728,
+      0.2626424578423037,
+      -0.1700505773664066
+    ]
+  },
+  "wedge": {
+    "maxLeadPalmToShaft_m": 0.008000000000000325,
+    "maxTrailPalmToShaft_m": 0.008000000000000321,
+    "atLead": 0.8,
+    "atTrail": 0.282,
+    "maxJointStep_m": 0.018201182106585004,
+    "impactFaceError_m": 1.2911750880923164e-16,
+    "leadFootHeightRange_m": 6.38378239159465e-16,
+    "faceUnderGround_m": 0,
+    "impactVelocity_m_s": [
+      9.602122584879437,
+      0.14156292836641798,
+      -0.09025908424809169
+    ]
+  },
+  "putter": {
+    "maxLeadPalmToShaft_m": 0.008000000000000158,
+    "maxTrailPalmToShaft_m": 0.008000000000000273,
+    "atLead": 0.286,
+    "atTrail": 0.756,
+    "maxJointStep_m": 0.0020666902119012183,
+    "impactFaceError_m": 1.3877787807814457e-17,
+    "leadFootHeightRange_m": 0,
+    "faceUnderGround_m": 0,
+    "impactVelocity_m_s": [
+      1.3650508366529501,
+      0.04436411099281146,
+      -0.00399276998937398
+    ]
+  }
+}

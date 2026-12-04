@@ -1,0 +1,168 @@
+{
+  "headSurfaces": [
+    {
+      "component": "01 \u2022 Sculpted Mario donor cheek ear nose and chin",
+      "side": "centre",
+      "sourceMesh": 7,
+      "material": "Complexion | painted cheek and chin",
+      "triangles": 23352,
+      "vertexCount": 11757,
+      "weightedJoints": [
+        "head_aimcont_06",
+        "L_malar_cheek",
+        "R_malar_cheek",
+        "mandible_soft_tissue"
+      ]
+    },
+    {
+      "component": "02 \u2022 Mario donor hair, nape and sideburns",
+      "side": "centre",
+      "sourceMesh": 1,
+      "material": "Hair | burnished chestnut",
+      "triangles": 23964,
+      "vertexCount": 12085,
+      "weightedJoints": [
+        "head_aimcont_06"
+      ]
+    }
+  ],
+  "sourceSHA256": "08e13ce73db2b220baba8152fe5dd63c1907a951792b6b4b142771cd39037c9d",
+  "sourceCredit": {
+    "author": "MatiasH290 (https://sketchfab.com/matias029)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/mario-obj-c549d24b60f74d8f85c7a5cbd2f55d0f",
+    "title": "Mario obj"
+  },
+  "bodySurfaces": [
+    {
+      "component": "Breathing knit polo body",
+      "side": "centre",
+      "sourceMesh": 5,
+      "material": "Estate | Ivory pique",
+      "triangles": 15424,
+      "vertexCount": 8223,
+      "weightedJoints": [
+        "pelvis_03",
+        "spine00_04"
+      ]
+    },
+    {
+      "component": "Set-in short sleeve with underarm folds",
+      "side": "L",
+      "sourceMesh": 5,
+      "material": "Estate | Ivory pique",
+      "triangles": 3968,
+      "vertexCount": 2166,
+      "weightedJoints": [
+        "spine00_04",
+        "L_upper_contour",
+        "L_deltoid_volume"
+      ]
+    },
+    {
+      "component": "Set-in short sleeve with underarm folds",
+      "side": "R",
+      "sourceMesh": 5,
+      "material": "Estate | Ivory pique",
+      "triangles": 4000,
+      "vertexCount": 2186,
+      "weightedJoints": [
+        "spine00_04",
+        "R_upper_contour",
+        "R_deltoid_volume"
+      ]
+    },
+    {
+      "component": "Peach forearm, bent elbow",
+      "side": "L",
+      "sourceMesh": 5,
+      "material": "Estate | Warm peach skin",
+      "triangles": 4480,
+      "vertexCount": 2427,
+      "weightedJoints": [
+        "L_upper_contour",
+        "L_fore_contour",
+        "L_deltoid_volume",
+        "L_forearm_twist_1",
+        "L_forearm_twist_2"
+      ]
+    },
+    {
+      "component": "Peach forearm, bent elbow",
+      "side": "R",
+      "sourceMesh": 5,
+      "material": "Estate | Warm peach skin",
+      "triangles": 4480,
+      "vertexCount": 2427,
+      "weightedJoints": [
+        "R_upper_contour",
+        "R_fore_contour",
+        "R_deltoid_volume",
+        "R_forearm_twist_1",
+        "R_forearm_twist_2"
+      ]
+    },
+    {
+      "component": "Breeches seat",
+      "side": "centre",
+      "sourceMesh": 4,
+      "material": "Estate | Prince checker cloth",
+      "triangles": 2648,
+      "vertexCount": 1523,
+      "weightedJoints": [
+        "pelvis_03",
+        "L_thigh_054",
+        "R_thigh_060"
+      ]
+    },
+    {
+      "component": "Gathered plus fours",
+      "side": "L",
+      "sourceMesh": 4,
+      "material": "Estate | Prince checker cloth",
+      "triangles": 7680,
+      "vertexCount": 4140,
+      "weightedJoints": [
+        "pelvis_03",
+        "L_thigh_054",
+        "L_calf_055"
+      ]
+    },
+    {
+      "component": "Gathered plus fours",
+      "side": "R",
+      "sourceMesh": 4,
+      "material": "Estate | Prince checker cloth",
+      "triangles": 7648,
+      "vertexCount": 4120,
+      "weightedJoints": [
+        "pelvis_03",
+        "R_thigh_060",
+        "R_calf_061"
+      ]
+    },
+    {
+      "component": "Rounded calfskin brogue",
+      "side": "L",
+      "sourceMesh": 6,
+      "material": "Estate | Chestnut oxford uppers",
+      "triangles": 9184,
+      "vertexCount": 4849,
+      "weightedJoints": [
+        "L_foot_056"
+      ]
+    },
+    {
+      "component": "Rounded calfskin brogue",
+      "side": "R",
+      "sourceMesh": 6,
+      "material": "Estate | Chestnut oxford uppers",
+      "triangles": 9184,
+      "vertexCount": 4850,
+      "weightedJoints": [
+        "R_foot_00"
+      ]
+    }
+  ],
+  "bodyTriangles": 68696
+}

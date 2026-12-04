@@ -1,0 +1,38 @@
+{
+  "application": "Blender 4.3.2",
+  "verified": [
+    {
+      "name": "Clementine",
+      "polygons": 68478,
+      "bones": 34,
+      "materials": 25,
+      "actions": [
+        "Breathing_Clementine_rig",
+        "Citrus cheer_Clementine_rig",
+        "Five iron address_Clementine_rig"
+      ]
+    },
+    {
+      "name": "Kush",
+      "polygons": 65052,
+      "bones": 34,
+      "materials": 23,
+      "actions": [
+        "Breathing_Kush_rig",
+        "Captain nod_Kush_rig",
+        "Five iron address_Kush_rig"
+      ]
+    },
+    {
+      "name": "Haze",
+      "polygons": 64428,
+      "bones": 34,
+      "materials": 22,
+      "actions": [
+        "Breathing_Haze_rig",
+        "Club flourish_Haze_rig",
+        "Five iron address_Haze_rig"
+      ]
+    }
+  ]
+}

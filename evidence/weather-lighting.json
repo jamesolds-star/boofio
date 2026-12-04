@@ -1,0 +1,23 @@
+{
+  "capture": "Identical frozen tee, original outfit and camera, same browser dimensions with weather snapshots set in the test harness",
+  "before_after": [
+    {
+      "preset": "dry",
+      "changed_screen_pixels": 0,
+      "max_rgb_delta_against_previous": 0,
+      "webgl_error": 0
+    },
+    {
+      "preset": "rain",
+      "changed_screen_pixels": 24228,
+      "max_rgb_delta_against_previous": 73,
+      "webgl_error": 0
+    },
+    {
+      "preset": "night",
+      "changed_screen_pixels": 24217,
+      "max_rgb_delta_against_previous": 132,
+      "webgl_error": 0
+    }
+  ]
+}

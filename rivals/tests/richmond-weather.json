@@ -1,0 +1,36 @@
+{
+  "description": "Historical model snapshot already present in the supplied project. Open-Meteo, CC BY 4.0. This fixture never replaces the current playable round weather.",
+  "source_url": "https://api.open-meteo.com/v1/forecast?latitude=51.45041&longitude=-0.25232&timezone=Europe%2FLondon&current=temperature_2m%2Cweather_code%2Cprecipitation%2Crain%2Cshowers%2Ccloud_cover%2Cwind_speed_10m%2Cwind_direction_10m%2Cis_day%2Cwind_gusts_10m&hourly=rain%2Cshowers&past_hours=7&forecast_hours=1&wind_speed_unit=ms&timeformat=unixtime",
+  "captured_at": "2026-12-03T04:04:24.057Z",
+  "weather": {
+    "kind": "rain",
+    "condition": "Light drizzle",
+    "weatherCode": 51,
+    "source": "live",
+    "sourceLabel": "Current model",
+    "stampLabel": "Current model \u00b7 3 Dec, 04:00 GMT",
+    "modelTime": 1796270400000,
+    "modelLabel": "3 Dec, 04:00 GMT",
+    "checkedAt": 1796270659740,
+    "localTime": "04:04 GMT",
+    "timeZone": "Europe/London",
+    "wind": [
+      3.8508170346804764,
+      1.9134283800065945
+    ],
+    "windSpeed": 4.3,
+    "windGust": 8.6,
+    "windFromDeg": 24,
+    "windFromCompass": "NE",
+    "rainMmH": 0.12,
+    "recentRainMm": 2.6000000000000005,
+    "temperatureC": 9.1,
+    "isDay": false,
+    "cloud": 1,
+    "rain": 0.11,
+    "wetness": 0.5034146962085906,
+    "snow": 0,
+    "fog": 0,
+    "thunder": false
+  }
+}

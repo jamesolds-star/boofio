@@ -1,0 +1,410 @@
+{
+  "browser": "Chromium 138.0.7204.0",
+  "webgl": "WebGL2 / ANGLE SwiftShader software renderer, 692\u00d7480 viewport",
+  "page": "viewer/index.html",
+  "checks": [
+    {
+      "case": "Initial address",
+      "bodyPrimitives": 39,
+      "triangles": 224212,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 1,
+      "type": "driver",
+      "finish": "acapulco-gold",
+      "outfit": "default",
+      "view": "Three-quarter",
+      "phase": 0,
+      "shotNumber": 0,
+      "playing": false,
+      "webglError": 0,
+      "dimensions": [
+        692,
+        480
+      ]
+    },
+    {
+      "case": "Outfit founding_buds",
+      "bodyPrimitives": 39,
+      "triangles": 224212,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 1,
+      "type": "driver",
+      "finish": "acapulco-gold",
+      "outfit": "founding_buds",
+      "view": "Three-quarter",
+      "phase": 0,
+      "shotNumber": 0,
+      "playing": false,
+      "webglError": 0,
+      "dimensions": [
+        692,
+        480
+      ]
+    },
+    {
+      "case": "Outfit purple_haze",
+      "bodyPrimitives": 39,
+      "triangles": 224212,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 1,
+      "type": "driver",
+      "finish": "acapulco-gold",
+      "outfit": "purple_haze",
+      "view": "Three-quarter",
+      "phase": 0,
+      "shotNumber": 0,
+      "playing": false,
+      "webglError": 0,
+      "dimensions": [
+        692,
+        480
+      ]
+    },
+    {
+      "case": "Outfit acapulco_gold",
+      "bodyPrimitives": 39,
+      "triangles": 224212,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 1,
+      "type": "driver",
+      "finish": "acapulco-gold",
+      "outfit": "acapulco_gold",
+      "view": "Three-quarter",
+      "phase": 0,
+      "shotNumber": 0,
+      "playing": false,
+      "webglError": 0,
+      "dimensions": [
+        692,
+        480
+      ]
+    },
+    {
+      "case": "Outfit default",
+      "bodyPrimitives": 39,
+      "triangles": 224212,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 1,
+      "type": "driver",
+      "finish": "acapulco-gold",
+      "outfit": "default",
+      "view": "Three-quarter",
+      "phase": 0,
+      "shotNumber": 0,
+      "playing": false,
+      "webglError": 0,
+      "dimensions": [
+        692,
+        480
+      ]
+    },
+    {
+      "case": "Camera Down the line",
+      "bodyPrimitives": 39,
+      "triangles": 224212,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 1,
+      "type": "driver",
+      "finish": "acapulco-gold",
+      "outfit": "default",
+      "view": "Down the line",
+      "phase": 0,
+      "shotNumber": 0,
+      "playing": false,
+      "webglError": 0,
+      "dimensions": [
+        692,
+        480
+      ]
+    },
+    {
+      "case": "Camera Face on",
+      "bodyPrimitives": 39,
+      "triangles": 224212,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 1,
+      "type": "driver",
+      "finish": "acapulco-gold",
+      "outfit": "default",
+      "view": "Face on",
+      "phase": 0,
+      "shotNumber": 0,
+      "playing": false,
+      "webglError": 0,
+      "dimensions": [
+        692,
+        480
+      ]
+    },
+    {
+      "case": "Camera Grip close-up",
+      "bodyPrimitives": 39,
+      "triangles": 224212,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 1,
+      "type": "driver",
+      "finish": "acapulco-gold",
+      "outfit": "default",
+      "view": "Grip close-up",
+      "phase": 0,
+      "shotNumber": 0,
+      "playing": false,
+      "webglError": 0,
+      "dimensions": [
+        692,
+        480
+      ]
+    },
+    {
+      "case": "Camera Three-quarter",
+      "bodyPrimitives": 39,
+      "triangles": 224212,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 1,
+      "type": "driver",
+      "finish": "acapulco-gold",
+      "outfit": "default",
+      "view": "Three-quarter",
+      "phase": 0,
+      "shotNumber": 0,
+      "playing": false,
+      "webglError": 0,
+      "dimensions": [
+        692,
+        480
+      ]
+    },
+    {
+      "case": "Live driver swing",
+      "bodyPrimitives": 39,
+      "triangles": 224212,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 13,
+      "type": "driver",
+      "finish": "acapulco-gold",
+      "outfit": "default",
+      "view": "Three-quarter",
+      "phase": 0.3020625,
+      "shotNumber": 1,
+      "playing": true,
+      "webglError": 0,
+      "dimensions": [
+        692,
+        480
+      ]
+    },
+    {
+      "case": "driver finish",
+      "bodyPrimitives": 39,
+      "triangles": 224212,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 26,
+      "type": "driver",
+      "finish": "acapulco-gold",
+      "outfit": "default",
+      "view": "Three-quarter",
+      "phase": 1,
+      "shotNumber": 1,
+      "playing": true,
+      "webglError": 0,
+      "dimensions": [
+        692,
+        480
+      ]
+    },
+    {
+      "case": "driver impact marker",
+      "bodyPrimitives": 39,
+      "triangles": 224212,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 47,
+      "type": "driver",
+      "finish": "acapulco-gold",
+      "outfit": "default",
+      "view": "Three-quarter",
+      "phase": 0.68,
+      "shotNumber": 1,
+      "playing": false,
+      "webglError": 0,
+      "dimensions": [
+        692,
+        480
+      ]
+    },
+    {
+      "case": "driver return to address",
+      "bodyPrimitives": 39,
+      "triangles": 224212,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 47,
+      "type": "driver",
+      "finish": "acapulco-gold",
+      "outfit": "default",
+      "view": "Three-quarter",
+      "phase": 0,
+      "shotNumber": 1,
+      "playing": false,
+      "webglError": 0,
+      "dimensions": [
+        692,
+        480
+      ]
+    },
+    {
+      "case": "Live putter swing",
+      "bodyPrimitives": 39,
+      "triangles": 224212,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 53,
+      "type": "putter",
+      "finish": "acapulco-gold",
+      "outfit": "default",
+      "view": "Three-quarter",
+      "phase": 0.2986792452830175,
+      "shotNumber": 2,
+      "playing": true,
+      "webglError": 0,
+      "dimensions": [
+        692,
+        480
+      ]
+    },
+    {
+      "case": "putter finish",
+      "bodyPrimitives": 39,
+      "triangles": 224212,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 63,
+      "type": "putter",
+      "finish": "acapulco-gold",
+      "outfit": "default",
+      "view": "Three-quarter",
+      "phase": 1,
+      "shotNumber": 2,
+      "playing": true,
+      "webglError": 0,
+      "dimensions": [
+        692,
+        480
+      ]
+    },
+    {
+      "case": "putter impact marker",
+      "bodyPrimitives": 39,
+      "triangles": 224212,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 86,
+      "type": "putter",
+      "finish": "acapulco-gold",
+      "outfit": "default",
+      "view": "Three-quarter",
+      "phase": 0.68,
+      "shotNumber": 2,
+      "playing": false,
+      "webglError": 0,
+      "dimensions": [
+        692,
+        480
+      ]
+    },
+    {
+      "case": "putter return to address",
+      "bodyPrimitives": 39,
+      "triangles": 224212,
+      "joints": 66,
+      "paletteUploadBytesPerPose": 4224,
+      "bodyVertexUploadsPerFrame": 0,
+      "poseUploads": 87,
+      "type": "putter",
+      "finish": "acapulco-gold",
+      "outfit": "default",
+      "view": "Three-quarter",
+      "phase": 0,
+      "shotNumber": 2,
+      "playing": false,
+      "webglError": 0,
+      "dimensions": [
+        692,
+        480
+      ]
+    }
+  ],
+  "outfitFingerprint": {
+    "founding_buds": {
+      "pixelsDifferentAt3Of255": 5623,
+      "boundingBox": [
+        264,
+        78,
+        383,
+        147
+      ]
+    },
+    "purple_haze": {
+      "pixelsDifferentAt3Of255": 5291,
+      "boundingBox": [
+        253,
+        202,
+        361,
+        380
+      ]
+    },
+    "acapulco_gold": {
+      "pixelsDifferentAt3Of255": 5287,
+      "boundingBox": [
+        253,
+        202,
+        361,
+        380
+      ]
+    },
+    "default": {
+      "pixelsDifferentAt3Of255": 0,
+      "boundingBox": []
+    }
+  },
+  "errors": [],
+  "failedRequests": [],
+  "heroLoads": [
+    [
+      "characters/boofie-estate/Boofie_Estate_Golfer.glb",
+      200
+    ],
+    [
+      "characters/boofie-estate/Boofie_Estate_Golfer.glb",
+      200
+    ]
+  ],
+  "retiredBodyLoads": []
+}

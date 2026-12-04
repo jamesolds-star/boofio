@@ -1,0 +1,16 @@
+{
+  "browser": "Chromium 138.0.7204.0 on Linux",
+  "input_source": "Scripted Gamepad snapshots injected by a browser test",
+  "automated_node_tests": 11,
+  "browser_checks": [
+    "No-device page opened from file:// and showed the pairing prompt",
+    "Calibrated all 12 buttons and four stick directions through the browser wizard",
+    "Completed all 12 rehearsal steps from synthetic browser inputs and downloaded a JSON report",
+    "Confirmed local calibration reuse on reload",
+    "Round-tripped the exported profile and rejected a mismatched device profile",
+    "Pre-held A suppressed on reconnect, then accepted after release and repress"
+  ],
+  "javascript_page_errors": [],
+  "physical_powerwave_tested": false,
+  "mac_bluetooth_tested": false
+}

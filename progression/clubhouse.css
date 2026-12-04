@@ -1,0 +1,36 @@
+.ppg-career[hidden]{display:none!important}
+.ppg-career{position:fixed;inset:0;z-index:3000;display:grid;place-items:center;padding:clamp(8px,3vh,34px);box-sizing:border-box;background:#071427a8;color:#fff6dc;font:500 clamp(13px,1.1vw,17px)/1.4 system-ui,sans-serif;text-align:left}
+.ppg-career *{box-sizing:border-box}
+.ppg-career .ppg-career__panel{display:block;max-height:100%;overflow:auto;width:min(100%,660px);padding:clamp(16px,3vw,32px);border:1px solid #93b5bb65;border-radius:18px;background:linear-gradient(135deg,#162b3c,#09162c);box-shadow:0 24px 70px #0013247a}
+.ppg-career header,.ppg-career nav,.ppg-career h2,.ppg-career h3,.ppg-career h4,.ppg-career p{position:static;float:none;transform:none;margin:0}
+.ppg-career .ppg-career__topline,.ppg-career .ppg-career__row,.ppg-career .ppg-career__item{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.ppg-career .ppg-career__topline h2{font-size:clamp(25px,3.2vw,42px);font-style:italic;font-weight:850;letter-spacing:-.05em;color:#fff6dc}
+.ppg-career .ppg-career__wallet,.ppg-career .ppg-career__choices,.ppg-career .ppg-career__tabs{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ppg-career .ppg-career__wallet{margin:5px 0 14px;gap:14px;font-size:.88em;font-weight:650;color:#bee3d8}
+.ppg-career .ppg-career__tabs{padding-bottom:12px;border-bottom:1px solid #536a77}
+.ppg-career button{appearance:none;display:inline-block;min-width:0;min-height:34px;width:auto;position:static;transform:none;border:1px solid #657985;background:#132639;color:#fff6dc;border-radius:7px;padding:.45em .8em;font:650 1em/1.25 system-ui,sans-serif;cursor:pointer;box-shadow:none;text-align:center;letter-spacing:0;text-transform:none}
+.ppg-career button[aria-pressed=true]{color:#081a25;background:#8de0c7;border-color:#8de0c7}
+.ppg-career button:disabled{opacity:.6;cursor:default}
+.ppg-career button:focus-visible{outline:3px solid #ffb832;outline-offset:2px}
+.ppg-career .ppg-career__back{font-size:.86em}
+.ppg-career .ppg-career__body{display:grid;gap:12px;margin-top:16px}
+.ppg-career .ppg-career__row{padding:2px 0}.ppg-career .ppg-career__row strong{color:#ffce74;font-variant-numeric:tabular-nums}
+.ppg-career .ppg-career__body h3{font-size:1.28em}
+.ppg-career .ppg-career__ratings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 18px}
+.ppg-career .ppg-career__ratings>div{display:grid;grid-template-columns:5em 1fr 1.8em;gap:4px;align-items:center;font-size:.87em}
+.ppg-career .ppg-career__ratings b{text-align:right;color:#c2eada}
+.ppg-career meter{width:100%;height:8px;overflow:hidden;border:0;border-radius:4px;background:#294256;appearance:none}
+.ppg-career meter::-webkit-meter-bar{background:#294256;border:0;height:8px}
+.ppg-career meter::-webkit-meter-optimum-value{background:#65cbae}
+.ppg-career meter::-moz-meter-bar{background:#65cbae}
+.ppg-career .ppg-career__item{border-bottom:1px solid #3b5261;padding:5px 0 12px}.ppg-career .ppg-career__item small{color:#b7cac6}
+.ppg-career .ppg-career__primary{justify-self:start;background:#ffbd4b;color:#122029;border-color:#ffbd4b}
+.ppg-career .ppg-career__status,.ppg-career .ppg-career__hint{color:#bcd3cf;font-size:.88em}
+.ppg-career .ppg-career__status:not(:empty){margin-top:14px}
+@media(max-width:430px){.ppg-career .ppg-career__ratings{grid-template-columns:1fr}.ppg-career .ppg-career__tabs{gap:5px}.ppg-career .ppg-career__tabs button{padding:.45em .55em}}
+.ppg-career .ppg-career__gear{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:55px;overflow:hidden;border-radius:10px;padding:0 12px;background:radial-gradient(ellipse at 88% 70%,#354b58,#162c3d 65%)}
+.ppg-career .ppg-career__gear h3{margin:0;line-height:1.15;font-size:clamp(1.1rem,2.2vw,1.45rem)}
+.ppg-career .ppg-career__gear strong{display:block;margin-top:5px;color:#ffce74}
+.ppg-career .ppg-career__gear img{display:block;object-fit:contain;width:clamp(115px,24vw,175px);max-height:102px}
+.ppg-career .ppg-career__item img{width:56px;height:56px;object-fit:cover;object-position:center top;border-radius:8px}
+.ppg-career .ppg-career__item>div{flex:1 1 auto}

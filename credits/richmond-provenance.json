@@ -1,0 +1,43 @@
+{
+  "course": "Richmond Park, Prince’s Course, hole 8",
+  "sourceframe": {
+    "length": 361.21043,
+    "bearing": 140.42227,
+    "origin": [
+      521538.50014653377,
+      173829.36803792114
+    ],
+    "forward": [
+      0.6553270545165805,
+      -0.7553452532574907
+    ],
+    "right": [
+      -0.7553452532574907,
+      -0.6553270545165805
+    ],
+    "teeWGS84": [
+      -0.2523249,
+      51.4504147
+    ],
+    "pinWGS84": [
+      -0.2490139,
+      51.4479118
+    ],
+    "teeElevation": 14.503,
+    "pinElevation": 17.536
+  },
+  "geometryURL": "https://api.openstreetmap.org/api/0.6/map?bbox=-0.258,51.444,-0.243,51.454",
+  "primaryWay": 793278546,
+  "holeWayVersion": 4,
+  "pinNode": 7417674458,
+  "scorecardURL": "https://www.richmondparkgolfclub.org.uk/the-courses-updated/",
+  "wcsURL": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageID=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image%2Ftiff&subset=E%28521200%2C522150%29&subset=N%28173250%2C174150%29",
+  "coverageId": "13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m",
+  "nativeResolutionMetres": 1,
+  "qgisAxes": "EPSG:27700 easting / northing; metre elevations relative to Ordnance Datum Newlyn",
+  "storage": "centimetre-quantised samples of bilinear resampling of one-metre source. Grid spacing 2 m, 1 m around green.",
+  "sourceSHA256": {
+    "site.xml": "5d7ae5d3ea5c527ee7cb50f12fbfd84cac443ad638682753c26c3ab0a4933fc2",
+    "terrain.tif": "d352bb3582e6c547a3561d19c25d35744366d1bb116a5a593e3d404b6ca1caf6"
+  }
+}

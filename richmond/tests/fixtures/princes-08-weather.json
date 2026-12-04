@@ -1,0 +1,123 @@
+{
+  "title": "Richmond Park Golf Course, Prince’s 8 — round-start weather request example",
+  "capturedAtUtc": "2026-12-03T04:04:24.057Z",
+  "runDurationMs": 4316,
+  "timeoutMs": 6000,
+  "status": 200,
+  "headers": {
+    "accessControlAllowOrigin": "*",
+    "content-type": "application/json; charset=utf-8"
+  },
+  "location": {
+    "latitude": 51.4504147,
+    "longitude": -0.2523249,
+    "timeZone": "Europe/London",
+    "northBearingDeg": 140.422273136895
+  },
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=51.45041&longitude=-0.25232&timezone=Europe%2FLondon&current=temperature_2m%2Cweather_code%2Cprecipitation%2Crain%2Cshowers%2Ccloud_cover%2Cwind_speed_10m%2Cwind_direction_10m%2Cis_day%2Cwind_gusts_10m&hourly=rain%2Cshowers&past_hours=7&forecast_hours=1&wind_speed_unit=ms&timeformat=unixtime",
+  "response": {
+    "latitude": 51.441887,
+    "longitude": -0.24987793,
+    "generationtime_ms": 0.16129016876220703,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/London",
+    "timezone_abbreviation": "GMT",
+    "elevation": 15,
+    "current_units": {
+      "time": "unixtime",
+      "interval": "seconds",
+      "temperature_2m": "°C",
+      "weather_code": "wmo code",
+      "precipitation": "mm",
+      "rain": "mm",
+      "showers": "mm",
+      "cloud_cover": "%",
+      "wind_speed_10m": "m/s",
+      "wind_direction_10m": "°",
+      "is_day": "",
+      "wind_gusts_10m": "m/s"
+    },
+    "current": {
+      "time": 1796270400,
+      "interval": 900,
+      "temperature_2m": 9.1,
+      "weather_code": 51,
+      "precipitation": 0.03,
+      "rain": 0.03,
+      "showers": 0,
+      "cloud_cover": 100,
+      "wind_speed_10m": 4.3,
+      "wind_direction_10m": 24,
+      "is_day": 0,
+      "wind_gusts_10m": 8.6
+    },
+    "hourly_units": {
+      "time": "unixtime",
+      "rain": "mm",
+      "showers": "mm"
+    },
+    "hourly": {
+      "time": [
+        1796245200,
+        1796248800,
+        1796252400,
+        1796256000,
+        1796259600,
+        1796263200,
+        1796266800,
+        1796270400
+      ],
+      "rain": [
+        1.1,
+        0.9,
+        0.7,
+        1,
+        0.5,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "showers": [
+        0.2,
+        0.3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "decoded": {
+    "kind": "rain",
+    "condition": "Light drizzle",
+    "weatherCode": 51,
+    "source": "live",
+    "sourceLabel": "Current model",
+    "stampLabel": "Current model · 3 Dec, 04:00 GMT",
+    "modelTime": 1796270400000,
+    "modelLabel": "3 Dec, 04:00 GMT",
+    "checkedAt": 1796270659740,
+    "localTime": "04:04 GMT",
+    "timeZone": "Europe/London",
+    "wind": [
+      3.8508170346804764,
+      1.9134283800065945
+    ],
+    "windSpeed": 4.3,
+    "windGust": 8.6,
+    "windFromDeg": 24,
+    "windFromCompass": "NE",
+    "rainMmH": 0.12,
+    "recentRainMm": 2.6000000000000005,
+    "temperatureC": 9.1,
+    "isDay": false,
+    "cloud": 1,
+    "rain": 0.11,
+    "wetness": 0.5034146962085906,
+    "snow": 0,
+    "fog": 0,
+    "thunder": false
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "seed": "London model · 3 December 04:00",
+  "weather": {
+    "kind": "rain",
+    "condition": "Light drizzle",
+    "weatherCode": 51,
+    "source": "live",
+    "sourceLabel": "Current model",
+    "stampLabel": "Current model · 3 Dec, 04:00 GMT",
+    "modelTime": 1796270400000,
+    "modelLabel": "3 Dec, 04:00 GMT",
+    "checkedAt": 1796270659740,
+    "localTime": "04:04 GMT",
+    "timeZone": "Europe/London",
+    "wind": [
+      3.8508170346804764,
+      1.9134283800065945
+    ],
+    "windSpeed": 4.3,
+    "windGust": 8.6,
+    "windFromDeg": 24,
+    "windFromCompass": "NE",
+    "rainMmH": 0.12,
+    "recentRainMm": 2.6000000000000005,
+    "temperatureC": 9.1,
+    "isDay": false,
+    "cloud": 1,
+    "rain": 0.11,
+    "wetness": 0.5034146962085906,
+    "snow": 0,
+    "fog": 0,
+    "thunder": false
+  },
+  "par": 4,
+  "holeId": "richmond-princes-8",
+  "competitors": [
+    {
+      "id": "clementine",
+      "name": "Clementine",
+      "specialty": "Power",
+      "strokes": 4,
+      "penalties": 0,
+      "holed": true,
+      "scoreToPar": 0,
+      "shots": [
+        {
+          "number": 1,
+          "from": {
+            "x": 0,
+            "z": 0
+          },
+          "startLie": "Tee",
+          "target": {
+            "x": -7.88223039953977,
+            "z": 235.64021533355117
+          },
+          "club": "Driver",
+          "rangeFeet": null,
+          "aim": -0.047061471485730144,
+          "power": 0.9544281035528521,
+          "shape": -0.24,
+          "spin": "standard",
+          "tapIn": false,
+          "status": "Stopped",
+          "penalty": 0,
+          "penaltyReason": null,
+          "endpoint": {
+            "x": -4.282158937674863,
+            "z": 236.84377152253813
+          },
+          "nextLie": "Fairway",
+          "carry": 224.3581503613772,
+          "roll": 12.675755611570162,
+          "cupEntry": null
+        },
+        {
+          "number": 2,
+          "from": {
+            "x": -4.282158937674863,
+            "z": 236.84377152253813
+          },
+          "startLie": "Fairway",
+          "target": {
+            "x": 0.986174619103296,
+            "z": 356.0471257374355
+          },
+          "club": "7 Iron",
+          "rangeFeet": null,
+          "aim": 0.04735283570659249,
+          "power": 0.832515727270718,
+          "shape": -0.24,
+          "spin": "standard",
+          "tapIn": false,
+          "status": "Stopped",
+          "penalty": 0,
+          "penaltyReason": null,
+          "endpoint": {
+            "x": 7.450693834813176,
+            "z": 366.2139504389387
+          },
+          "nextLie": "Green",
+          "carry": 112.00665002126088,
+          "roll": 18.288742206381375,
+          "cupEntry": null
+        },
+        {
+          "number": 3,
+          "from": {
+            "x": 7.450693834813176,
+            "z": 366.2139504389387
+          },
+          "startLie": "Green",
+          "target": {
+            "x": 0,
+            "z": 361.21043
+          },
+          "club": "Putter",
+          "rangeFeet": 30,
+          "aim": -2.092144313509281,
+          "power": 1,
+          "shape": 0,
+          "spin": "standard",
+          "tapIn": false,
+          "status": "Stopped",
+          "penalty": 0,
+          "penaltyReason": null,
+          "endpoint": {
+            "x": 1.756956555150898,
+            "z": 362.1808789954123
+          },
+          "nextLie": "Green",
+          "carry": 0,
+          "roll": 7.008278024932502,
+          "cupEntry": null
+        },
+        {
+          "number": 4,
+          "from": {
+            "x": 1.756956555150898,
+            "z": 362.1808789954123
+          },
+          "startLie": "Green",
+          "target": {
+            "x": 0,
+            "z": 361.21043
+          },
+          "club": "Putter",
+          "rangeFeet": 30,
+          "aim": -2.01609612148111,
+          "power": 0.32425553099614185,
+          "shape": 0,
+          "spin": "standard",
+          "tapIn": false,
+          "status": "Holed",
+          "penalty": 0,
+          "penaltyReason": null,
+          "endpoint": {
+            "x": 0.027131413831843153,
+            "z": 361.22542621230457
+          },
+          "nextLie": "Green",
+          "carry": 0,
+          "roll": 1.956788853021536,
+          "cupEntry": {
+            "time": 1.1865667113288787,
+            "x": 0.047261172481276544,
+            "z": 361.23655243433706,
+            "speed": 0.41524274149504714,
+            "pace": 1.4776106839534335
+          }
+        }
+      ]
+    },
+    {
+      "id": "kush",
+      "name": "Kush",
+      "specialty": "Accuracy",
+      "strokes": 4,
+      "penalties": 0,
+      "holed": true,
+      "scoreToPar": 0,
+      "shots": [
+        {
+          "number": 1,
+          "from": {
+            "x": 0,
+            "z": 0
+          },
+          "startLie": "Tee",
+          "target": {
+            "x": -5.631188297132766,
+            "z": 200.84855846874416
+          },
+          "club": "Driver",
+          "rangeFeet": null,
+          "aim": -0.11694436290087044,
+          "power": 0.8105183460136033,
+          "shape": 0.04,
+          "spin": "standard",
+          "tapIn": false,
+          "status": "Stopped",
+          "penalty": 0,
+          "penaltyReason": null,
+          "endpoint": {
+            "x": -6.51086809629216,
+            "z": 200.13709561070831
+          },
+          "nextLie": "Fairway",
+          "carry": 187.4270746428573,
+          "roll": 13.00137887156856,
+          "cupEntry": null
+        },
+        {
+          "number": 2,
+          "from": {
+            "x": -6.51086809629216,
+            "z": 200.13709561070831
+          },
+          "startLie": "Fairway",
+          "target": {
+            "x": 1.3849608327580911,
+            "z": 356.71384495620515
+          },
+          "club": "5 Iron",
+          "rangeFeet": null,
+          "aim": -0.015786693157034154,
+          "power": 0.802621573121296,
+          "shape": 0.04,
+          "spin": "backspin",
+          "tapIn": false,
+          "status": "Stopped",
+          "penalty": 0,
+          "penaltyReason": null,
+          "endpoint": {
+            "x": 4.74502325967628,
+            "z": 351.68662877819605
+          },
+          "nextLie": "Fairway",
+          "carry": 140.4433289347817,
+          "roll": 11.756127242730775,
+          "cupEntry": null
+        },
+        {
+          "number": 3,
+          "from": {
+            "x": 4.74502325967628,
+            "z": 351.68662877819605
+          },
+          "startLie": "Fairway",
+          "target": {
+            "x": 0,
+            "z": 361.21043
+          },
+          "club": "Wedge",
+          "rangeFeet": null,
+          "aim": -0.5051364909405116,
+          "power": 0.3066698987867095,
+          "shape": 0.012,
+          "spin": "backspin",
+          "tapIn": false,
+          "status": "Stopped",
+          "penalty": 0,
+          "penaltyReason": null,
+          "endpoint": {
+            "x": -0.07858642085182806,
+            "z": 361.3240620245664
+          },
+          "nextLie": "Green",
+          "carry": 10.504451754400826,
+          "roll": 0.5261687886776526,
+          "cupEntry": null
+        },
+        {
+          "number": 4,
+          "from": {
+            "x": -0.07858642085182806,
+            "z": 361.3240620245664
+          },
+          "startLie": "Green",
+          "target": {
+            "x": 0,
+            "z": 361.21043
+          },
+          "club": "Putter",
+          "rangeFeet": 30,
+          "aim": 2.536535402578986,
+          "power": 0.03588796529745759,
+          "shape": 0,
+          "spin": "standard",
+          "tapIn": true,
+          "status": "Holed",
+          "penalty": 0,
+          "penaltyReason": null,
+          "endpoint": {
+            "x": -0.01674924304187766,
+            "z": 361.23651568299897
+          },
+          "nextLie": "Green",
+          "carry": 0,
+          "roll": 0.08421887575240158,
+          "cupEntry": {
+            "time": 0.09558595451901084,
+            "x": -0.029176100782612752,
+            "z": 361.2558695768369,
+            "speed": 0.8285824606130082,
+            "pace": 1.4776106839534335
+          }
+        }
+      ]
+    },
+    {
+      "id": "haze",
+      "name": "Haze",
+      "specialty": "Spin",
+      "strokes": 4,
+      "penalties": 0,
+      "holed": true,
+      "scoreToPar": 0,
+      "shots": [
+        {
+          "number": 1,
+          "from": {
+            "x": 0,
+            "z": 0
+          },
+          "startLie": "Tee",
+          "target": {
+            "x": -5.8766162859571835,
+            "z": 220.8223851379007
+          },
+          "club": "Driver",
+          "rangeFeet": null,
+          "aim": -0.17836674634809346,
+          "power": 0.9033734526101481,
+          "shape": 0.3,
+          "spin": "standard",
+          "tapIn": false,
+          "status": "Stopped",
+          "penalty": 0,
+          "penaltyReason": null,
+          "endpoint": {
+            "x": -4.758112517005987,
+            "z": 225.23568544334842
+          },
+          "nextLie": "Fairway",
+          "carry": 212.1767854505317,
+          "roll": 13.711905994691037,
+          "cupEntry": null
+        },
+        {
+          "number": 2,
+          "from": {
+            "x": -4.758112517005987,
+            "z": 225.23568544334842
+          },
+          "startLie": "Fairway",
+          "target": {
+            "x": -4.0099579029435635,
+            "z": 363.0516836424821
+          },
+          "club": "7 Iron",
+          "rangeFeet": null,
+          "aim": -0.15881127974551448,
+          "power": 0.9488047981765578,
+          "shape": 0.3,
+          "spin": "super-backspin",
+          "tapIn": false,
+          "status": "Stopped",
+          "penalty": 0,
+          "penaltyReason": null,
+          "endpoint": {
+            "x": -3.98091625414606,
+            "z": 364.8495383434639
+          },
+          "nextLie": "Green",
+          "carry": 136.78149138698265,
+          "roll": 2.9461118140043117,
+          "cupEntry": null
+        },
+        {
+          "number": 3,
+          "from": {
+            "x": -3.98091625414606,
+            "z": 364.8495383434639
+          },
+          "startLie": "Green",
+          "target": {
+            "x": 0,
+            "z": 361.21043
+          },
+          "club": "Putter",
+          "rangeFeet": 30,
+          "aim": 2.41465682176112,
+          "power": 0.5153855184474172,
+          "shape": 0,
+          "spin": "standard",
+          "tapIn": false,
+          "status": "Stopped",
+          "penalty": 0,
+          "penaltyReason": null,
+          "endpoint": {
+            "x": -0.11510591685954315,
+            "z": 361.27107692335954
+          },
+          "nextLie": "Green",
+          "carry": 0,
+          "roll": 5.290201980123596,
+          "cupEntry": null
+        },
+        {
+          "number": 4,
+          "from": {
+            "x": -0.11510591685954315,
+            "z": 361.27107692335954
+          },
+          "startLie": "Green",
+          "target": {
+            "x": 0,
+            "z": 361.21043
+          },
+          "club": "Putter",
+          "rangeFeet": 30,
+          "aim": 2.055715416830677,
+          "power": 0.03500715487869029,
+          "shape": 0,
+          "spin": "standard",
+          "tapIn": true,
+          "status": "Holed",
+          "penalty": 0,
+          "penaltyReason": null,
+          "endpoint": {
+            "x": -0.027224670936390517,
+            "z": 361.2252562366231
+          },
+          "nextLie": "Green",
+          "carry": 0,
+          "roll": 0.07611544816411361,
+          "cupEntry": {
+            "time": 0.08631550765764678,
+            "x": -0.04742362034081202,
+            "z": 361.2362563476661,
+            "speed": 0.8414949767398381,
+            "pace": 1.4776106839534335
+          }
+        }
+      ]
+    }
+  ]
+}

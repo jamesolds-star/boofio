@@ -1,0 +1,352 @@
+{
+  "mastered_clips": 166,
+  "scope": "Three solver demo holes. Normal-speed player flight/impact only. Tests individual factual candidates independently; not a guarantee of playback or cue availability in other events, holes, practice, career or callbacks.",
+  "trial_positions": 24,
+  "potential_cue_ids": [
+    "FLT-004",
+    "FLT-005",
+    "SWG-009",
+    "SWG-012",
+    "SWG-013"
+  ],
+  "ids_fitting_at_least_once": [],
+  "ids_without_a_fit_in_these_trials": [
+    "FLT-004",
+    "FLT-005",
+    "SWG-009",
+    "SWG-012",
+    "SWG-013"
+  ],
+  "examples": [
+    {
+      "weather": "dry",
+      "stroke": 1,
+      "club": "Driver",
+      "elapsed_s": 11.35,
+      "first_landing_s": 7.595,
+      "trials": [
+        {
+          "kind": "flight",
+          "at_s": 1.35,
+          "next_boundary_s": 7.595,
+          "eligible_facts": [
+            "SWG-013",
+            "SWG-009"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 2.65,
+          "next_boundary_s": 7.595,
+          "eligible_facts": [
+            "SWG-013",
+            "SWG-009",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 4.85,
+          "next_boundary_s": 7.595,
+          "eligible_facts": [
+            "SWG-013",
+            "SWG-009",
+            "FLT-005",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 5.5,
+          "next_boundary_s": 7.595,
+          "eligible_facts": [
+            "SWG-013",
+            "SWG-009",
+            "FLT-005",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        }
+      ]
+    },
+    {
+      "weather": "dry",
+      "stroke": 2,
+      "club": "7 Iron",
+      "elapsed_s": 7.91,
+      "first_landing_s": 5.721,
+      "trials": [
+        {
+          "kind": "flight",
+          "at_s": 1.35,
+          "next_boundary_s": 5.721,
+          "eligible_facts": [
+            "SWG-009"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 2.65,
+          "next_boundary_s": 5.721,
+          "eligible_facts": [
+            "SWG-009",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 4.85,
+          "next_boundary_s": 5.721,
+          "eligible_facts": [
+            "SWG-009",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 5.5,
+          "next_boundary_s": 5.721,
+          "eligible_facts": [
+            "SWG-009",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        }
+      ]
+    },
+    {
+      "weather": "dry",
+      "stroke": 3,
+      "club": "Putter",
+      "elapsed_s": 3.092,
+      "first_landing_s": null,
+      "trials": []
+    },
+    {
+      "weather": "breeze",
+      "stroke": 1,
+      "club": "Driver",
+      "elapsed_s": 12.08,
+      "first_landing_s": 7.759,
+      "trials": [
+        {
+          "kind": "flight",
+          "at_s": 1.35,
+          "next_boundary_s": 7.759,
+          "eligible_facts": [
+            "SWG-009"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 2.65,
+          "next_boundary_s": 7.759,
+          "eligible_facts": [
+            "SWG-009",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 4.85,
+          "next_boundary_s": 7.759,
+          "eligible_facts": [
+            "SWG-009",
+            "FLT-005",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 5.5,
+          "next_boundary_s": 7.759,
+          "eligible_facts": [
+            "SWG-009",
+            "FLT-005",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        }
+      ]
+    },
+    {
+      "weather": "breeze",
+      "stroke": 2,
+      "club": "5 Iron",
+      "elapsed_s": 7.93,
+      "first_landing_s": 5.8,
+      "trials": [
+        {
+          "kind": "flight",
+          "at_s": 1.35,
+          "next_boundary_s": 5.8,
+          "eligible_facts": [
+            "SWG-012"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 2.65,
+          "next_boundary_s": 5.8,
+          "eligible_facts": [
+            "SWG-012",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 4.85,
+          "next_boundary_s": 5.8,
+          "eligible_facts": [
+            "SWG-012",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 5.5,
+          "next_boundary_s": 5.8,
+          "eligible_facts": [
+            "SWG-012",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        }
+      ]
+    },
+    {
+      "weather": "breeze",
+      "stroke": 3,
+      "club": "Putter",
+      "elapsed_s": 2.836,
+      "first_landing_s": null,
+      "trials": []
+    },
+    {
+      "weather": "rain",
+      "stroke": 1,
+      "club": "Driver",
+      "elapsed_s": 10.35,
+      "first_landing_s": 7.82,
+      "trials": [
+        {
+          "kind": "flight",
+          "at_s": 1.35,
+          "next_boundary_s": 7.82,
+          "eligible_facts": [
+            "SWG-013",
+            "SWG-009"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 2.65,
+          "next_boundary_s": 7.82,
+          "eligible_facts": [
+            "SWG-013",
+            "SWG-009",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 4.85,
+          "next_boundary_s": 7.82,
+          "eligible_facts": [
+            "SWG-013",
+            "SWG-009",
+            "FLT-005",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 5.5,
+          "next_boundary_s": 7.82,
+          "eligible_facts": [
+            "SWG-013",
+            "SWG-009",
+            "FLT-005",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        }
+      ]
+    },
+    {
+      "weather": "rain",
+      "stroke": 2,
+      "club": "7 Iron",
+      "elapsed_s": 7.06,
+      "first_landing_s": 5.852,
+      "trials": [
+        {
+          "kind": "flight",
+          "at_s": 1.35,
+          "next_boundary_s": 5.852,
+          "eligible_facts": [
+            "SWG-012",
+            "SWG-009"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 2.65,
+          "next_boundary_s": 5.852,
+          "eligible_facts": [
+            "SWG-012",
+            "SWG-009",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 4.85,
+          "next_boundary_s": 5.852,
+          "eligible_facts": [
+            "SWG-012",
+            "SWG-009",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        },
+        {
+          "kind": "flight",
+          "at_s": 5.5,
+          "next_boundary_s": 5.852,
+          "eligible_facts": [
+            "SWG-012",
+            "SWG-009",
+            "FLT-004"
+          ],
+          "allowed_by_director": []
+        }
+      ]
+    },
+    {
+      "weather": "rain",
+      "stroke": 3,
+      "club": "Putter",
+      "elapsed_s": 2.654,
+      "first_landing_s": null,
+      "trials": []
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "baseline": "Richmond_Tour_HUD_Source.zip / Richmond-Tour-HUD",
+  "runtime": "This independent comparison covers the portable Richmond course. The later private Mac working tree is a separate baseline.",
+  "node": "v24.22.3",
+  "assertion": "The original simulator and fixture, six complete fixture stdout byte streams, seven complete mapped-course shot results including all trajectory samples, and the enumerated solver/source files match the archived baseline.",
+  "modules_and_fixture": {
+    "tools/simulator-check.mjs": {
+      "identical_bytes": 2561,
+      "sha256": "241809ec00558a9b084212553c7fc24fc1a5b339b4a75c278ba515a9ab671ccb"
+    },
+    "tests/fixtures/opengolfsim-example.json": {
+      "identical_bytes": 288,
+      "sha256": "19294eca42e433b6bfb95e11193537f04455ff435dd6f3cf27057d771b674936"
+    },
+    "src/ball-flight.mjs": {
+      "identical_bytes": 19282,
+      "sha256": "72864c9a06f231f6054c1bb9b803c251019ba521eea1b931929b23bbefdbfa48"
+    },
+    "src/course.mjs": {
+      "identical_bytes": 5483,
+      "sha256": "105693234132f77161df5ae9312a6172e48e1378a7d431b653606c5af2fdc673"
+    },
+    "src/real-course.mjs": {
+      "identical_bytes": 6309,
+      "sha256": "b342a9a0e79ff87b0140cb2dd5976067f3fa9bf029475c6cc8b0f3811e6e688f"
+    },
+    "src/richmond-data.mjs": {
+      "identical_bytes": 302437,
+      "sha256": "3fb208ffcb4519677d642064a645804cfb50b46897a88edba5c1f6157d58515d"
+    },
+    "src/short-game.mjs": {
+      "identical_bytes": 1095,
+      "sha256": "1a957d86dd756d7b54ad0a2b11928721d96ff1a0cb003a64a3b6ac1699bf05d8"
+    },
+    "src/weather.mjs": {
+      "identical_bytes": 10771,
+      "sha256": "1f28c32fb852e6ce47d09c6b8c7d5c70730845ac0f7e91f795c0b8675aa12ba6"
+    },
+    "src/shot-controls.mjs": {
+      "identical_bytes": 1728,
+      "sha256": "ad0f069693be5b1598b1fdd4e6d70db319cdad1a4de3db6b416fda451e64fe85"
+    },
+    "src/stroke-timing.mjs": {
+      "identical_bytes": 1327,
+      "sha256": "6844ebfb57ad3c8e132d1c0e94fb97b6bbfc1c32dd2db59b4c0cdc475ba890c7"
+    }
+  },
+  "simulator_stdout": {
+    "Fairway": {
+      "identical_bytes": 631,
+      "stdout_sha256": "2b5aad6906710c33b3bad90a1a8446def1fb300f67ae04f4d2954521b80001d3"
+    },
+    "Tee": {
+      "identical_bytes": 629,
+      "stdout_sha256": "3270b194e5c46412f63c7a967e3b3972bbffb99a62aedc1813b78b22a464c4e2"
+    },
+    "Green": {
+      "identical_bytes": 632,
+      "stdout_sha256": "bc7cb2339ba340c7a2abc768168ba4bdb7297f3aaeb5054f7513e0d9da11a6dd"
+    },
+    "Rough": {
+      "identical_bytes": 630,
+      "stdout_sha256": "5d74c6fa3557f79759212f1f96ea8af71927bc5854834a964d6b79304ce204de"
+    },
+    "Bunker": {
+      "identical_bytes": 629,
+      "stdout_sha256": "e6e59b7db0219ae6fbfadbc086f92ab10c573f515ea22ee5e84b032f196ce1d5"
+    },
+    "Fringe": {
+      "identical_bytes": 633,
+      "stdout_sha256": "05a61dbf3d6c643bd361ec3392be7c109a197a03abf97ae897ba512fa975bc62"
+    }
+  },
+  "full_trajectory_results": {
+    "stock_drive": {
+      "sha256": "30e9e617e2d007fd3fce975c94c892b118227218d207f757beb04b24ec163c15",
+      "samples": 567,
+      "elapsed_s": 11.319999999999828,
+      "ending_status": "Stopped",
+      "terminal_lie": "Rough"
+    },
+    "wind_draw": {
+      "sha256": "7086e7cb1a616a74262be18f6faaf7e8ce0eaa228733a5712a8a589bb2a7405b",
+      "samples": 520,
+      "elapsed_s": 10.369999999999848,
+      "ending_status": "Stopped",
+      "terminal_lie": "Fairway"
+    },
+    "wind_fade": {
+      "sha256": "182d9ee39028cced78bbadb7222fda135014e98a2baf38fd201fef64cd4cfcf7",
+      "samples": 384,
+      "elapsed_s": 7.649999999999881,
+      "ending_status": "Stopped",
+      "terminal_lie": "Fairway"
+    },
+    "checking_seven": {
+      "sha256": "b3113b8cb8119c2c909bc747e3b089b14aee25f0973dbe464b48322d50ebc092",
+      "samples": 377,
+      "elapsed_s": 7.519999999999884,
+      "ending_status": "Stopped",
+      "terminal_lie": "Fairway"
+    },
+    "wet_wedge": {
+      "sha256": "96fed99064d06bc7d12baa181819aa314332660030a2dc96ed5438990c54758d",
+      "samples": 192,
+      "elapsed_s": 3.8120283515107305,
+      "ending_status": "Stopped",
+      "terminal_lie": "Fairway"
+    },
+    "near_cup_putt": {
+      "sha256": "37b771c668f0aac77df51c1ae4654888dab24757b97a71aa2d7fc9c7fe0d1939",
+      "samples": 55,
+      "elapsed_s": 1.0778431243815807,
+      "ending_status": "Holed",
+      "terminal_lie": "Green"
+    },
+    "breaking_putt": {
+      "sha256": "9ad26137a842e569fc55f982955d44c63fd3ccc5e1bd88c5e6353d5a20dec275",
+      "samples": 91,
+      "elapsed_s": 1.8000000000000014,
+      "ending_status": "Stopped",
+      "terminal_lie": "Green"
+    }
+  },
+  "reproduce": "Run node tools/compare-simulator.mjs <unpacked-archived-project-directory> inside richmond. Run node --test tests/placement.test.mjs to verify the golfer bridge."
+}

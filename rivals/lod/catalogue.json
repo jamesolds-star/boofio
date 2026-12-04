@@ -1,0 +1,123 @@
+{
+  "format": "glTF 2.0, Y-up, front +Z, metres",
+  "roles": "Tournament rivals, original model pass. Boofio remains the default player.",
+  "models": [
+    {
+      "file": "Clementine.glb",
+      "name": "Clementine",
+      "triangles": 21330,
+      "joint_count": 34,
+      "embedded_textures": 4,
+      "materials": 25,
+      "clips": [
+        "Breathing",
+        "Citrus cheer",
+        "Five iron address"
+      ],
+      "five_iron_address": {
+        "club": "iron_seed.glb",
+        "translation_m": [
+          -0.011,
+          0.906081946652273,
+          0.233
+        ],
+        "quaternion_xyzw": [
+          -0.03647373061295113,
+          -0.6288789173393954,
+          -0.024875470033354555,
+          0.7762487908472537
+        ],
+        "scale": 1.0,
+        "ball_center_m": [
+          -0.05906395746292714,
+          0.021334999999999993,
+          0.5148046952501704
+        ],
+        "lead_palm": "L_palm_socket",
+        "trail_palm": "R_palm_socket",
+        "estimated_bind_socket_error_m": 2.4099548727191467e-16
+      },
+      "specialty": "Power",
+      "club": "Citrus Grove",
+      "height_m": 1.6683
+    },
+    {
+      "file": "Kush.glb",
+      "name": "Kush",
+      "triangles": 19714,
+      "joint_count": 34,
+      "embedded_textures": 4,
+      "materials": 23,
+      "clips": [
+        "Breathing",
+        "Captain nod",
+        "Five iron address"
+      ],
+      "five_iron_address": {
+        "club": "iron_seed.glb",
+        "translation_m": [
+          -0.010648,
+          0.8777700443594003,
+          0.225544
+        ],
+        "quaternion_xyzw": [
+          -0.03647373061295113,
+          -0.6288789173393954,
+          -0.024875470033354555,
+          0.7762487908472537
+        ],
+        "scale": 0.968,
+        "ball_center_m": [
+          -0.05717391082411347,
+          0.021335000000000038,
+          0.4983309450021649
+        ],
+        "lead_palm": "L_palm_socket",
+        "trail_palm": "R_palm_socket",
+        "estimated_bind_socket_error_m": 2.2461308762621553e-16
+      },
+      "specialty": "Accuracy",
+      "club": "Kush Valley",
+      "height_m": 1.6067
+    },
+    {
+      "file": "Haze.glb",
+      "name": "Haze",
+      "triangles": 20070,
+      "joint_count": 34,
+      "embedded_textures": 4,
+      "materials": 22,
+      "clips": [
+        "Breathing",
+        "Club flourish",
+        "Five iron address"
+      ],
+      "five_iron_address": {
+        "club": "iron_seed.glb",
+        "translation_m": [
+          -0.011714999999999998,
+          0.9635904981846707,
+          0.248145
+        ],
+        "quaternion_xyzw": [
+          -0.03647373061295113,
+          -0.6288789173393954,
+          -0.024875470033354555,
+          0.7762487908472537
+        ],
+        "scale": 1.065,
+        "ball_center_m": [
+          -0.0629031146980174,
+          0.02133499999999995,
+          0.5482670004414314
+        ],
+        "lead_palm": "L_palm_socket",
+        "trail_palm": "R_palm_socket",
+        "estimated_bind_socket_error_m": 1.8075120804534167e-16
+      },
+      "specialty": "Spin",
+      "club": "Purple Haze",
+      "height_m": 1.7879
+    }
+  ]
+}

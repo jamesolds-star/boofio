@@ -1,0 +1,84 @@
+{
+  "format_version": 1,
+  "base": "../characters/boofio/Boofio_Skinned.glb",
+  "base_sha256": "da5d8acfaf78981e53d92b9778b9320bd66f056801e6130a4a82b5b995698788",
+  "slots": [
+    "headwear",
+    "outerwear"
+  ],
+  "space": "metres, Y up, +Z forward",
+  "rig": "Boofio 66 joints, original joint order and inverse bind matrices. Each equipped file draws one shared skin.",
+  "items": [
+    {
+      "id": "founding-buds",
+      "name": "Founding Buds",
+      "slot": "headwear",
+      "wearable": "models/founding-buds.glb",
+      "single_item_look": "equipped/founding_buds.glb",
+      "design": "Cream canvas front, green back panels, curved stitched bill, eyelets and a raised sprout mark.",
+      "coverage": "The replacement crown covers the original cap and the higher scalp triangles.",
+      "source_art": "brand/art/detail/kit_founding_buds.png",
+      "thumbnail": "shop/founding-buds.webp"
+    },
+    {
+      "id": "purple-haze",
+      "name": "Purple Haze",
+      "slot": "outerwear",
+      "wearable": "models/purple-haze.glb",
+      "single_item_look": "equipped/purple_haze.glb",
+      "design": "Plum zip hoodie with a teal-lined hood, drawcords, brass hardware, pocket welts and a cream sprout.",
+      "coverage": "The jacket covers the shirt, bib, shoulder straps and buttons. The original trousers remain visible below the waist.",
+      "source_art": "brand/art/detail/kit_purple_haze.png",
+      "thumbnail": "shop/purple-haze.webp"
+    },
+    {
+      "id": "acapulco-gold",
+      "name": "Acapulco Gold",
+      "slot": "outerwear",
+      "wearable": "models/acapulco-gold.glb",
+      "single_item_look": "equipped/acapulco_gold.glb",
+      "design": "Gold satin warm-up jacket with a green-and-cream collar, striped ribbed hems, zipper and laurel embroidery.",
+      "coverage": "The jacket covers the shirt, bib, shoulder straps and buttons. The original trousers remain visible below the waist.",
+      "source_art": "brand/art/detail/kit_acapulco_gold.png",
+      "thumbnail": "shop/acapulco-gold.webp"
+    }
+  ],
+  "looks": [
+    {
+      "headwear": null,
+      "outerwear": null,
+      "file": "../characters/boofio/Boofio_Skinned.glb",
+      "sha256": "da5d8acfaf78981e53d92b9778b9320bd66f056801e6130a4a82b5b995698788"
+    },
+    {
+      "headwear": null,
+      "outerwear": "purple-haze",
+      "file": "equipped/purple_haze.glb",
+      "sha256": "55ddc1b451865c3aeb4e1171142eb156f1bfa83ca40a2e7b75ba60c903c0209a"
+    },
+    {
+      "headwear": null,
+      "outerwear": "acapulco-gold",
+      "file": "equipped/acapulco_gold.glb",
+      "sha256": "d6dcd6b426531b6c55bc3a1d158e5443db5a6cebf5613efc06ad8de5519de109"
+    },
+    {
+      "headwear": "founding-buds",
+      "outerwear": null,
+      "file": "equipped/founding_buds.glb",
+      "sha256": "77b15f44a2067108e7784dd35130f9d2026125f72d7ea4994bdabbd569367bb5"
+    },
+    {
+      "headwear": "founding-buds",
+      "outerwear": "purple-haze",
+      "file": "equipped/founding_buds__purple_haze.glb",
+      "sha256": "d67aaf263f9da57af05b10ee528b9a13565a897b78f9a17b8fbc94b5ae5d824d"
+    },
+    {
+      "headwear": "founding-buds",
+      "outerwear": "acapulco-gold",
+      "file": "equipped/founding_buds__acapulco_gold.glb",
+      "sha256": "590f5fd91541a4ffe81d2488714a7daeaeba8960226add5fee705e80becfb2e3"
+    }
+  ]
+}

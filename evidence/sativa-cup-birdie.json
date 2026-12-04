@@ -1,0 +1,72 @@
+[
+  {
+    "event": "actor",
+    "stroke": "Stroke 1",
+    "lie": "TEE",
+    "notification": "",
+    "player": "Boofio",
+    "club": "driver_seed"
+  },
+  {
+    "event": "audio",
+    "i": 0,
+    "chargeFrame": 21,
+    "lockFrame": 53,
+    "impactFrame": 102
+  },
+  {
+    "event": "stroke",
+    "i": 1,
+    "stroke": "Stroke 2",
+    "lie": "FAIRWAY",
+    "notification": "Fairway \u00b7 143 m to pin",
+    "player": "Boofio",
+    "club": "iron_acapulco-gold"
+  },
+  {
+    "event": "audio",
+    "i": 1,
+    "chargeFrame": 436,
+    "lockFrame": 470,
+    "impactFrame": 521
+  },
+  {
+    "event": "stroke",
+    "i": 2,
+    "stroke": "Stroke 3",
+    "lie": "GREEN",
+    "notification": "Green \u00b7 3.8 m to pin",
+    "player": "Boofio",
+    "club": "putter_acapulco-gold"
+  },
+  {
+    "event": "audio",
+    "i": 2,
+    "chargeFrame": 814,
+    "lockFrame": 833,
+    "impactFrame": 855
+  },
+  {
+    "event": "stroke",
+    "i": 3,
+    "stroke": "Stroke 3",
+    "lie": "GREEN",
+    "notification": "Birdie \u00b7 3 strokes",
+    "player": "Boofio",
+    "club": "putter_acapulco-gold"
+  },
+  {
+    "event": "payout",
+    "payout": "+85 BP  \u00b7  +47 Seed Money",
+    "cup": "Sativa Cup1  Boofio31  Haze33  Clementine43  Kush4"
+  },
+  {
+    "event": "done",
+    "frames": 1006,
+    "stroke": "Stroke 3",
+    "lie": "GREEN",
+    "notification": "Birdie \u00b7 3 strokes",
+    "player": "Boofio",
+    "club": "putter_acapulco-gold"
+  }
+]
