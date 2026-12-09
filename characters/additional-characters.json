@@ -1,0 +1,245 @@
+[
+  {
+    "id": "bowser",
+    "displayName": "Bowser",
+    "modelUrl": "/assets/characters/bowser/model.dae",
+    "format": "collada",
+    "unlocked": true,
+    "stats": {
+      "power": 80,
+      "accuracy": 80,
+      "control": 80,
+      "spin": 80
+    },
+    "jointCount": 206,
+    "skinCount": 23,
+    "embeddedAnimationCount": 0,
+    "textureCount": 13,
+    "texturePathsCorrected": [
+      [
+        "./koopa_eye_white.png",
+        "koopa_eye_white.png"
+      ],
+      [
+        "./koopa_eyeball_alb.png",
+        "koopa_eyeball_alb.png"
+      ],
+      [
+        "./koopa_eyeball_nml.png",
+        "koopa_eyeball_nml.png"
+      ],
+      [
+        "./koopa_skin_alb.png",
+        "koopa_skin_alb.png"
+      ],
+      [
+        "./koopa_skin_nml.png",
+        "koopa_skin_nml.png"
+      ],
+      [
+        "./koopa_skin_rgh.png",
+        "koopa_skin_rgh.png"
+      ],
+      [
+        "./koopa_wear_alb.png",
+        "koopa_wear_alb.png"
+      ],
+      [
+        "./koopa_wear_nml.png",
+        "koopa_wear_nml.png"
+      ],
+      [
+        "./koopa_wear_rgh.png",
+        "koopa_wear_rgh.png"
+      ],
+      [
+        "./koopa_wear_shoes_alb.png",
+        "koopa_wear_shoes_alb.png"
+      ],
+      [
+        "./koopa_wear_shoes_nml.png",
+        "koopa_wear_shoes_nml.png"
+      ],
+      [
+        "./koopa_wear_shoes_rgh.png",
+        "koopa_wear_shoes_rgh.png"
+      ]
+    ]
+  },
+  {
+    "id": "luigi",
+    "displayName": "Luigi",
+    "modelUrl": "/assets/characters/luigi/model.dae",
+    "format": "collada",
+    "unlocked": true,
+    "stats": {
+      "power": 80,
+      "accuracy": 80,
+      "control": 80,
+      "spin": 80
+    },
+    "jointCount": 239,
+    "skinCount": 40,
+    "embeddedAnimationCount": 0,
+    "textureCount": 23,
+    "texturePathsCorrected": [
+      [
+        "./iceluigi_ori_body_alb.png",
+        "iceluigi_ori_body_alb.png"
+      ],
+      [
+        "./luigi_eyeWhite_alb.png",
+        "luigi_eyewhite_alb.png"
+      ],
+      [
+        "./luigi_eyeball_alb.png",
+        "luigi_eyeball_alb.png"
+      ],
+      [
+        "./luigi_eyeball_nml.png",
+        "luigi_eyeball_nml.png"
+      ],
+      [
+        "./luigi_eyelid_alb.png",
+        "luigi_eyelid_alb.png"
+      ],
+      [
+        "./luigi_face_alb.png",
+        "luigi_face_alb.png"
+      ],
+      [
+        "./luigi_face_nml.png",
+        "luigi_face_nml.png"
+      ],
+      [
+        "./luigi_face_rgh.png",
+        "luigi_face_rgh.png"
+      ],
+      [
+        "./luigi_hair_alb.png",
+        "luigi_hair_alb.png"
+      ],
+      [
+        "./luigi_hair_nml.png",
+        "luigi_hair_nml.png"
+      ],
+      [
+        "./luigi_hair_rgh.png",
+        "luigi_hair_rgh.png"
+      ],
+      [
+        "./luigi_ori_body_nor.png",
+        "luigi_ori_body_nor.png"
+      ],
+      [
+        "./luigi_wear_alb.png",
+        "luigi_wear_alb.png"
+      ],
+      [
+        "./luigi_wear_nml.png",
+        "luigi_wear_nml.png"
+      ],
+      [
+        "./luigi_wear_rgh.png",
+        "luigi_wear_rgh.png"
+      ],
+      [
+        "./luigi_wear_shoes_Left_alb.png",
+        "luigi_wear_shoes_left_alb.png"
+      ],
+      [
+        "./luigi_wear_shoes_Left_nml.png",
+        "luigi_wear_shoes_left_nml.png"
+      ],
+      [
+        "./luigi_wear_shoes_Left_rgh.png",
+        "luigi_wear_shoes_left_rgh.png"
+      ],
+      [
+        "./luigi_wear_shoes_Right_alb.png",
+        "luigi_wear_shoes_right_alb.png"
+      ],
+      [
+        "./luigi_wear_shoes_Right_nml.png",
+        "luigi_wear_shoes_right_nml.png"
+      ],
+      [
+        "./luigi_wear_shoes_Right_rgh.png",
+        "luigi_wear_shoes_right_rgh.png"
+      ]
+    ]
+  },
+  {
+    "id": "waluigi",
+    "displayName": "Waluigi",
+    "modelUrl": "/assets/characters/waluigi/model.dae",
+    "format": "collada",
+    "unlocked": true,
+    "stats": {
+      "power": 80,
+      "accuracy": 80,
+      "control": 80,
+      "spin": 80
+    },
+    "jointCount": 113,
+    "skinCount": 12,
+    "embeddedAnimationCount": 0,
+    "textureCount": 25,
+    "texturePathsCorrected": [
+      [
+        "./images/waluigi_eyeball_alb.png",
+        "images/waluigi_eyeball_alb.png"
+      ],
+      [
+        "./images/waluigi_eyelid_alb.png",
+        "images/waluigi_eyelid_alb.png"
+      ],
+      [
+        "./images/waluigi_eyewhite_alb.png",
+        "images/waluigi_eyewhite_alb.png"
+      ],
+      [
+        "./images/waluigi_face_alb.png",
+        "images/waluigi_face_alb.png"
+      ],
+      [
+        "./images/waluigi_hair_alb.png",
+        "images/waluigi_hair_alb.png"
+      ],
+      [
+        "./images/waluigi_wear_alb.png",
+        "images/waluigi_wear_alb.png"
+      ],
+      [
+        "./images/waluigi_wear_alb_l.png",
+        "images/waluigi_wear_alb_l.png"
+      ],
+      [
+        "./images/waluigi_wear_shoes_left_alb.png",
+        "images/waluigi_wear_shoes_left_alb.png"
+      ],
+      [
+        "./images/waluigi_wear_shoes_right_alb.png",
+        "images/waluigi_wear_shoes_right_alb.png"
+      ]
+    ]
+  },
+  {
+    "id": "yoshi",
+    "displayName": "Yoshi",
+    "modelUrl": "/assets/characters/yoshi/model.dae",
+    "format": "collada",
+    "unlocked": true,
+    "stats": {
+      "power": 80,
+      "accuracy": 80,
+      "control": 80,
+      "spin": 80
+    },
+    "jointCount": 155,
+    "skinCount": 24,
+    "embeddedAnimationCount": 0,
+    "textureCount": 16,
+    "texturePathsCorrected": []
+  }
+]

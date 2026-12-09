@@ -1,0 +1,468 @@
+--------------------
+Texture properties for wlg_bodyMetal:
+--------------------
+material_id: 0
+aperturemap_level: 0
+translucent_shadow_decay: 1.0
+roughness: 1.0
+metallic: 1.0
+translucent: 0.0
+fresnel_factor: 0.1
+reflection_blend_factor: 0.5
+gameeffect_fresnel: 0.5
+gameeffect_edge_intensity: 0.3
+gameeffect_edge_power: 6.0
+gameeffect_edge_width: 0.1
+gameeffect_edge_decay: 1.0
+tangent_scale: 1.0
+height_start_blend: 0.05
+height_permit_blend: 8.0
+emissive_color: 0.0, 0.0, 0.0
+reflection_scale: 1.0, 1.0, 1.0
+gameeffect_edge_color: 1.0, 1.0, 1.0
+alpha_test_param: 0.0, 1.0, 0.0
+parallax_correct_size: 10.0, 5.0, 20.0
+parallax_correct_center: 0.0, 5.0, 0.0
+const_color3: 1.0, 1.0, 1.0, 1.0
+const_color4: 1.0, 1.0, 1.0, 1.0
+deferred_half_lambert: 0.0, 0.0, 0.0, 0.0
+diffuse: 1.0, 1.0, 1.0, 1.0
+uv_offset_scale_of_aperturemap: 1.0, 1.0, 1.0, 1.0
+const_color0: 1.0, 1.0, 1.0, 1.0
+const_color1: 1.0, 1.0, 1.0, 1.0
+const_color2: 1.0, 1.0, 1.0, 1.0
+wind_coefficient: 0.0, 0.0, 0.0, 0.0
+texsrt1: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt0: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt2: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt3: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt4: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+--------------------
+Texture properties for wlg_bodyShoes_Left:
+--------------------
+material_id: 0
+aperturemap_level: 0
+translucent_shadow_decay: 1.0
+roughness: 1.0
+metallic: 0.0
+translucent: 0.07
+fresnel_factor: 0.1
+reflection_blend_factor: 0.5
+gameeffect_fresnel: 0.5
+gameeffect_edge_intensity: 0.3
+gameeffect_edge_power: 6.0
+gameeffect_edge_width: 0.1
+gameeffect_edge_decay: 1.0
+tangent_scale: 1.0
+height_start_blend: 0.05
+height_permit_blend: 8.0
+emissive_color: 0.0, 0.0, 0.0
+reflection_scale: 1.0, 1.0, 1.0
+gameeffect_edge_color: 1.0, 1.0, 1.0
+alpha_test_param: 0.0, 1.0, 0.0
+parallax_correct_size: 10.0, 5.0, 20.0
+parallax_correct_center: 0.0, 5.0, 0.0
+const_color3: 1.0, 1.0, 1.0, 1.0
+const_color4: 1.0, 1.0, 1.0, 1.0
+deferred_half_lambert: 0.0, 0.0, 0.0, 0.0
+diffuse: 1.0, 1.0, 1.0, 1.0
+uv_offset_scale_of_aperturemap: 1.0, 1.0, 1.0, 1.0
+const_color0: 1.0, 1.0, 1.0, 1.0
+const_color1: 1.0, 1.0, 1.0, 1.0
+const_color2: 1.0, 1.0, 1.0, 1.0
+wind_coefficient: 0.0, 0.0, 0.0, 0.0
+texsrt1: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt0: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt2: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt3: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt4: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+--------------------
+Texture properties for wlg_bodyShoes_Right:
+--------------------
+material_id: 0
+aperturemap_level: 0
+translucent_shadow_decay: 1.0
+roughness: 1.0
+metallic: 0.0
+translucent: 0.07
+fresnel_factor: 0.1
+reflection_blend_factor: 0.5
+gameeffect_fresnel: 0.5
+gameeffect_edge_intensity: 0.3
+gameeffect_edge_power: 6.0
+gameeffect_edge_width: 0.1
+gameeffect_edge_decay: 1.0
+tangent_scale: 1.0
+height_start_blend: 0.05
+height_permit_blend: 8.0
+emissive_color: 0.0, 0.0, 0.0
+reflection_scale: 1.0, 1.0, 1.0
+gameeffect_edge_color: 1.0, 1.0, 1.0
+alpha_test_param: 0.0, 1.0, 0.0
+parallax_correct_size: 10.0, 5.0, 20.0
+parallax_correct_center: 0.0, 5.0, 0.0
+const_color3: 1.0, 1.0, 1.0, 1.0
+const_color4: 1.0, 1.0, 1.0, 1.0
+deferred_half_lambert: 0.0, 0.0, 0.0, 0.0
+diffuse: 1.0, 1.0, 1.0, 1.0
+uv_offset_scale_of_aperturemap: 1.0, 1.0, 1.0, 1.0
+const_color0: 1.0, 1.0, 1.0, 1.0
+const_color1: 1.0, 1.0, 1.0, 1.0
+const_color2: 1.0, 1.0, 1.0, 1.0
+wind_coefficient: 0.0, 0.0, 0.0, 0.0
+texsrt1: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt0: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt2: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt3: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt4: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+--------------------
+Texture properties for wlg_bodyWear:
+--------------------
+material_id: 0
+aperturemap_level: 0
+translucent_shadow_decay: 1.0
+roughness: 1.0
+metallic: 0.0
+translucent: 0.07
+fresnel_factor: 0.1
+reflection_blend_factor: 0.5
+gameeffect_fresnel: 0.5
+gameeffect_edge_intensity: 0.0
+gameeffect_edge_power: 6.0
+gameeffect_edge_width: 0.1
+gameeffect_edge_decay: 1.0
+tangent_scale: 1.0
+height_start_blend: 0.05
+height_permit_blend: 8.0
+emissive_color: 0.0, 0.0, 0.0
+reflection_scale: 1.0, 1.0, 1.0
+gameeffect_edge_color: 0.0, 0.0, 0.0
+alpha_test_param: 0.0, 1.0, 0.0
+parallax_correct_size: 10.0, 5.0, 20.0
+parallax_correct_center: 0.0, 5.0, 0.0
+const_color3: 1.0, 1.0, 1.0, 1.0
+const_color4: 1.0, 1.0, 1.0, 1.0
+deferred_half_lambert: 0.0, 0.0, 0.0, 0.0
+diffuse: 1.0, 1.0, 1.0, 1.0
+uv_offset_scale_of_aperturemap: 1.0, 1.0, 1.0, 1.0
+const_color0: 1.0, 1.0, 1.0, 1.0
+const_color1: 1.0, 1.0, 1.0, 1.0
+const_color2: 1.0, 1.0, 1.0, 1.0
+wind_coefficient: 0.0, 0.0, 0.0, 0.0
+texsrt1: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt0: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt2: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt3: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt4: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+--------------------
+Texture properties for wlg_eyeBallL_XOP:
+--------------------
+material_id: 0
+aperturemap_level: 0
+translucent_shadow_decay: 1.0
+roughness: 0.2
+metallic: 0.0
+translucent: 0.3
+fresnel_factor: 0.1
+reflection_blend_factor: 0.5
+gameeffect_fresnel: 0.5
+gameeffect_edge_intensity: 0.0
+gameeffect_edge_power: 6.0
+gameeffect_edge_width: 0.1
+gameeffect_edge_decay: 1.0
+tangent_scale: 1.0
+height_start_blend: 0.05
+height_permit_blend: 8.0
+emissive_color: 0.0, 0.0, 0.0
+reflection_scale: 1.0, 1.0, 1.0
+gameeffect_edge_color: 0.0, 0.0, 0.0
+alpha_test_param: 0.0, 1.0, 0.0
+parallax_correct_size: 10.0, 5.0, 20.0
+parallax_correct_center: 0.0, 5.0, 0.0
+const_color3: 0.0, 0.0, 0.0, 1.0
+const_color4: 0.0, 0.0, 0.0, 1.0
+deferred_half_lambert: 0.0, 0.0, 0.0, 0.0
+diffuse: 1.0, 1.0, 1.0, 1.0
+uv_offset_scale_of_aperturemap: 1.0, 1.0, 1.0, 1.0
+const_color0: 1.0, 1.0, 1.0, 1.0
+const_color1: 1.0, 1.0, 1.0, 1.0
+const_color2: 1.0, 1.0, 1.0, 1.0
+wind_coefficient: 0.0, 0.0, 0.0, 0.0
+texsrt1: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt0: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt2: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt3: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt4: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+--------------------
+Texture properties for wlg_eyeBallR_XOP:
+--------------------
+material_id: 0
+aperturemap_level: 0
+translucent_shadow_decay: 1.0
+roughness: 0.2
+metallic: 0.0
+translucent: 0.3
+fresnel_factor: 0.1
+reflection_blend_factor: 0.5
+gameeffect_fresnel: 0.5
+gameeffect_edge_intensity: 0.0
+gameeffect_edge_power: 6.0
+gameeffect_edge_width: 0.1
+gameeffect_edge_decay: 1.0
+tangent_scale: 1.0
+height_start_blend: 0.05
+height_permit_blend: 8.0
+emissive_color: 0.0, 0.0, 0.0
+reflection_scale: 1.0, 1.0, 1.0
+gameeffect_edge_color: 0.0, 0.0, 0.0
+alpha_test_param: 0.0, 1.0, 0.0
+parallax_correct_size: 10.0, 5.0, 20.0
+parallax_correct_center: 0.0, 5.0, 0.0
+const_color3: 0.0, 0.0, 0.0, 1.0
+const_color4: 0.0, 0.0, 0.0, 1.0
+deferred_half_lambert: 0.0, 0.0, 0.0, 0.0
+diffuse: 1.0, 1.0, 1.0, 1.0
+uv_offset_scale_of_aperturemap: 1.0, 1.0, 1.0, 1.0
+const_color0: 1.0, 1.0, 1.0, 1.0
+const_color1: 1.0, 1.0, 1.0, 1.0
+const_color2: 1.0, 1.0, 1.0, 1.0
+wind_coefficient: 0.0, 0.0, 0.0, 0.0
+texsrt1: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt0: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt2: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt3: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt4: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+--------------------
+Texture properties for wlg_eyeWhite:
+--------------------
+material_id: 0
+aperturemap_level: 0
+translucent_shadow_decay: 1.0
+roughness: 0.2
+metallic: 0.0
+translucent: 0.2
+fresnel_factor: 0.1
+reflection_blend_factor: 0.5
+gameeffect_fresnel: 0.5
+gameeffect_edge_intensity: 0.0
+gameeffect_edge_power: 6.0
+gameeffect_edge_width: 0.1
+gameeffect_edge_decay: 1.0
+tangent_scale: 1.0
+height_start_blend: 0.05
+height_permit_blend: 8.0
+emissive_color: 0.01, 0.05, 0.15
+reflection_scale: 1.0, 1.0, 1.0
+gameeffect_edge_color: 0.0, 0.0, 0.0
+alpha_test_param: 0.0, 1.0, 0.0
+parallax_correct_size: 10.0, 5.0, 20.0
+parallax_correct_center: 0.0, 5.0, 0.0
+const_color3: 0.0, 0.0, 0.0, 1.0
+const_color4: 0.0, 0.0, 0.0, 1.0
+deferred_half_lambert: 0.0, 0.0, 0.0, 0.0
+diffuse: 1.0, 1.0, 1.0, 1.0
+uv_offset_scale_of_aperturemap: 1.0, 1.0, 1.0, 1.0
+const_color0: 1.0, 1.0, 1.0, 1.0
+const_color1: 1.0, 1.0, 1.0, 1.0
+const_color2: 1.0, 1.0, 1.0, 1.0
+wind_coefficient: 0.0, 0.0, 0.0, 0.0
+texsrt1: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt0: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt2: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt3: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt4: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+--------------------
+Texture properties for wlg_hair:
+--------------------
+material_id: 0
+aperturemap_level: 0
+translucent_shadow_decay: 1.0
+roughness: 1.0
+metallic: 0.0
+translucent: 0.0
+fresnel_factor: 0.1
+reflection_blend_factor: 0.5
+gameeffect_fresnel: 0.5
+gameeffect_edge_intensity: 0.5
+gameeffect_edge_power: 10.0
+gameeffect_edge_width: 0.2
+gameeffect_edge_decay: 0.1
+tangent_scale: 1.0
+height_start_blend: 0.05
+height_permit_blend: 8.0
+emissive_color: 0.0, 0.0, 0.0
+reflection_scale: 1.0, 1.0, 1.0
+gameeffect_edge_color: 0.7, 0.2, 0.1
+alpha_test_param: 0.0, 1.0, 0.0
+parallax_correct_size: 10.0, 5.0, 20.0
+parallax_correct_center: 0.0, 5.0, 0.0
+const_color3: 1.0, 1.0, 1.0, 1.0
+const_color4: 1.0, 1.0, 1.0, 1.0
+deferred_half_lambert: 0.0, 0.0, 0.0, 0.0
+diffuse: 1.0, 1.0, 1.0, 1.0
+uv_offset_scale_of_aperturemap: 1.0, 1.0, 1.0, 1.0
+const_color0: 1.0, 1.0, 1.0, 1.0
+const_color1: 1.0, 1.0, 1.0, 1.0
+const_color2: 1.0, 1.0, 1.0, 1.0
+wind_coefficient: 0.0, 0.0, 0.0, 0.0
+texsrt1: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt0: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt2: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt3: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt4: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+--------------------
+Texture properties for wlg_skinBody:
+--------------------
+material_id: 0
+aperturemap_level: 0
+translucent_shadow_decay: 1.0
+roughness: 1.0
+metallic: 0.0
+translucent: 0.0
+fresnel_factor: 0.1
+reflection_blend_factor: 0.5
+gameeffect_fresnel: 0.5
+gameeffect_edge_intensity: 1.0
+gameeffect_edge_power: 3.0
+gameeffect_edge_width: 0.3
+gameeffect_edge_decay: 0.2
+tangent_scale: 1.0
+height_start_blend: 0.05
+height_permit_blend: 8.0
+emissive_color: 0.0, 0.0, 0.0
+reflection_scale: 1.0, 1.0, 1.0
+gameeffect_edge_color: 1.0, 0.82, 0.65
+alpha_test_param: 0.0, 1.0, 0.0
+parallax_correct_size: 10.0, 5.0, 20.0
+parallax_correct_center: 0.0, 5.0, 0.0
+const_color3: 1.0, 1.0, 1.0, 1.0
+const_color4: 1.0, 1.0, 1.0, 1.0
+deferred_half_lambert: 0.0, 0.0, 0.0, 0.0
+diffuse: 1.0, 1.0, 1.0, 1.0
+uv_offset_scale_of_aperturemap: 1.0, 1.0, 1.0, 1.0
+const_color0: 1.0, 1.0, 1.0, 1.0
+const_color1: 1.0, 1.0, 1.0, 1.0
+const_color2: 1.0, 1.0, 1.0, 1.0
+wind_coefficient: 0.0, 0.0, 0.0, 0.0
+texsrt1: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt0: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt2: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt3: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt4: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+--------------------
+Texture properties for wlg_skinEyelid:
+--------------------
+material_id: 0
+aperturemap_level: 0
+translucent_shadow_decay: 1.0
+roughness: 1.0
+metallic: 0.0
+translucent: 0.07
+fresnel_factor: 0.1
+reflection_blend_factor: 0.5
+gameeffect_fresnel: 0.5
+gameeffect_edge_intensity: 1.0
+gameeffect_edge_power: 3.0
+gameeffect_edge_width: 0.3
+gameeffect_edge_decay: 0.2
+tangent_scale: 1.0
+height_start_blend: 0.05
+height_permit_blend: 8.0
+emissive_color: 0.0, 0.0, 0.0
+reflection_scale: 1.0, 1.0, 1.0
+gameeffect_edge_color: 1.0, 0.82, 0.65
+alpha_test_param: 0.0, 1.0, 0.0
+parallax_correct_size: 10.0, 5.0, 20.0
+parallax_correct_center: 0.0, 5.0, 0.0
+const_color3: 1.0, 1.0, 1.0, 1.0
+const_color4: 1.0, 1.0, 1.0, 1.0
+deferred_half_lambert: 0.0, 0.0, 0.0, 0.0
+diffuse: 1.0, 1.0, 1.0, 1.0
+uv_offset_scale_of_aperturemap: 1.0, 1.0, 1.0, 1.0
+const_color0: 1.0, 1.0, 1.0, 1.0
+const_color1: 1.0, 1.0, 1.0, 1.0
+const_color2: 1.0, 1.0, 1.0, 1.0
+wind_coefficient: 0.0, 0.0, 0.0, 0.0
+texsrt1: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt0: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt2: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt3: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt4: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+--------------------
+Texture properties for wlg_skinFace:
+--------------------
+material_id: 0
+aperturemap_level: 0
+translucent_shadow_decay: 1.0
+roughness: 1.0
+metallic: 0.0
+translucent: 0.0
+fresnel_factor: 0.1
+reflection_blend_factor: 0.5
+gameeffect_fresnel: 0.5
+gameeffect_edge_intensity: 1.0
+gameeffect_edge_power: 3.0
+gameeffect_edge_width: 0.3
+gameeffect_edge_decay: 0.2
+tangent_scale: 1.0
+height_start_blend: 0.05
+height_permit_blend: 8.0
+emissive_color: 0.0, 0.0, 0.0
+reflection_scale: 1.0, 1.0, 1.0
+gameeffect_edge_color: 1.0, 0.82, 0.65
+alpha_test_param: 0.0, 1.0, 0.0
+parallax_correct_size: 10.0, 5.0, 20.0
+parallax_correct_center: 0.0, 5.0, 0.0
+const_color3: 1.0, 1.0, 1.0, 1.0
+const_color4: 1.0, 1.0, 1.0, 1.0
+deferred_half_lambert: 0.0, 0.0, 0.0, 0.0
+diffuse: 1.0, 1.0, 1.0, 1.0
+uv_offset_scale_of_aperturemap: 1.0, 1.0, 1.0, 1.0
+const_color0: 1.0, 1.0, 1.0, 1.0
+const_color1: 1.0, 1.0, 1.0, 1.0
+const_color2: 1.0, 1.0, 1.0, 1.0
+wind_coefficient: 0.0, 0.0, 0.0, 0.0
+texsrt1: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt0: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt2: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt3: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt4: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+--------------------
+Texture properties for wlg_tooth:
+--------------------
+material_id: 0
+aperturemap_level: 0
+translucent_shadow_decay: 1.0
+roughness: 1.0
+metallic: 0.0
+translucent: 0.07
+fresnel_factor: 0.1
+reflection_blend_factor: 0.5
+gameeffect_fresnel: 0.5
+gameeffect_edge_intensity: 0.0
+gameeffect_edge_power: 6.0
+gameeffect_edge_width: 0.1
+gameeffect_edge_decay: 1.0
+tangent_scale: 1.0
+height_start_blend: 0.05
+height_permit_blend: 8.0
+emissive_color: 0.0, 0.0, 0.0
+reflection_scale: 1.0, 1.0, 1.0
+gameeffect_edge_color: 0.0, 0.0, 0.0
+alpha_test_param: 0.0, 1.0, 0.0
+parallax_correct_size: 10.0, 5.0, 20.0
+parallax_correct_center: 0.0, 5.0, 0.0
+const_color3: 1.0, 1.0, 1.0, 1.0
+const_color4: 1.0, 1.0, 1.0, 1.0
+deferred_half_lambert: 0.0, 0.0, 0.0, 0.0
+diffuse: 1.0, 1.0, 1.0, 1.0
+uv_offset_scale_of_aperturemap: 1.0, 1.0, 1.0, 1.0
+const_color0: 1.0, 1.0, 1.0, 1.0
+const_color1: 1.0, 1.0, 1.0, 1.0
+const_color2: 1.0, 1.0, 1.0, 1.0
+wind_coefficient: 0.0, 0.0, 0.0, 0.0
+texsrt1: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt0: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt2: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt3: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya
+texsrt4: Scale X = 1.0, Y = 1.0 | Rotate = 0.0 | Translation X = 0.0, Y = 0.0 | Axis: Maya

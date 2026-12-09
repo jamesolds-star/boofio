@@ -1,0 +1,6 @@
+Game: Mario Golf: Super Rush
+Subject: Waluigi
+Copyright: Nintendo, Camelot
+Model Ripper: Random Talking Bush
+Hosting Permissions: The Models Resource
+Notes: For the "Lefty" model to look proper, you need to mirror it horizontally.
